@@ -6,6 +6,8 @@ import type { Lesson } from '../../content/types'
 import type { LessonProgress } from '../../db/types'
 import { completeLesson, lessonPath, restartLesson } from '../../db/progress'
 import { vi } from '../../i18n/vi'
+import { addWordsToSrs } from '../../lib/srsActions'
+import { useUi } from '../../store/ui'
 import { passScore, testScore, XP_PER_CORRECT } from './score'
 
 export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: LessonProgress | undefined }) {
@@ -22,6 +24,9 @@ export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: Le
     if (!progress || done.current) return
     done.current = true
     void completeLesson(lesson.id, score, passScore(lesson))
+    // Từ mới của bài vào hàng ôn tập SRS
+    if (lesson.words?.length)
+      void addWordsToSrs(lesson.words).then((n) => n > 0 && useUi.getState().toast(vi.review.lessonAdded(n), 'success'))
   }, [progress, lesson, score])
 
   const mastered = score >= passScore(lesson)

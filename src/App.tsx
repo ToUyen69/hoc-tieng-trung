@@ -6,6 +6,8 @@ import { PinyinChartPage } from './features/pinyin/PinyinChartPage'
 import { GrammarListPage } from './features/grammar/GrammarListPage'
 import { GrammarDetailPage } from './features/grammar/GrammarDetailPage'
 import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
+import { ReviewPage } from './features/review/ReviewPage'
+import { NotebookPage } from './features/notebook/NotebookPage'
 import { AppLayout } from './features/layout/AppLayout'
 import { HomePage } from './features/dashboard/HomePage'
 import { RoadmapPage } from './features/roadmap/RoadmapPage'
@@ -29,7 +31,7 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="lo-trinh" element={<RoadmapPage />} />
           <Route path="bai/:lessonId/:step?/:item?" element={<LessonPage />} />
-          <Route path="on-tap" element={<ComingSoon title={vi.nav.review} desc={vi.placeholder.review} milestone={5} />} />
+          <Route path="on-tap" element={<ReviewPage />} />
           <Route path="luyen/*" element={<ComingSoon title={vi.nav.practice} desc={vi.placeholder.practice} milestone={6} />} />
           <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
           <Route path="ngu-phap" element={<GrammarListPage />} />
@@ -38,7 +40,7 @@ export default function App() {
           <Route path="bang-pinyin" element={<PinyinChartPage />} />
           <Route path="tu/:id" element={<WordDetailPage />} />
           <Route path="chu/:char" element={<CharDetailPage />} />
-          <Route path="so-tay" element={<ComingSoon title={vi.nav.notebook} desc={vi.placeholder.notebook} milestone={5} />} />
+          <Route path="so-tay" element={<NotebookPage />} />
           <Route path="thi-thu" element={<ComingSoon title={vi.nav.mockTest} desc={vi.placeholder.mockTest} milestone={9} />} />
           <Route path="tien-do" element={<ProgressPage />} />
           <Route path="cai-dat" element={<SettingsPage />} />

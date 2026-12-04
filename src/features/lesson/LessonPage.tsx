@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowLeft, ArrowRight, Save, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, RefreshCw, Save, X } from 'lucide-react'
 import { loadLesson } from '../../content'
 import { useLoad } from '../../data/load'
 import { isGraded, type Lesson, type LessonItem } from '../../content/types'
 import { db } from '../../db/db'
+import { useSrsCounts } from '../../lib/srsActions'
 import { addMistake, answerKey, lessonPath, recordAnswer, savePosition, updateGrammar } from '../../db/progress'
 import { vi } from '../../i18n/vi'
 import { sessionTracker } from '../../lib/session'
@@ -103,7 +104,14 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
       const g = current.id.match(/^(g\d-\d{2})-q/)
       if (g) await updateGrammar(g[1], { answered: true, correct })
       if (correct) await sessionTracker.addXp(XP_PER_CORRECT)
-      else await addMistake(`${lesson.id}:${current.id}`, current.prompt + (current.zh ? ` — ${current.zh}` : ''))
+      else {
+        const right = current.kind === 'choice' ? current.options[current.answer] : current.answers[0]
+        const mine = current.kind === 'choice' ? current.options[choice as number] : String(choice)
+        await addMistake(
+          `${lesson.id}:${current.id}`,
+          [current.prompt + (current.zh ? ` — ${current.zh}` : ''), vi.notebook.mistakeLine(right, mine), lesson.title].join(String.fromCharCode(10)),
+        )
+      }
     },
     [current, answer, lesson.id, stepIndex, itemIndex],
   )
@@ -173,6 +181,8 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
         )}
       </div>
 
+      {step.kind === 'review' && itemIndex === 0 && <DueBanner back={lessonPath(lesson.id, stepIndex, 0)} />}
+
       <section className="mt-4 flex-1">
         {step.kind === 'summary' ? (
           <SummaryView lesson={lesson} progress={progress} />
@@ -233,4 +243,19 @@ function StepBar({ lesson, stepIndex }: { lesson: Lesson; stepIndex: number }) {
 
 function clamp(n: number, min: number, max: number) {
   return Math.min(max, Math.max(min, n))
+}
+
+/** Bước Ôn nhanh: nếu có thẻ SRS đến hạn thì mời ôn khoảng 5 phút (tối đa 15 thẻ) rồi quay lại bài */
+function DueBanner({ back }: { back: string }) {
+  const srs = useSrsCounts()
+  if (!srs || srs.due === 0) return null
+  return (
+    <div className="card mt-4 flex flex-wrap items-center gap-3 border-brand-200 bg-brand-50/70 dark:bg-stone-800" data-testid="due-banner">
+      <RefreshCw size={20} className="text-brand-500" aria-hidden />
+      <p className="flex-1 text-sm">{vi.review.lessonBanner(srs.due)}</p>
+      <Link to={`/on-tap?max=15&ve=${encodeURIComponent(back)}`} className="btn-primary px-4 py-2 text-sm">
+        {vi.review.startShort(Math.min(15, srs.due))}
+      </Link>
+    </div>
+  )
 }

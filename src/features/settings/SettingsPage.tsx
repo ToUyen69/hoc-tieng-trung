@@ -43,6 +43,9 @@ export function SettingsPage() {
               onChange={(e) => set({ examDate: e.target.value || null })}
             />
           </Row>
+          <Row label={t.targetLevel}>
+            <Segmented value={String(s.targetLevel)} options={(['1', '2', '3'] as const).map((k) => [k, `HSK ${k}`])} onChange={(v) => set({ targetLevel: Number(v) as 1 | 2 | 3 })} />
+          </Row>
           <Row label={t.dailyMinutes}>
             <NumberInput value={s.dailyMinutes} min={5} max={180} onChange={(v) => set({ dailyMinutes: v })} />
           </Row>

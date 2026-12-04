@@ -2,7 +2,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Char, DataIndex, Word } from './types'
-import { matchWord } from '../features/words/WordListPage'
+import { matchWord } from '../lib/search'
 
 const read = <T>(f: string): T => JSON.parse(readFileSync(`public/data/${f}`, 'utf8')) as T
 const byLevel = [1, 2, 3].map((l) => read<Word[]>(`words-hsk${l}.json`))

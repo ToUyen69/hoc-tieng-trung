@@ -4,6 +4,7 @@ import { loadAllWords, loadChars, useLoad } from '../../data/load'
 import { vi } from '../../i18n/vi'
 import { speak } from '../../lib/tts'
 import { ReportButton } from '../common/ReportButton'
+import { WordActions } from '../common/WordActions'
 import { getLessonMeta } from '../../content'
 import { lessonPath } from '../../db/progress'
 
@@ -40,6 +41,9 @@ export function WordDetailPage() {
         <button type="button" className="btn-secondary mt-4" onClick={() => void speak(w.hanzi)}>
           <Volume2 size={18} aria-hidden /> {vi.common.listen}
         </button>
+        <div className="mt-4">
+          <WordActions wordId={w.id} text={`${w.hanzi} · ${w.pinyin} · ${w.meaningVi}`} />
+        </div>
       </section>
 
       {w.hanVietNote && (

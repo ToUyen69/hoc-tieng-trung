@@ -46,6 +46,8 @@ export interface SrsCard {
   difficulty: number
   elapsedDays: number
   scheduledDays: number
+  /** Bước học ngắn hạn (1 phút, 10 phút) của FSRS */
+  learningSteps?: number
   reps: number
   lapses: number
   state: number
@@ -59,6 +61,9 @@ export interface ReviewLog {
   rating: number
   reviewedAt: number
   elapsedDays: number
+  /** Trạng thái thẻ trước khi ôn (0 = thẻ mới) */
+  state?: number
+  itemId?: string
 }
 
 export interface GrammarProgress {
@@ -128,6 +133,8 @@ export interface Settings {
   voiceURI: string | null
   rate: 0.6 | 0.8 | 1
   examDate: string | null // YYYY-MM-DD
+  /** Cấp HSK định thi */
+  targetLevel: 1 | 2 | 3
   dailyMinutes: number
   newWordsPerDay: number
   updatedAt: number
@@ -143,6 +150,7 @@ export const DEFAULT_SETTINGS: Settings = {
   voiceURI: null,
   rate: 1,
   examDate: null,
+  targetLevel: 1,
   dailyMinutes: 20,
   newWordsPerDay: 10,
   updatedAt: 0,

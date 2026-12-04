@@ -1,6 +1,9 @@
 import { Fragment, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Volume2, X } from 'lucide-react'
+import { Heart, Volume2, X } from 'lucide-react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../../db/db'
+import { toggleSavedWord } from '../../db/notebook'
 import type { Sentence, Token } from '../../content/types'
 import { splitPinyin, toMarked } from '../../lib/pinyin'
 import { playSound } from '../../lib/audio'
@@ -98,6 +101,7 @@ export function SentenceText({
                   {vi.lesson.sentence.openWord}
                 </Link>
               )}
+              {picked.w && <SaveWordButton wordId={picked.w} text={`${picked.t} · ${picked.p} · ${picked.m ?? ''}`} />}
             </div>
           </div>
           <button type="button" className="btn-ghost p-1" onClick={() => setPicked(null)} aria-label={vi.lesson.sentence.lookupClose}>
@@ -121,5 +125,15 @@ export function ExampleLine({ sentence, showTranslation = true }: { sentence: Se
         {showTranslation && <p className="mt-1 text-sm text-stone-600 dark:text-stone-400">{sentence.vi}</p>}
       </div>
     </div>
+  )
+}
+
+/** Nút nhỏ ♡ lưu từ vào Sổ tay (dùng trong ô tra từ) */
+export function SaveWordButton({ wordId, text }: { wordId: string; text: string }) {
+  const saved = useLiveQuery(async () => (await db.notebook.where('refId').equals(wordId).filter((n) => n.kind === 'word').count()) > 0, [wordId])
+  return (
+    <button type="button" className="btn-ghost px-2 py-1 text-xs" aria-pressed={!!saved} onClick={() => void toggleSavedWord(wordId, text)} data-testid="lookup-save">
+      <Heart size={14} aria-hidden fill={saved ? 'currentColor' : 'none'} /> {saved ? vi.notebook.saved : vi.notebook.save}
+    </button>
   )
 }

@@ -13,8 +13,32 @@ const loader = (ch: string, onLoad: (d: any) => void, onError: (e?: unknown) => 
     .then(onLoad, onError)
 }
 
-/** Ô 田字格 có hoạt ảnh thứ tự nét; tùy chọn viết thử theo nét mờ */
-export function StrokeBox({ char, size = 220, practice = false }: { char: string; size?: number; practice?: boolean }) {
+export type QuizLevel = 'trace' | 'blind'
+
+/**
+ * Ô 田字格 có hoạt ảnh thứ tự nét; tùy chọn viết thử.
+ * - quiz="trace": viết theo nét mờ; quiz="blind": viết không gợi ý (gợi ý sau 3 lần sai).
+ * - autoQuiz: vào thẳng chế độ viết thay vì chạy hoạt ảnh.
+ */
+export function StrokeBox({
+  char,
+  size = 220,
+  practice = false,
+  quiz: level = 'trace',
+  autoQuiz = false,
+  hideButtons = false,
+  onComplete,
+}: {
+  char: string
+  size?: number
+  practice?: boolean
+  quiz?: QuizLevel
+  autoQuiz?: boolean
+  hideButtons?: boolean
+  onComplete?: (mistakes: number) => void
+}) {
+  const doneCb = useRef(onComplete)
+  doneCb.current = onComplete
   const host = useRef<HTMLDivElement>(null)
   const writer = useRef<HanziWriter | null>(null)
   const [mode, setMode] = useState<'watch' | 'quiz' | 'done'>('watch')
@@ -32,7 +56,7 @@ export function StrokeBox({ char, size = 220, practice = false }: { char: string
       width: size,
       height: size,
       padding: 12,
-      showOutline: true,
+      showOutline: !(autoQuiz && level === 'blind'),
       strokeColor: dark ? '#fbcfe3' : '#3a2333',
       radicalColor: dark ? '#f9a8d4' : '#db2f78',
       outlineColor: dark ? '#4e3a47' : '#f0dfe8',
@@ -44,37 +68,47 @@ export function StrokeBox({ char, size = 220, practice = false }: { char: string
       onLoadCharDataError: () => setFailed(true),
     })
     writer.current = w
-    void w.animateCharacter()
+    if (autoQuiz) startQuiz(w, level)
+    else void w.animateCharacter()
     return () => {
       w.cancelQuiz()
       writer.current = null
       el.innerHTML = ''
     }
-  }, [char, size])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [char, size, autoQuiz, level])
 
-  const replay = () => {
-    const w = writer.current
-    if (!w) return
-    w.cancelQuiz()
-    setMode('watch')
-    void w.showCharacter()
-    void w.animateCharacter()
-  }
-
-  const quiz = () => {
-    const w = writer.current
-    if (!w) return
+  function startQuiz(w: HanziWriter, lv: QuizLevel) {
     setMode('quiz')
     setMistakes(0)
     void w.hideCharacter()
+    if (lv === 'blind') void w.hideOutline()
+    else void w.showOutline()
     void w.quiz({
       showHintAfterMisses: 3,
       onMistake: (d) => setMistakes(d.totalMistakes),
       onComplete: (s) => {
         setMistakes(s.totalMistakes)
         setMode('done')
+        if (lv === 'blind') void w.showOutline()
+        doneCb.current?.(s.totalMistakes)
       },
     })
+  }
+
+  const replay = () => {
+    const w = writer.current
+    if (!w) return
+    w.cancelQuiz()
+    setMode('watch')
+    void w.showOutline()
+    void w.showCharacter()
+    void w.animateCharacter()
+  }
+
+  const quiz = (lv: QuizLevel = level) => {
+    const w = writer.current
+    if (w) startQuiz(w, lv)
   }
 
   return (
@@ -92,19 +126,21 @@ export function StrokeBox({ char, size = 220, practice = false }: { char: string
         <div ref={host} className="relative" data-testid="stroke-box" aria-label={char} role="img" />
         {failed && <p className="absolute inset-0 grid place-items-center p-4 text-center text-sm text-stone-500">{vi.lesson.stroke.noData}</p>}
       </div>
-      {!failed && (
+      {!failed && !hideButtons && (
         <div className="flex flex-wrap justify-center gap-2">
           <button type="button" className="btn-secondary" onClick={replay}>
             <Play size={16} aria-hidden /> {vi.lesson.stroke.replay}
           </button>
           {practice && (
-            <button type="button" className="btn-primary" onClick={quiz}>
+            <button type="button" className="btn-primary" onClick={() => quiz()}>
               <PenLine size={16} aria-hidden /> {vi.lesson.stroke.practice}
             </button>
           )}
         </div>
       )}
-      {mode === 'quiz' && <p className="max-w-xs text-center text-xs text-stone-500">{vi.lesson.stroke.practiceHint}</p>}
+      {mode === 'quiz' && (
+        <p className="max-w-xs text-center text-xs text-stone-500">{level === 'blind' && autoQuiz ? vi.lesson.stroke.blindHint : vi.lesson.stroke.practiceHint}</p>
+      )}
       {mode === 'done' && (
         <p className="text-center text-sm font-semibold text-brand-700 dark:text-brand-300" data-testid="stroke-done">
           {vi.lesson.stroke.done(mistakes)}

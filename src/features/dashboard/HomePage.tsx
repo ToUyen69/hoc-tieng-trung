@@ -7,6 +7,7 @@ import { lessonPath } from '../../db/progress'
 import { FIRST_LESSON_ID, getLessonMeta } from '../../content'
 import { vi } from '../../i18n/vi'
 import { useHabitStats } from '../../lib/stats'
+import { useSrsCounts } from '../../lib/srsActions'
 import { useSettings } from '../../lib/settings'
 import { DAY, formatDateTimeVi } from '../../lib/date'
 import { downloadBackup } from '../../lib/backupActions'
@@ -20,7 +21,8 @@ export function HomePage() {
   const savedPosition = useLiveQuery(() => db.position.get('current'), [])
   // Bài đã bị xóa/đổi tên (vd bài mẫu cũ) thì quay về bài đầu tiên
   const position = savedPosition && getLessonMeta(savedPosition.lessonId) ? savedPosition : undefined
-  const dueCount = useLiveQuery(() => db.srsCards.where('due').belowOrEqual(Date.now()).count(), []) ?? 0
+  const srs = useSrsCounts()
+  const dueCount = srs?.due ?? 0
   const stats = useHabitStats()
   const settings = useSettings()
 
@@ -89,8 +91,10 @@ export function HomePage() {
           <div className="flex items-center gap-2 text-sm font-medium text-stone-500">
             <RefreshCw size={16} aria-hidden /> {vi.home.reviewTitle}
           </div>
-          <div className="mt-2 text-2xl font-bold">{vi.home.reviewCount(dueCount)}</div>
-          <div className="mt-2 text-xs text-stone-500">{vi.home.reviewNote}</div>
+          <div className="mt-2 text-2xl font-bold" data-testid="home-due">
+            {vi.home.reviewCount(dueCount)}
+          </div>
+          <div className="mt-2 text-xs text-stone-500">{vi.home.reviewNote(Math.min(srs?.fresh ?? 0, settings.newWordsPerDay))}</div>
         </Link>
       </div>
 

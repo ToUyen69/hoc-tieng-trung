@@ -7,29 +7,17 @@ import { vi } from '../../i18n/vi'
 import { useSettings } from '../../lib/settings'
 import { PageHeader } from '../common/PageHeader'
 import { Mochi } from '../common/Mochi'
+import { searchWords } from '../../lib/search'
+import { wordMemory, type WordMemory } from '../../lib/srs'
+import { useCardsByWord } from '../../lib/srsActions'
+import { listLessons } from '../../content'
+import type { SrsCard } from '../../db/types'
 
 type Note = 'all' | 'familiar' | 'trap'
 
-/** Bỏ dấu để lọc "xuexi" khớp "xuéxí", "hoc" khớp "học" */
-export const fold = (s: string) =>
-  s
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'D')
-    .replace(/ü/g, 'v')
-    .toLowerCase()
+export { fold, matchWord } from '../../lib/search'
 
-export function matchWord(w: Word, q: string) {
-  if (!q) return true
-  const f = fold(q).replace(/\s+/g, '')
-  return (
-    w.hanzi.includes(q) ||
-    fold(w.pinyin).replace(/\s+/g, '').includes(f) ||
-    fold(w.meaningVi).replace(/\s+/g, '').includes(f) ||
-    fold(w.hanViet.join('')).includes(f)
-  )
-}
+type Mem = 'all' | WordMemory
 
 export function WordListPage() {
   const t = vi.words
@@ -37,13 +25,22 @@ export function WordListPage() {
   const level = (Number(params.get('cap')) || 1) as HskLevel
   const [q, setQ] = useState('')
   const [note, setNote] = useState<Note>('all')
+  const [mem, setMem] = useState<Mem>('all')
+  const lesson = params.get('bai') ?? ''
   const words = useLoad(() => loadWords(level), [level])
+  const cards = useCardsByWord()
+  const lessons = listLessons(level)
 
-  const shown = useMemo(
-    () =>
-      words.status === 'ok' ? words.data.filter((w) => matchWord(w, q.trim()) && (note === 'all' || w.hanVietNote === note)) : [],
-    [words, q, note],
-  )
+  const shown = useMemo(() => {
+    if (words.status !== 'ok') return []
+    const base = q.trim() ? searchWords(words.data, q) : words.data
+    return base.filter(
+      (w) =>
+        (note === 'all' || w.hanVietNote === note) &&
+        (!lesson || w.lessonId === lesson) &&
+        (mem === 'all' || wordMemory(cards?.get(w.id)) === mem),
+    )
+  }, [words, q, note, lesson, mem, cards])
 
   return (
     <>
@@ -88,6 +85,35 @@ export function WordListPage() {
               {k === 'all' ? t.all : k === 'familiar' ? t.onlyFamiliar : t.onlyTrap}
             </button>
           ))}
+          <span className="mx-1 self-center text-brand-200">|</span>
+          {(['all', 'new', 'learning', 'known'] as const).map((k) => (
+            <button
+              key={k}
+              type="button"
+              aria-pressed={mem === k}
+              onClick={() => setMem(k)}
+              data-testid={`mem-${k}`}
+              className={`rounded-full border-2 px-3 py-1 ${mem === k ? 'border-lilac-400 bg-lilac-100 font-semibold text-lilac-700 dark:bg-stone-800 dark:text-lilac-200' : 'border-brand-100 text-stone-600 dark:border-stone-700 dark:text-stone-300'}`}
+            >
+              {k === 'all' ? t.allMemory : vi.review.memory[k]}
+            </button>
+          ))}
+          {lessons.length > 0 && (
+            <select
+              value={lesson}
+              onChange={(e) => setParams(e.target.value ? { cap: String(level), bai: e.target.value } : { cap: String(level) }, { replace: true })}
+              className="rounded-full border-2 border-brand-100 bg-transparent px-3 py-1 dark:border-stone-700"
+              aria-label={t.byLesson}
+              data-testid="lesson-filter"
+            >
+              <option value="">{t.allLessons}</option>
+              {lessons.map((l) => (
+                <option key={l.id} value={l.id}>
+                  {l.title}
+                </option>
+              ))}
+            </select>
+          )}
           {words.status === 'ok' && (
             <span className="ml-auto self-center text-stone-500" data-testid="word-count">
               {t.count(shown.length)}
@@ -104,12 +130,14 @@ export function WordListPage() {
           {t.empty}
         </div>
       )}
-      {words.status === 'ok' && shown.length > 0 && <WordGrid words={shown} />}
+      {words.status === 'ok' && shown.length > 0 && <WordGrid words={shown} cards={cards} />}
     </>
   )
 }
 
-function WordGrid({ words }: { words: Word[] }) {
+const MEM_DOT: Record<WordMemory, string> = { new: 'bg-stone-200 dark:bg-stone-700', learning: 'bg-amber-300', known: 'bg-emerald-400' }
+
+function WordGrid({ words, cards }: { words: Word[]; cards: Map<string, SrsCard[]> | undefined }) {
   const s = useSettings()
   return (
     <ul className="grid gap-2 sm:grid-cols-2" data-testid="word-list">
@@ -128,6 +156,7 @@ function WordGrid({ words }: { words: Word[] }) {
               <span className="block truncate text-sm text-stone-600 dark:text-stone-400">{w.meaningVi}</span>
             </span>
             {w.hanVietNote === 'trap' && <span title={vi.words.trap}>⚠️</span>}
+            <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${MEM_DOT[wordMemory(cards?.get(w.id))]}`} title={vi.review.memory[wordMemory(cards?.get(w.id))]} />
             {w.hanVietNote === 'familiar' && <span title={vi.words.familiar}>💖</span>}
           </Link>
         </li>
