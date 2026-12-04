@@ -1,0 +1,61 @@
+import { useEffect } from 'react'
+import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
+import { AppLayout } from './features/layout/AppLayout'
+import { HomePage } from './features/dashboard/HomePage'
+import { RoadmapPage } from './features/roadmap/RoadmapPage'
+import { LessonPage } from './features/lesson/LessonPage'
+import { SettingsPage } from './features/settings/SettingsPage'
+import { InstallGuidePage } from './features/install/InstallGuidePage'
+import { AboutPage } from './features/about/AboutPage'
+import { ProgressPage } from './features/progress/ProgressPage'
+import { ComingSoon } from './features/common/ComingSoon'
+import { vi } from './i18n/vi'
+import { getPosition, lessonPath } from './db/progress'
+import { FIRST_LESSON_ID } from './content'
+
+// GitHub Pages không hỗ trợ điều hướng SPA, nên dùng HashRouter (/#/duong-dan)
+export default function App() {
+  return (
+    <HashRouter>
+      <ShortcutRedirect />
+      <Routes>
+        <Route element={<AppLayout />}>
+          <Route index element={<HomePage />} />
+          <Route path="lo-trinh" element={<RoadmapPage />} />
+          <Route path="bai/:lessonId/:step?/:item?" element={<LessonPage />} />
+          <Route path="on-tap" element={<ComingSoon title={vi.nav.review} desc={vi.placeholder.review} milestone={5} />} />
+          <Route path="luyen/*" element={<ComingSoon title={vi.nav.practice} desc={vi.placeholder.practice} milestone={6} />} />
+          <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
+          <Route path="ngu-phap" element={<ComingSoon title={vi.nav.grammar} desc={vi.placeholder.grammar} milestone={4} />} />
+          <Route path="so-tay" element={<ComingSoon title={vi.nav.notebook} desc={vi.placeholder.notebook} milestone={5} />} />
+          <Route path="thi-thu" element={<ComingSoon title={vi.nav.mockTest} desc={vi.placeholder.mockTest} milestone={9} />} />
+          <Route path="tien-do" element={<ProgressPage />} />
+          <Route path="cai-dat" element={<SettingsPage />} />
+          <Route path="huong-dan-cai" element={<InstallGuidePage />} />
+          <Route path="gioi-thieu" element={<AboutPage />} />
+          <Route path="*" element={<HomePage />} />
+        </Route>
+      </Routes>
+    </HashRouter>
+  )
+}
+
+/** Lối tắt của app (chuột phải biểu tượng): ./?go=hoc-tiep | on-tap | luyen-viet */
+function ShortcutRedirect() {
+  const navigate = useNavigate()
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    const go = url.searchParams.get('go')
+    if (!go) return
+    url.searchParams.delete('go')
+    window.history.replaceState(null, '', url.pathname + url.search + url.hash)
+    void (async () => {
+      if (go === 'hoc-tiep') {
+        const p = await getPosition()
+        navigate(p ? lessonPath(p.lessonId, p.stepIndex, p.itemIndex) : lessonPath(FIRST_LESSON_ID), { replace: true })
+      } else if (go === 'on-tap') navigate('/on-tap', { replace: true })
+      else if (go === 'luyen-viet') navigate('/luyen/viet', { replace: true })
+    })()
+  }, [navigate])
+  return null
+}
