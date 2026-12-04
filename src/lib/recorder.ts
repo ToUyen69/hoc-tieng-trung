@@ -113,3 +113,36 @@ export function useRecorder(maxSeconds: number) {
 
   return { status, start, stop, audioUrl, points, level }
 }
+
+export type ClipError = 'denied' | 'unsupported' | 'error'
+
+/**
+ * Ghi một đoạn âm thanh tối đa maxSeconds giây (dùng cho thi Nói).
+ * Trả về hàm stop() để dừng sớm; kết quả là Blob (người gọi tự giữ và giải phóng URL).
+ */
+export async function recordClip(maxSeconds: number): Promise<{ stop: () => void; done: Promise<Blob> } | { error: ClipError }> {
+  if (!recordingSupported()) return { error: 'unsupported' }
+  let stream: MediaStream
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+  } catch (e) {
+    const name = (e as DOMException).name
+    return { error: name === 'NotAllowedError' || name === 'SecurityError' ? 'denied' : 'error' }
+  }
+  const chunks: Blob[] = []
+  const rec = new MediaRecorder(stream)
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data)
+  const done = new Promise<Blob>((resolve) => {
+    rec.onstop = () => {
+      stream.getTracks().forEach((t) => t.stop())
+      resolve(new Blob(chunks, { type: rec.mimeType }))
+    }
+  })
+  rec.start()
+  const timer = setTimeout(() => stop(), maxSeconds * 1000)
+  function stop() {
+    clearTimeout(timer)
+    if (rec.state !== 'inactive') rec.stop()
+  }
+  return { stop, done }
+}

@@ -49,3 +49,15 @@ export function useLoad<T>(fn: () => Promise<T>, deps: unknown[]): Loaded<T> {
 }
 
 export const loadGrammar = (level: HskLevel) => loadJson<GrammarPoint[]>(`grammar-hsk${level}.json`)
+
+export interface BankSentence {
+  zh: string
+  pinyin: string
+  vi: string
+  tokens: import('../content/types').Token[]
+  lessonId: string
+  level: number
+}
+
+/** Ngân hàng câu theo cấp (cấp chưa có nội dung trả về mảng rỗng) */
+export const loadSentences = (level: HskLevel) => loadJson<BankSentence[]>(`sentences-hsk${level}.json`).catch(() => [] as BankSentence[])

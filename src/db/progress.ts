@@ -107,3 +107,8 @@ export async function updateGrammar(
     await db.grammarProgress.put(g)
   })
 }
+
+/** Ghi một lượt luyện ở khu Luyện kỹ năng vào thống kê */
+export async function recordSkill(skill: Skill, correct: boolean, sourceId: string, now = Date.now()): Promise<void> {
+  await db.skillStats.add({ skill, correct, sourceId, at: now })
+}

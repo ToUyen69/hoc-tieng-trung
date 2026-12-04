@@ -24,12 +24,19 @@ export interface Issue {
   msg: string
 }
 
+export interface BankSentence extends Sentence {
+  lessonId: string
+  level: number
+}
+
 export interface BuildResult {
   lessons: Lesson[]
   meta: LessonMeta[]
   grammar: GrammarPoint[]
   /** id từ → câu ví dụ, bài */
   wordInfo: Map<string, { lessonId: string; examples: Sentence[] }>
+  /** Ngân hàng câu (ví dụ + hội thoại) cho khu luyện kỹ năng */
+  sentences: BankSentence[]
   errors: Issue[]
   warnings: Issue[]
 }
@@ -566,7 +573,15 @@ export function buildHsk1(): BuildResult {
   }
 
   const meta: LessonMeta[] = lessons.map(({ id, stage, order, title, desc, minutes, words, grammar }) => ({ id, stage, order, title, desc, minutes, words, grammar }))
-  return { lessons, meta, grammar, wordInfo, errors, warnings }
+  const seen = new Set<string>()
+  const sentences: BankSentence[] = []
+  for (const p of parsed)
+    for (const sn of [...(p.dialogue?.lines ?? []), ...p.examples]) {
+      if (seen.has(sn.zh)) continue
+      seen.add(sn.zh)
+      sentences.push({ zh: sn.zh, pinyin: sn.pinyin, vi: sn.vi, tokens: sn.tokens, lessonId: lessonId(p.no), level: 1 })
+    }
+  return { lessons, meta, grammar, wordInfo, sentences, errors, warnings }
 }
 
 export const lessonId = (no: number) => `hsk1-bai-${String(no).padStart(2, '0')}`

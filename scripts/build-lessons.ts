@@ -21,6 +21,7 @@ for (const f of readdirSync(dir)) rmSync(path.join(dir, f))
 for (const l of res.lessons) writeFileSync(path.join(dir, `${l.id}.json`), JSON.stringify(l) + '\n')
 writeFileSync('src/content/hsk1/meta.json', JSON.stringify(res.meta, null, 1) + '\n')
 writeFileSync('public/data/grammar-hsk1.json', JSON.stringify(res.grammar) + '\n')
+writeFileSync('public/data/sentences-hsk1.json', JSON.stringify(res.sentences) + '\n')
 
 const wordsFile = 'public/data/words-hsk1.json'
 const words = JSON.parse(readFileSync(wordsFile, 'utf8')) as Word[]

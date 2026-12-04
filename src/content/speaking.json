@@ -1,0 +1,51 @@
+{
+  "aiWritten": true,
+  "note": "Câu hỏi và câu trả lời gợi ý do AI soạn, mô phỏng dạng bài Nói. Không phải đề chính thức.",
+  "levels": {
+    "1": {
+      "timing": { "prep": 10, "answer": 20, "topicPrep": 45, "topicAnswer": 45 },
+      "questions": [
+        { "zh": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?", "sample": { "zh": "我叫阿兰。", "pinyin": "Wǒ jiào Ālán.", "vi": "Mình tên là Lan." } },
+        { "zh": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "vi": "Bạn là người nước nào?", "sample": { "zh": "我是越南人。", "pinyin": "Wǒ shì Yuènán rén.", "vi": "Mình là người Việt Nam." } },
+        { "zh": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "vi": "Nhà bạn có mấy người?", "sample": { "zh": "我家有四口人：爸爸、妈妈、哥哥和我。", "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.", "vi": "Nhà mình có bốn người: bố, mẹ, anh trai và mình." } },
+        { "zh": "你喜欢吃什么？", "pinyin": "Nǐ xǐhuan chī shénme?", "vi": "Bạn thích ăn gì?", "sample": { "zh": "我喜欢吃米饭和鱼。", "pinyin": "Wǒ xǐhuan chī mǐfàn hé yú.", "vi": "Mình thích ăn cơm và cá." } },
+        { "zh": "今天星期几？", "pinyin": "Jīntiān xīngqī jǐ?", "vi": "Hôm nay thứ mấy?", "sample": { "zh": "今天星期五。", "pinyin": "Jīntiān xīngqīwǔ.", "vi": "Hôm nay thứ Sáu." } },
+        { "zh": "你在哪儿学习汉语？", "pinyin": "Nǐ zài nǎr xuéxí Hànyǔ?", "vi": "Bạn học tiếng Trung ở đâu?", "sample": { "zh": "我在家学习汉语，也在学校学习。", "pinyin": "Wǒ zài jiā xuéxí Hànyǔ, yě zài xuéxiào xuéxí.", "vi": "Mình học tiếng Trung ở nhà, cũng học ở trường." } }
+      ],
+      "topics": [
+        { "zh": "介绍一下你自己。", "pinyin": "Jièshào yíxià nǐ zìjǐ.", "vi": "Giới thiệu bản thân bạn.", "sample": { "zh": "我叫阿兰，我是越南人。我今年二十岁，是学生。我喜欢学习汉语。", "pinyin": "Wǒ jiào Ālán, wǒ shì Yuènán rén. Wǒ jīnnián èrshí suì, shì xuésheng. Wǒ xǐhuan xuéxí Hànyǔ.", "vi": "Mình tên là Lan, mình là người Việt Nam. Năm nay mình hai mươi tuổi, là sinh viên. Mình thích học tiếng Trung." } },
+        { "zh": "说说你的家。", "pinyin": "Shuōshuo nǐ de jiā.", "vi": "Nói về gia đình bạn.", "sample": { "zh": "我家有三口人。爸爸是医生，妈妈是老师。我们都很爱我们的家。", "pinyin": "Wǒ jiā yǒu sān kǒu rén. Bàba shì yīshēng, māma shì lǎoshī. Wǒmen dōu hěn ài wǒmen de jiā.", "vi": "Nhà mình có ba người. Bố là bác sĩ, mẹ là giáo viên. Cả nhà đều rất yêu gia đình mình." } }
+      ]
+    },
+    "2": {
+      "timing": { "prep": 10, "answer": 25, "topicPrep": 60, "topicAnswer": 60 },
+      "questions": [
+        { "zh": "你周末一般做什么？", "pinyin": "Nǐ zhōumò yìbān zuò shénme?", "vi": "Cuối tuần bạn thường làm gì?", "sample": { "zh": "周末我一般在家休息，有时候和朋友去看电影。", "pinyin": "Zhōumò wǒ yìbān zài jiā xiūxi, yǒu shíhou hé péngyou qù kàn diànyǐng.", "vi": "Cuối tuần mình thường nghỉ ở nhà, có lúc đi xem phim với bạn." } },
+        { "zh": "你是怎么来学校的？", "pinyin": "Nǐ shì zěnme lái xuéxiào de?", "vi": "Bạn đến trường bằng cách nào?", "sample": { "zh": "我是坐公共汽车来的。", "pinyin": "Wǒ shì zuò gōnggòng qìchē lái de.", "vi": "Mình đi xe buýt đến." } },
+        { "zh": "你最喜欢什么运动？", "pinyin": "Nǐ zuì xǐhuan shénme yùndòng?", "vi": "Bạn thích môn thể thao nào nhất?", "sample": { "zh": "我最喜欢跑步，每天早上跑半个小时。", "pinyin": "Wǒ zuì xǐhuan pǎobù, měitiān zǎoshang pǎo bàn ge xiǎoshí.", "vi": "Mình thích chạy bộ nhất, sáng nào cũng chạy nửa tiếng." } },
+        { "zh": "你学汉语学了多长时间了？", "pinyin": "Nǐ xué Hànyǔ xuéle duō cháng shíjiān le?", "vi": "Bạn học tiếng Trung được bao lâu rồi?", "sample": { "zh": "我学了三个月了。", "pinyin": "Wǒ xuéle sān ge yuè le.", "vi": "Mình học được ba tháng rồi." } },
+        { "zh": "今天天气怎么样？", "pinyin": "Jīntiān tiānqì zěnmeyàng?", "vi": "Hôm nay thời tiết thế nào?", "sample": { "zh": "今天天气很好，不冷也不热。", "pinyin": "Jīntiān tiānqì hěn hǎo, bù lěng yě bú rè.", "vi": "Hôm nay trời đẹp lắm, không lạnh cũng không nóng." } },
+        { "zh": "你的生日是几月几号？", "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?", "vi": "Sinh nhật bạn là ngày mấy tháng mấy?", "sample": { "zh": "我的生日是十月八号。", "pinyin": "Wǒ de shēngrì shì shí yuè bā hào.", "vi": "Sinh nhật mình là ngày 8 tháng 10." } }
+      ],
+      "topics": [
+        { "zh": "说说你最好的朋友。", "pinyin": "Shuōshuo nǐ zuì hǎo de péngyou.", "vi": "Nói về người bạn thân nhất của bạn.", "sample": { "zh": "我最好的朋友叫小明。他很高，也很喜欢笑。我们每个星期都一起去打球。", "pinyin": "Wǒ zuì hǎo de péngyou jiào Xiǎomíng. Tā hěn gāo, yě hěn xǐhuan xiào. Wǒmen měi ge xīngqī dōu yìqǐ qù dǎ qiú.", "vi": "Bạn thân nhất của mình tên là Minh. Cậu ấy rất cao, cũng hay cười. Tuần nào bọn mình cũng cùng đi chơi bóng." } },
+        { "zh": "说说你的周末。", "pinyin": "Shuōshuo nǐ de zhōumò.", "vi": "Nói về cuối tuần của bạn.", "sample": { "zh": "上个周末我和家人去了公园。天气很好，我们在那儿玩儿了一个下午。", "pinyin": "Shàng ge zhōumò wǒ hé jiārén qùle gōngyuán. Tiānqì hěn hǎo, wǒmen zài nàr wánrle yí ge xiàwǔ.", "vi": "Cuối tuần trước mình cùng gia đình đi công viên. Trời đẹp, cả nhà chơi ở đó cả buổi chiều." } }
+      ]
+    },
+    "3": {
+      "timing": { "prep": 15, "answer": 30, "topicPrep": 90, "topicAnswer": 90 },
+      "questions": [
+        { "zh": "你为什么学习汉语？", "pinyin": "Nǐ wèishénme xuéxí Hànyǔ?", "vi": "Vì sao bạn học tiếng Trung?", "sample": { "zh": "因为我对中国文化很感兴趣，以后也想去中国工作。", "pinyin": "Yīnwèi wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù, yǐhòu yě xiǎng qù Zhōngguó gōngzuò.", "vi": "Vì mình rất thích văn hóa Trung Quốc, sau này cũng muốn sang Trung Quốc làm việc." } },
+        { "zh": "你觉得在大城市生活好不好？", "pinyin": "Nǐ juéde zài dà chéngshì shēnghuó hǎo bu hǎo?", "vi": "Bạn thấy sống ở thành phố lớn có tốt không?", "sample": { "zh": "我觉得大城市很方便，但是人太多，环境也不太好。", "pinyin": "Wǒ juéde dà chéngshì hěn fāngbiàn, dànshì rén tài duō, huánjìng yě bú tài hǎo.", "vi": "Mình thấy thành phố lớn rất tiện, nhưng đông người quá, môi trường cũng không tốt lắm." } },
+        { "zh": "遇到问题的时候，你一般怎么解决？", "pinyin": "Yùdào wèntí de shíhou, nǐ yìbān zěnme jiějué?", "vi": "Khi gặp vấn đề, bạn thường giải quyết thế nào?", "sample": { "zh": "我一般先自己想办法，如果还是不行，就问朋友或者老师。", "pinyin": "Wǒ yìbān xiān zìjǐ xiǎng bànfǎ, rúguǒ háishi bù xíng, jiù wèn péngyou huòzhě lǎoshī.", "vi": "Mình thường tự nghĩ cách trước, nếu vẫn không được thì hỏi bạn bè hoặc thầy cô." } },
+        { "zh": "你喜欢一个人旅游还是跟朋友一起？", "pinyin": "Nǐ xǐhuan yí ge rén lǚyóu háishi gēn péngyou yìqǐ?", "vi": "Bạn thích đi du lịch một mình hay cùng bạn bè?", "sample": { "zh": "我喜欢跟朋友一起旅游，因为可以一起聊天，比较热闹。", "pinyin": "Wǒ xǐhuan gēn péngyou yìqǐ lǚyóu, yīnwèi kěyǐ yìqǐ liáotiān, bǐjiào rènao.", "vi": "Mình thích đi cùng bạn bè, vì có thể nói chuyện với nhau, vui hơn." } },
+        { "zh": "你平时怎么锻炼身体？", "pinyin": "Nǐ píngshí zěnme duànliàn shēntǐ?", "vi": "Bình thường bạn rèn luyện sức khỏe thế nào?", "sample": { "zh": "我每个星期游三次泳，周末还去爬山。", "pinyin": "Wǒ měi ge xīngqī yóu sān cì yǒng, zhōumò hái qù pá shān.", "vi": "Mỗi tuần mình bơi ba lần, cuối tuần còn đi leo núi." } },
+        { "zh": "你最近看过什么好电影？", "pinyin": "Nǐ zuìjìn kànguo shénme hǎo diànyǐng?", "vi": "Gần đây bạn đã xem phim gì hay?", "sample": { "zh": "我最近看了一个中国电影，故事很有意思，我看了两遍。", "pinyin": "Wǒ zuìjìn kànle yí ge Zhōngguó diànyǐng, gùshi hěn yǒu yìsi, wǒ kànle liǎng biàn.", "vi": "Gần đây mình xem một bộ phim Trung Quốc, câu chuyện rất thú vị, mình xem hai lần." } }
+      ],
+      "topics": [
+        { "zh": "说说你的一次旅行。", "pinyin": "Shuōshuo nǐ de yí cì lǚxíng.", "vi": "Kể về một chuyến du lịch của bạn.", "sample": { "zh": "去年夏天我和朋友去了北京。我们参观了很多有名的地方，还吃了北京烤鸭。虽然天气很热，但是我们玩儿得非常高兴。", "pinyin": "Qùnián xiàtiān wǒ hé péngyou qùle Běijīng. Wǒmen cānguānle hěn duō yǒumíng de dìfang, hái chīle Běijīng kǎoyā. Suīrán tiānqì hěn rè, dànshì wǒmen wánr de fēicháng gāoxìng.", "vi": "Mùa hè năm ngoái mình cùng bạn đi Bắc Kinh. Bọn mình tham quan nhiều nơi nổi tiếng, còn ăn vịt quay Bắc Kinh. Tuy trời rất nóng nhưng bọn mình chơi rất vui." } },
+        { "zh": "你觉得手机对学习有什么影响？", "pinyin": "Nǐ juéde shǒujī duì xuéxí yǒu shénme yǐngxiǎng?", "vi": "Bạn thấy điện thoại ảnh hưởng thế nào đến việc học?", "sample": { "zh": "我觉得手机对学习有好的影响，也有不好的影响。我们可以用手机查词典、听课；但是如果一直玩儿手机，就没有时间学习了。", "pinyin": "Wǒ juéde shǒujī duì xuéxí yǒu hǎo de yǐngxiǎng, yě yǒu bù hǎo de yǐngxiǎng. Wǒmen kěyǐ yòng shǒujī chá cídiǎn, tīng kè; dànshì rúguǒ yìzhí wánr shǒujī, jiù méiyǒu shíjiān xuéxí le.", "vi": "Mình thấy điện thoại có ảnh hưởng tốt, cũng có ảnh hưởng xấu đến việc học. Có thể dùng điện thoại tra từ điển, nghe giảng; nhưng nếu chơi điện thoại suốt thì không còn thời gian học nữa." } }
+      ]
+    }
+  }
+}
