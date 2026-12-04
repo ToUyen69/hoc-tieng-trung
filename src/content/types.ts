@@ -1,4 +1,4 @@
-import type { Skill } from '../db/types'
+import type { Skill } from '../db/types.ts'
 
 // Kiểu nội dung bài học. Mỗi bài là một file JSON trong src/content/<giai đoạn>/.
 //
@@ -83,7 +83,97 @@ export interface SpeakItem {
   tip?: string
 }
 
-export type LessonItem = InfoItem | ChoiceItem | InputItem | StrokeItem | SpeakItem
+/** Một đoạn trong câu: từ (kèm pinyin, Hán Việt, nghĩa để chạm tra) hoặc dấu câu */
+export interface Token {
+  t: string
+  p?: string
+  h?: string
+  m?: string
+  /** id từ trong danh sách HSK (mở trang chi tiết) */
+  w?: string
+}
+
+/** Câu tiếng Trung đã tách từ sẵn (do scripts/build-lessons.ts tạo) */
+export interface Sentence {
+  zh: string
+  pinyin: string
+  vi: string
+  tokens: Token[]
+}
+
+export interface CharInfo {
+  char: string
+  pinyin: string
+  hanViet: string
+  strokeCount: number
+  radical: string | null
+  decomposition: string | null
+  meaningEn: string | null
+}
+
+export interface WordCard {
+  id: string
+  hanzi: string
+  pinyin: string
+  pos: string[]
+  meaningVi: string
+  hanViet: string[]
+  hanVietNote?: 'familiar' | 'trap'
+  hanVietExplain?: string
+  examples: Sentence[]
+  chars: CharInfo[]
+}
+
+/** Thẻ từ mới: chữ to, pinyin, Hán Việt, nghĩa, ví dụ, phân tích chữ, nét, nghe rồi nhắc lại */
+export interface WordItem {
+  kind: 'word'
+  word: WordCard
+}
+
+export interface GrammarRow {
+  structure: string
+  meaning: string
+  example: Sentence
+}
+
+export interface GrammarPoint {
+  /** Ví dụ "g1-24" */
+  id: string
+  level: 1 | 2 | 3
+  /** Số thứ tự trong đề cương */
+  no: number
+  /** Nhóm theo đề cương, đã dịch: "Từ loại › Trợ từ" */
+  category: string
+  title: string
+  summary: string
+  /** Phần đề cương chính thức (tiếng Trung, nguyên văn) */
+  official: { item: string; examples: string[] }
+  table: GrammarRow[]
+  explain: string[]
+  compare?: string
+  mistakes: { wrong: string; right: string; why: string }[]
+  exercises: ChoiceItem[]
+  lessonId: string | null
+}
+
+export interface GrammarItem {
+  kind: 'grammar'
+  point: GrammarPoint
+}
+
+export interface DialogueLine extends Sentence {
+  speaker: string
+}
+
+/** Hội thoại hoặc bài đọc ngắn: bật/tắt pinyin, Hán Việt, bản dịch; chạm từ để tra; nhập vai */
+export interface DialogueItem {
+  kind: 'dialogue'
+  title: string
+  scene?: string
+  lines: DialogueLine[]
+}
+
+export type LessonItem = InfoItem | ChoiceItem | InputItem | StrokeItem | SpeakItem | WordItem | GrammarItem | DialogueItem
 export type GradedItem = ChoiceItem | InputItem
 
 export const isGraded = (it: LessonItem | undefined): it is GradedItem => it?.kind === 'choice' || it?.kind === 'input'
@@ -108,5 +198,14 @@ export interface Lesson {
   /** Tỉ lệ đúng ở bước kiểm tra để "Thành thạo" (mặc định 0,8) */
   passScore?: number
   demo?: boolean
+  /** Nội dung do AI soạn (gắn nhãn trên giao diện) */
+  aiWritten?: boolean
+  /** Từ mới của bài (id) */
+  words?: string[]
+  /** Điểm ngữ pháp của bài (id) */
+  grammar?: string[]
   steps: LessonStep[]
 }
+
+/** Thông tin tóm tắt để hiện lộ trình mà không cần tải cả bài */
+export type LessonMeta = Pick<Lesson, 'id' | 'stage' | 'order' | 'title' | 'desc' | 'minutes' | 'words' | 'grammar'>

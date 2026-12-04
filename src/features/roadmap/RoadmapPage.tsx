@@ -1,16 +1,16 @@
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle2, Circle, CircleDot, Clock, Lock, Star, Table2 } from 'lucide-react'
+import { BookOpenCheck, CheckCircle2, Circle, CircleDot, Clock, Lock, Star, Table2 } from 'lucide-react'
 import { db } from '../../db/db'
 import { listLessons } from '../../content'
-import type { Lesson } from '../../content/types'
+import type { LessonMeta } from "../../content/types"
 import type { LessonProgress } from '../../db/types'
 import { lessonPath } from '../../db/progress'
 import { vi } from '../../i18n/vi'
 import { PageHeader } from '../common/PageHeader'
 
 /** Bài mở khóa khi là bài đầu tiên của giai đoạn hoặc bài liền trước đã học xong */
-export function isUnlocked(lessons: Lesson[], idx: number, byId: Map<string, LessonProgress>): boolean {
+export function isUnlocked(lessons: LessonMeta[], idx: number, byId: Map<string, LessonProgress>): boolean {
   if (idx === 0) return true
   const prev = byId.get(lessons[idx - 1].id)
   return !!prev && (prev.status === 'done' || prev.mastered)
@@ -46,6 +46,11 @@ export function RoadmapPage() {
                   <Table2 size={16} aria-hidden /> {t.pinyinChart}
                 </Link>
               )}
+              {idx === 1 && (
+                <Link to="/ngu-phap" className="btn-ghost mt-3 -ml-2 px-2 text-sm">
+                  <BookOpenCheck size={16} aria-hidden /> {t.grammarLib}
+                </Link>
+              )}
               {lessons.length > 0 ? (
                 <ul className="mt-3 divide-y divide-brand-50 dark:divide-stone-800">
                   {lessons.map((l, i) => {
@@ -62,6 +67,8 @@ export function RoadmapPage() {
                           <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-stone-400">
                             <span>{!unlocked && !p ? t.locked : t.status[status]}</span>
                             {p?.bestScore != null && <span>· {Math.round(p.bestScore * 100)}%</span>}
+                            {l.words && <span>· {t.wordCount(l.words.length)}</span>}
+                            {l.grammar && <span>· {t.grammarCount(l.grammar.length)}</span>}
                             {l.minutes && (
                               <span className="flex items-center gap-0.5">
                                 · <Clock size={11} aria-hidden /> {vi.common.minutes(l.minutes)}

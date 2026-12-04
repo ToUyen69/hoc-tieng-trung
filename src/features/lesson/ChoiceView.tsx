@@ -33,9 +33,11 @@ export function ChoiceView({
               <div className="font-han text-4xl">{item.zh}</div>
             </>
           )}
-          <button type="button" className={audioOnly ? 'btn-primary px-6 py-4' : 'btn-secondary'} onClick={onSpeak} title={`${vi.common.listen} (Space)`}>
-            <Volume2 size={audioOnly ? 24 : 18} aria-hidden /> {vi.common.listen}
-          </button>
+          {item.audio !== '' && (
+            <button type="button" className={audioOnly ? 'btn-primary px-6 py-4' : 'btn-secondary'} onClick={onSpeak} title={`${vi.common.listen} (Space)`}>
+              <Volume2 size={audioOnly ? 24 : 18} aria-hidden /> {vi.common.listen}
+            </button>
+          )}
         </div>
       )}
 

@@ -1,6 +1,7 @@
 // Tải dữ liệu từ vựng / chữ Hán từ public/data (service worker đã cache sẵn nên dùng offline được)
 import { useEffect, useState } from 'react'
 import type { Char, HskLevel, Word } from './types'
+import type { GrammarPoint } from '../content/types'
 
 export const LEVELS: HskLevel[] = [1, 2, 3]
 
@@ -46,3 +47,5 @@ export function useLoad<T>(fn: () => Promise<T>, deps: unknown[]): Loaded<T> {
   }, deps)
   return state
 }
+
+export const loadGrammar = (level: HskLevel) => loadJson<GrammarPoint[]>(`grammar-hsk${level}.json`)

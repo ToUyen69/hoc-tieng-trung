@@ -4,6 +4,8 @@ import { loadAllWords, loadChars, useLoad } from '../../data/load'
 import { vi } from '../../i18n/vi'
 import { speak } from '../../lib/tts'
 import { ReportButton } from '../common/ReportButton'
+import { getLessonMeta } from '../../content'
+import { lessonPath } from '../../db/progress'
 
 export function WordDetailPage() {
   const { id = '' } = useParams()
@@ -17,6 +19,7 @@ export function WordDetailPage() {
   if (data.status === 'error') return <p className="text-red-600">{t.loadFailed}</p>
   const w = data.data.word
   if (!w) return <p>{t.notFound}</p>
+  const lessonMeta = w.lessonId ? getLessonMeta(w.lessonId) : undefined
   const charInfo = [...w.hanzi].map((c) => data.data.chars.find((x) => x.char === c))
 
   return (
@@ -64,6 +67,31 @@ export function WordDetailPage() {
         </dl>
         {w.alsoLevels.length > 0 && <p className="mt-3 text-xs text-stone-500">{t.alsoLevels(w.alsoLevels)}</p>}
       </section>
+
+      {w.examples.length > 0 && (
+        <section className="card" data-testid="word-examples">
+          <h2 className="mb-2 font-bold">{vi.lesson.word.examples}</h2>
+          <ul className="space-y-3">
+            {w.examples.map((ex) => (
+              <li key={ex.zh} className="flex items-start gap-2">
+                <button type="button" className="btn-ghost shrink-0 p-2" onClick={() => void speak(ex.zh)} aria-label={`${vi.common.listen}: ${ex.zh}`}>
+                  <Volume2 size={16} />
+                </button>
+                <div>
+                  <div className="text-sm text-stone-500">{ex.pinyin}</div>
+                  <div className="font-han text-xl">{ex.zh}</div>
+                  <div className="text-sm text-stone-600 dark:text-stone-400">{ex.vi}</div>
+                </div>
+              </li>
+            ))}
+          </ul>
+          {lessonMeta && (
+            <Link to={lessonPath(lessonMeta.id)} className="btn-ghost mt-3 -ml-2 px-2 text-sm">
+              {vi.grammarLib.inLesson(lessonMeta.title)}
+            </Link>
+          )}
+        </section>
+      )}
 
       <section className="card">
         <h2 className="mb-3 font-bold">{t.chars}</h2>

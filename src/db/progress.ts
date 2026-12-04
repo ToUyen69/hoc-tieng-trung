@@ -88,3 +88,22 @@ export async function addMistake(refId: string, text: string): Promise<void> {
 export function lessonPath(lessonId: string, stepIndex = 0, itemIndex = 0): string {
   return `/bai/${lessonId}/${stepIndex + 1}/${itemIndex + 1}`
 }
+
+/** Ghi tiến độ một điểm ngữ pháp: đã học (xem trong bài), đã nắm (tự đánh dấu), số câu luyện đúng */
+export async function updateGrammar(
+  grammarId: string,
+  patch: { learned?: boolean; mastered?: boolean; answered?: boolean; correct?: boolean },
+  now = Date.now(),
+): Promise<void> {
+  await db.transaction('rw', db.grammarProgress, async () => {
+    const g = (await db.grammarProgress.get(grammarId)) ?? { grammarId, learned: false, mastered: false, correct: 0, total: 0, updatedAt: now }
+    if (patch.learned) g.learned = true
+    if (patch.mastered != null) g.mastered = patch.mastered
+    if (patch.answered) {
+      g.total++
+      if (patch.correct) g.correct++
+    }
+    g.updatedAt = now
+    await db.grammarProgress.put(g)
+  })
+}

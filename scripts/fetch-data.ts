@@ -13,6 +13,8 @@ const SOURCES: { file: string; url: string; gunzip?: boolean; unzip?: boolean }[
     (f) => ({ file: `hsk30/${f}`, url: `${HSK}/corpus/syllabus2025/${f}` }),
   ),
   { file: 'hsk30/LICENSE', url: `${HSK}/LICENSE` },
+  // ofou/hsk: bản sao hệ thống tra cứu đề cương HSK 2025, có danh sách ngữ pháp (语法.csv)
+  ...['语法.csv', 'README.md', 'LICENSE'].map((f) => ({ file: `ofou/${f}`, url: `https://raw.githubusercontent.com/ofou/hsk/main/${encodeURIComponent(f)}` })),
   { file: 'hsk30/README.md', url: `${HSK}/README.md` },
   { file: 'cedict/cedict_ts.u8', url: 'https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz', gunzip: true },
   { file: 'cvdict/CVDICT.u8', url: 'https://raw.githubusercontent.com/ph0ngp/CVDICT/main/CVDICT.u8' },

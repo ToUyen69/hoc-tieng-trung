@@ -3,6 +3,8 @@ import { WordListPage } from './features/words/WordListPage'
 import { WordDetailPage } from './features/words/WordDetailPage'
 import { CharDetailPage } from './features/words/CharDetailPage'
 import { PinyinChartPage } from './features/pinyin/PinyinChartPage'
+import { GrammarListPage } from './features/grammar/GrammarListPage'
+import { GrammarDetailPage } from './features/grammar/GrammarDetailPage'
 import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { AppLayout } from './features/layout/AppLayout'
 import { HomePage } from './features/dashboard/HomePage'
@@ -15,7 +17,7 @@ import { ProgressPage } from './features/progress/ProgressPage'
 import { ComingSoon } from './features/common/ComingSoon'
 import { vi } from './i18n/vi'
 import { getPosition, lessonPath } from './db/progress'
-import { FIRST_LESSON_ID, getLesson } from './content'
+import { FIRST_LESSON_ID, getLessonMeta } from './content'
 
 // GitHub Pages không hỗ trợ điều hướng SPA, nên dùng HashRouter (/#/duong-dan)
 export default function App() {
@@ -30,7 +32,8 @@ export default function App() {
           <Route path="on-tap" element={<ComingSoon title={vi.nav.review} desc={vi.placeholder.review} milestone={5} />} />
           <Route path="luyen/*" element={<ComingSoon title={vi.nav.practice} desc={vi.placeholder.practice} milestone={6} />} />
           <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
-          <Route path="ngu-phap" element={<ComingSoon title={vi.nav.grammar} desc={vi.placeholder.grammar} milestone={4} />} />
+          <Route path="ngu-phap" element={<GrammarListPage />} />
+          <Route path="ngu-phap/:id" element={<GrammarDetailPage />} />
           <Route path="tu-vung" element={<WordListPage />} />
           <Route path="bang-pinyin" element={<PinyinChartPage />} />
           <Route path="tu/:id" element={<WordDetailPage />} />
@@ -60,7 +63,7 @@ function ShortcutRedirect() {
     void (async () => {
       if (go === 'hoc-tiep') {
         const p = await getPosition()
-        navigate(p && getLesson(p.lessonId) ? lessonPath(p.lessonId, p.stepIndex, p.itemIndex) : lessonPath(FIRST_LESSON_ID), { replace: true })
+        navigate(p && getLessonMeta(p.lessonId) ? lessonPath(p.lessonId, p.stepIndex, p.itemIndex) : lessonPath(FIRST_LESSON_ID), { replace: true })
       } else if (go === 'on-tap') navigate('/on-tap', { replace: true })
       else if (go === 'luyen-viet') navigate('/luyen/viet', { replace: true })
     })()

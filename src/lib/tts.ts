@@ -46,5 +46,17 @@ export async function speak(text: string, opts: { rate?: number } = {}): Promise
   u.lang = 'zh-CN'
   if (voice) u.voice = voice
   u.rate = opts.rate ?? settings.rate
-  speechSynthesis.speak(u)
+  // Trả về khi đọc xong (có hạn chờ phòng khi trình duyệt không báo onend)
+  await new Promise<void>((resolve) => {
+    const timer = setTimeout(resolve, 2000 + text.length * 500)
+    u.onend = u.onerror = () => {
+      clearTimeout(timer)
+      resolve()
+    }
+    speechSynthesis.speak(u)
+  })
+}
+
+export function stopSpeaking() {
+  if (ttsSupported()) speechSynthesis.cancel()
 }

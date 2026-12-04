@@ -1,0 +1,612 @@
+[
+ {
+  "id": "hsk1-bai-01",
+  "stage": 1,
+  "order": 1,
+  "title": "Bài 1: Xin chào!",
+  "desc": "Chào hỏi, hỏi tên, cảm ơn và tạm biệt",
+  "minutes": 30,
+  "words": [
+   "hsk1-nihao",
+   "hsk1-ni",
+   "hsk1-wo",
+   "hsk1-nin",
+   "hsk1-ta",
+   "hsk1-ta-3",
+   "hsk1-shi-3",
+   "hsk1-jiao",
+   "hsk1-shenme",
+   "hsk1-mingzi",
+   "hsk1-xiexie",
+   "hsk1-bukeqi",
+   "hsk1-zaijian",
+   "hsk1-hao",
+   "hsk1-ne"
+  ],
+  "grammar": [
+   "g1-09",
+   "g1-35",
+   "g1-45",
+   "g1-46",
+   "g1-52"
+  ]
+ },
+ {
+  "id": "hsk1-bai-02",
+  "stage": 1,
+  "order": 2,
+  "title": "Bài 2: Bạn là người nước nào?",
+  "desc": "Hỏi quốc tịch, câu hỏi với 吗, trợ từ 的",
+  "minutes": 30,
+  "words": [
+   "hsk1-ren",
+   "hsk1-zhongguo",
+   "hsk1-guo",
+   "hsk1-na",
+   "hsk1-ma",
+   "hsk1-bu",
+   "hsk1-ye",
+   "hsk1-hen",
+   "hsk1-women",
+   "hsk1-nimen",
+   "hsk1-tamen",
+   "hsk1-men",
+   "hsk1-laoshi",
+   "hsk1-xuesheng",
+   "hsk1-de"
+  ],
+  "grammar": [
+   "g1-02",
+   "g1-24",
+   "g1-47",
+   "g1-48",
+   "g1-60"
+  ]
+ },
+ {
+  "id": "hsk1-bai-03",
+  "stage": 1,
+  "order": 3,
+  "title": "Bài 3: Học tiếng Trung",
+  "desc": "Nói về việc học, động từ năng nguyện 会 / 能, trợ từ 吧",
+  "minutes": 30,
+  "words": [
+   "hsk1-hanyu",
+   "hsk1-zhongwen",
+   "hsk1-hanzi",
+   "hsk1-shuo",
+   "hsk1-hui-2",
+   "hsk1-xue",
+   "hsk1-xuexi",
+   "hsk1-du",
+   "hsk1-xie-2",
+   "hsk1-ting",
+   "hsk1-yidianr",
+   "hsk1-renshi",
+   "hsk1-gaoxing",
+   "hsk1-ba-2",
+   "hsk1-neng"
+  ],
+  "grammar": [
+   "g1-04",
+   "g1-26",
+   "g1-43"
+  ]
+ },
+ {
+  "id": "hsk1-bai-04",
+  "stage": 1,
+  "order": 4,
+  "title": "Bài 4: Số đếm",
+  "desc": "Đếm từ 0 đến hàng nghìn, hỏi số lượng với 几",
+  "minutes": 30,
+  "words": [
+   "hsk1-yi",
+   "hsk1-er",
+   "hsk1-san",
+   "hsk1-si",
+   "hsk1-wu",
+   "hsk1-liu",
+   "hsk1-qi",
+   "hsk1-ba",
+   "hsk1-jiu",
+   "hsk1-shi",
+   "hsk1-ling",
+   "hsk1-bai",
+   "hsk1-qian",
+   "hsk1-liang",
+   "hsk1-ji"
+  ],
+  "grammar": [
+   "g1-11"
+  ]
+ },
+ {
+  "id": "hsk1-bai-05",
+  "stage": 1,
+  "order": 5,
+  "title": "Bài 5: Gia đình tôi",
+  "desc": "Giới thiệu gia đình, câu chữ 有, phó từ 都, liên từ 和",
+  "minutes": 30,
+  "words": [
+   "hsk1-jia",
+   "hsk1-jiaren",
+   "hsk1-baba",
+   "hsk1-mama",
+   "hsk1-gege",
+   "hsk1-jiejie",
+   "hsk1-didi",
+   "hsk1-meimei",
+   "hsk1-you",
+   "hsk1-meiyou",
+   "hsk1-kou",
+   "hsk1-ge-2",
+   "hsk1-he-2",
+   "hsk1-dou",
+   "hsk1-sui"
+  ],
+  "grammar": [
+   "g1-16",
+   "g1-20",
+   "g1-23",
+   "g1-32",
+   "g1-53"
+  ]
+ },
+ {
+  "id": "hsk1-bai-06",
+  "stage": 1,
+  "order": 6,
+  "title": "Bài 6: Nghề nghiệp",
+  "desc": "Hỏi về công việc, hỏi \"ai\", câu hỏi chính phản 是不是",
+  "minutes": 30,
+  "words": [
+   "hsk1-erzi",
+   "hsk1-nver",
+   "hsk1-haizi",
+   "hsk1-xiaopengyou",
+   "hsk1-nan",
+   "hsk1-nv",
+   "hsk1-yisheng",
+   "hsk1-gongzuo",
+   "hsk1-gongsi",
+   "hsk1-xiansheng",
+   "hsk1-nvshi",
+   "hsk1-daxuesheng",
+   "hsk1-xiaoxuesheng",
+   "hsk1-zhongxuesheng",
+   "hsk1-shei"
+  ],
+  "grammar": [
+   "g1-28",
+   "g1-49"
+  ]
+ },
+ {
+  "id": "hsk1-bai-07",
+  "stage": 1,
+  "order": 7,
+  "title": "Bài 7: Ngày tháng",
+  "desc": "Nói ngày, tháng, năm, thứ; số thứ tự với 第",
+  "minutes": 30,
+  "words": [
+   "hsk1-nian",
+   "hsk1-yue",
+   "hsk1-ri",
+   "hsk1-hao-2",
+   "hsk1-xingqi",
+   "hsk1-xingqiri",
+   "hsk1-xingqitian",
+   "hsk1-jintian",
+   "hsk1-mingtian",
+   "hsk1-zuotian",
+   "hsk1-jinnian",
+   "hsk1-mingnian",
+   "hsk1-qunian",
+   "hsk1-tian",
+   "hsk1-di"
+  ],
+  "grammar": [
+   "g1-01",
+   "g1-36",
+   "g1-68",
+   "g1-69"
+  ]
+ },
+ {
+  "id": "hsk1-bai-08",
+  "stage": 1,
+  "order": 8,
+  "title": "Bài 8: Giờ giấc",
+  "desc": "Hỏi và nói giờ, các buổi trong ngày",
+  "minutes": 30,
+  "words": [
+   "hsk1-dian",
+   "hsk1-fen",
+   "hsk1-fenzhong",
+   "hsk1-xiaoshi",
+   "hsk1-ban",
+   "hsk1-xianzai",
+   "hsk1-shihou",
+   "hsk1-shijian",
+   "hsk1-shangwu",
+   "hsk1-xiawu",
+   "hsk1-zhongwu",
+   "hsk1-wanshang",
+   "hsk1-zaoshang",
+   "hsk1-baitian",
+   "hsk1-yiban"
+  ],
+  "grammar": [
+   "g1-14",
+   "g1-44",
+   "g1-70"
+  ]
+ },
+ {
+  "id": "hsk1-bai-09",
+  "stage": 1,
+  "order": 9,
+  "title": "Bài 9: Một ngày của tôi",
+  "desc": "Kể việc hằng ngày, động từ ly hợp, trợ từ 了",
+  "minutes": 30,
+  "words": [
+   "hsk1-qichuang",
+   "hsk1-shui-2",
+   "hsk1-shuijiao",
+   "hsk1-shangban",
+   "hsk1-xiaban",
+   "hsk1-shangke",
+   "hsk1-xiake",
+   "hsk1-qu",
+   "hsk1-xiuxi",
+   "hsk1-zao",
+   "hsk1-wan-2",
+   "hsk1-mang",
+   "hsk1-shi-2",
+   "hsk1-meishi",
+   "hsk1-le"
+  ],
+  "grammar": [
+   "g1-07",
+   "g1-25",
+   "g1-62"
+  ]
+ },
+ {
+  "id": "hsk1-bai-10",
+  "stage": 1,
+  "order": 10,
+  "title": "Bài 10: Ăn gì nhỉ?",
+  "desc": "Món ăn, đồ uống, nói mong muốn với 想 / 要",
+  "minutes": 30,
+  "words": [
+   "hsk1-chi",
+   "hsk1-he",
+   "hsk1-fan",
+   "hsk1-mifan",
+   "hsk1-miantiaor",
+   "hsk1-mianbao",
+   "hsk1-baozi",
+   "hsk1-jiaozi",
+   "hsk1-jidan",
+   "hsk1-niunai",
+   "hsk1-shui",
+   "hsk1-cha",
+   "hsk1-cai",
+   "hsk1-haochi",
+   "hsk1-xiang"
+  ],
+  "grammar": [
+   "g1-05",
+   "g1-37"
+  ]
+ },
+ {
+  "id": "hsk1-bai-11",
+  "stage": 1,
+  "order": 11,
+  "title": "Bài 11: Ở nhà hàng",
+  "desc": "Gọi món, mời mọc, lượng từ 杯, câu cầu khiến với 请 / 吧",
+  "minutes": 30,
+  "words": [
+   "hsk1-zaofan",
+   "hsk1-wufan",
+   "hsk1-wanfan",
+   "hsk1-fandian",
+   "hsk1-zuofan",
+   "hsk1-zuo-2",
+   "hsk1-beizi",
+   "hsk1-shuiguo",
+   "hsk1-pingguo",
+   "hsk1-yao",
+   "hsk1-qing",
+   "hsk1-yixie",
+   "hsk1-xie",
+   "hsk1-duo",
+   "hsk1-zhen"
+  ],
+  "grammar": [
+   "g1-13",
+   "g1-38",
+   "g1-42",
+   "g1-50"
+  ]
+ },
+ {
+  "id": "hsk1-bai-12",
+  "stage": 1,
+  "order": 12,
+  "title": "Bài 12: Đi mua sắm",
+  "desc": "Hỏi giá, nói tiền, lượng từ 件, câu cảm thán 太…了",
+  "minutes": 30,
+  "words": [
+   "hsk1-mai",
+   "hsk1-mai-2",
+   "hsk1-qian-3",
+   "hsk1-kuai",
+   "hsk1-yuan",
+   "hsk1-duoshao",
+   "hsk1-gui",
+   "hsk1-pianyi",
+   "hsk1-dongxi",
+   "hsk1-yifu",
+   "hsk1-jian-2",
+   "hsk1-chuan",
+   "hsk1-shangdian",
+   "hsk1-chaoshi",
+   "hsk1-tai"
+  ],
+  "grammar": [
+   "g1-12",
+   "g1-39",
+   "g1-51",
+   "g1-67"
+  ]
+ },
+ {
+  "id": "hsk1-bai-13",
+  "stage": 1,
+  "order": 13,
+  "title": "Bài 13: Ở đâu?",
+  "desc": "Đại từ chỉ thị này/kia, hỏi nơi chốn với 哪儿, giới từ 在",
+  "minutes": 30,
+  "words": [
+   "hsk1-zhe",
+   "hsk1-na-2",
+   "hsk1-zhege",
+   "hsk1-nage-2",
+   "hsk1-zhexie",
+   "hsk1-naxie-2",
+   "hsk1-zheli",
+   "hsk1-nali-2",
+   "hsk1-zher",
+   "hsk1-nar-2",
+   "hsk1-nage",
+   "hsk1-naxie",
+   "hsk1-nali",
+   "hsk1-nar",
+   "hsk1-zai-2"
+  ],
+  "grammar": [
+   "g1-08",
+   "g1-10",
+   "g1-21"
+  ]
+ },
+ {
+  "id": "hsk1-bai-14",
+  "stage": 1,
+  "order": 14,
+  "title": "Bài 14: Trên, dưới, trước, sau",
+  "desc": "Danh từ phương vị, câu tồn tại với 有 / 是",
+  "minutes": 30,
+  "words": [
+   "hsk1-shang",
+   "hsk1-xia",
+   "hsk1-qian-2",
+   "hsk1-hou",
+   "hsk1-li",
+   "hsk1-wai",
+   "hsk1-waibian",
+   "hsk1-bian",
+   "hsk1-zhebian",
+   "hsk1-nabian",
+   "hsk1-zhuozi",
+   "hsk1-yizi",
+   "hsk1-shu",
+   "hsk1-da",
+   "hsk1-xiao"
+  ],
+  "grammar": [
+   "g1-03",
+   "g1-34",
+   "g1-54",
+   "g1-55"
+  ]
+ },
+ {
+  "id": "hsk1-bai-15",
+  "stage": 1,
+  "order": 15,
+  "title": "Bài 15: Ở trường",
+  "desc": "Trường lớp, xin phép với 可以, câu hai tân ngữ với 给",
+  "minutes": 30,
+  "words": [
+   "hsk1-xuexiao",
+   "hsk1-daxue",
+   "hsk1-xiaoxue",
+   "hsk1-zhongxue",
+   "hsk1-tongxue",
+   "hsk1-ke",
+   "hsk1-shudian",
+   "hsk1-wen",
+   "hsk1-wenti",
+   "hsk1-qingwen",
+   "hsk1-zhidao",
+   "hsk1-keyi",
+   "hsk1-zi",
+   "hsk1-gei",
+   "hsk1-buyao"
+  ],
+  "grammar": [
+   "g1-06",
+   "g1-58"
+  ]
+ },
+ {
+  "id": "hsk1-bai-16",
+  "stage": 1,
+  "order": 16,
+  "title": "Bài 16: Đi lại",
+  "desc": "Phương tiện giao thông, câu liên động",
+  "minutes": 30,
+  "words": [
+   "hsk1-che",
+   "hsk1-chuzuche",
+   "hsk1-huoche",
+   "hsk1-feiji",
+   "hsk1-kaiche",
+   "hsk1-kai",
+   "hsk1-zuo",
+   "hsk1-shangxue",
+   "hsk1-lai",
+   "hsk1-hui",
+   "hsk1-dao",
+   "hsk1-zhu",
+   "hsk1-zenme",
+   "hsk1-jian",
+   "hsk1-fangjian"
+  ],
+  "grammar": [
+   "g1-30",
+   "g1-40",
+   "g1-56",
+   "g1-57"
+  ]
+ },
+ {
+  "id": "hsk1-bai-17",
+  "stage": 1,
+  "order": 17,
+  "title": "Bài 17: Sở thích",
+  "desc": "Nói về sở thích: phim ảnh, âm nhạc, thú cưng",
+  "minutes": 30,
+  "words": [
+   "hsk1-xihuan",
+   "hsk1-ai",
+   "hsk1-kan",
+   "hsk1-dianying",
+   "hsk1-dianyingyuan",
+   "hsk1-dianshi",
+   "hsk1-chang",
+   "hsk1-ge",
+   "hsk1-haoting",
+   "hsk1-haokan",
+   "hsk1-wan",
+   "hsk1-haowanr",
+   "hsk1-dushu",
+   "hsk1-gou",
+   "hsk1-mao"
+  ],
+  "grammar": [
+   "g1-29",
+   "g1-31"
+  ]
+ },
+ {
+  "id": "hsk1-bai-18",
+  "stage": 1,
+  "order": 18,
+  "title": "Bài 18: Gọi điện cho bạn",
+  "desc": "Gọi điện thoại, hành động đang diễn ra với 在…呢",
+  "minutes": 30,
+  "words": [
+   "hsk1-dadianhua",
+   "hsk1-dianhua",
+   "hsk1-shouji",
+   "hsk1-wei",
+   "hsk1-pengyou",
+   "hsk1-nanpengyou",
+   "hsk1-nvpengyou",
+   "hsk1-zhao",
+   "hsk1-kanjian",
+   "hsk1-tingjian",
+   "hsk1-shuohua",
+   "hsk1-juede",
+   "hsk1-piaoliang",
+   "hsk1-duibuqi",
+   "hsk1-meiguanxi"
+  ],
+  "grammar": [
+   "g1-27",
+   "g1-33",
+   "g1-59",
+   "g1-65",
+   "g1-66"
+  ]
+ },
+ {
+  "id": "hsk1-bai-19",
+  "stage": 1,
+  "order": 19,
+  "title": "Bài 19: Thời tiết và sức khỏe",
+  "desc": "Thời tiết, ốm đau, phó từ chỉ mức độ, 了 chỉ thay đổi",
+  "minutes": 30,
+  "words": [
+   "hsk1-tianqi",
+   "hsk1-leng",
+   "hsk1-re",
+   "hsk1-xiayu",
+   "hsk1-yu",
+   "hsk1-xue-2",
+   "hsk1-bing",
+   "hsk1-shengbing",
+   "hsk1-kanbing",
+   "hsk1-zenmeyang",
+   "hsk1-feichang",
+   "hsk1-youdianr",
+   "hsk1-zai",
+   "hsk1-zhengzai",
+   "hsk1-yiyuan"
+  ],
+  "grammar": [
+   "g1-15",
+   "g1-17",
+   "g1-18",
+   "g1-63",
+   "g1-64"
+  ]
+ },
+ {
+  "id": "hsk1-bai-20",
+  "stage": 1,
+  "order": 20,
+  "title": "Bài 20: Nhà mới của A Lan",
+  "desc": "Ôn tập: nhà mới, thú cưng; 还, 一下, giới từ 对",
+  "minutes": 30,
+  "words": [
+   "hsk1-hai",
+   "hsk1-shao",
+   "hsk1-ta-2",
+   "hsk1-tamen-2",
+   "hsk1-xin",
+   "hsk1-yixia",
+   "hsk1-youde",
+   "hsk1-youxie",
+   "hsk1-zhi",
+   "hsk1-dian-2",
+   "hsk1-dui",
+   "hsk1-tamen-3",
+   "hsk1-dajia",
+   "hsk1-ben",
+   "hsk1-diannao"
+  ],
+  "grammar": [
+   "g1-19",
+   "g1-22",
+   "g1-41",
+   "g1-61"
+  ]
+ }
+]

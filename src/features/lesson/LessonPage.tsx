@@ -2,10 +2,11 @@ import { useCallback, useEffect, useRef } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, ArrowRight, Save, X } from 'lucide-react'
-import { getLesson } from '../../content'
+import { loadLesson } from '../../content'
+import { useLoad } from '../../data/load'
 import { isGraded, type Lesson, type LessonItem } from '../../content/types'
 import { db } from '../../db/db'
-import { addMistake, answerKey, lessonPath, recordAnswer, savePosition } from '../../db/progress'
+import { addMistake, answerKey, lessonPath, recordAnswer, savePosition, updateGrammar } from '../../db/progress'
 import { vi } from '../../i18n/vi'
 import { sessionTracker } from '../../lib/session'
 import { requestPersistOnce } from '../../lib/persist'
@@ -18,11 +19,17 @@ import { InputView, checkInput } from './InputView'
 import { StrokeView } from './StrokeView'
 import { SpeakView } from './SpeakView'
 import { SummaryView } from './SummaryView'
+import { WordView } from './WordView'
+import { DialogueView } from './DialogueView'
+import { GrammarCard } from '../common/GrammarCard'
+import { Sparkles } from 'lucide-react'
 import { XP_PER_CORRECT } from './score'
 
 export function LessonPage() {
   const { lessonId = '', step, item } = useParams()
-  const lesson = getLesson(lessonId)
+  const loaded = useLoad(() => loadLesson(lessonId), [lessonId])
+  if (loaded.status === 'loading') return <p className="p-8 text-stone-500">{vi.lesson.loading}</p>
+  const lesson = loaded.status === 'ok' ? loaded.data : undefined
   if (!lesson) return <p className="p-8">{vi.lesson.notFound}</p>
 
   const s = clamp(Number(step) - 1 || 0, 0, lesson.steps.length - 1)
@@ -36,6 +43,8 @@ function soundOf(it: LessonItem | undefined): string | undefined {
   if (!it) return undefined
   if (it.kind === 'stroke') return it.char
   if (it.kind === 'speak') return it.audio
+  if (it.kind === 'word') return it.word.hanzi
+  if (it.kind === 'grammar' || it.kind === 'dialogue') return undefined
   return it.audio ?? it.zh
 }
 
@@ -91,6 +100,8 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
       void requestPersistOnce() // lần lưu quan trọng đầu tiên, trong thao tác của người dùng
       void playFeedback(correct)
       await recordAnswer(lesson.id, stepIndex, itemIndex, { choice, correct }, current.skill)
+      const g = current.id.match(/^(g\d-\d{2})-q/)
+      if (g) await updateGrammar(g[1], { answered: true, correct })
       if (correct) await sessionTracker.addXp(XP_PER_CORRECT)
       else await addMistake(`${lesson.id}:${current.id}`, current.prompt + (current.zh ? ` — ${current.zh}` : ''))
     },
@@ -122,7 +133,14 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
     return () => window.removeEventListener('keydown', onKey)
   }, [navigate])
 
-  const contentId = current && 'id' in current ? `${lesson.id}:${current.id}` : `${lesson.id}:${itemKey}`
+  const contentId =
+    current?.kind === 'word'
+      ? `word:${current.word.id}`
+      : current?.kind === 'grammar'
+        ? `grammar:${current.point.id}`
+        : current && 'id' in current
+          ? `${lesson.id}:${current.id}`
+          : `${lesson.id}:${itemKey}`
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 py-4 sm:px-6">
@@ -134,6 +152,11 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
           <div className="truncate text-sm font-semibold">{lesson.title}</div>
           <StepBar lesson={lesson} stepIndex={stepIndex} />
         </div>
+        {lesson.aiWritten && (
+          <span className="hidden items-center gap-1 rounded-full bg-lilac-100 px-2 py-0.5 text-xs font-semibold text-lilac-700 sm:flex dark:bg-stone-800 dark:text-lilac-200" title={vi.lesson.aiBadgeTitle} data-testid="ai-badge">
+            <Sparkles size={12} aria-hidden /> {vi.lesson.aiBadge}
+          </span>
+        )}
         <span className="hidden items-center gap-1 text-xs text-stone-400 sm:flex" title={vi.lesson.savedAuto}>
           <Save size={14} aria-hidden /> {vi.lesson.savedAuto}
         </span>
@@ -163,6 +186,12 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
           <StrokeView key={itemKey} item={current} contentId={contentId} />
         ) : current?.kind === 'speak' ? (
           <SpeakView key={itemKey} item={current} contentId={contentId} />
+        ) : current?.kind === 'word' ? (
+          <WordView key={itemKey} item={current} contentId={contentId} />
+        ) : current?.kind === 'grammar' ? (
+          <GrammarStepView key={itemKey} point={current.point} />
+        ) : current?.kind === 'dialogue' ? (
+          <DialogueView key={itemKey} item={current} contentId={contentId} />
         ) : null}
       </section>
 
@@ -179,6 +208,13 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
       </footer>
     </div>
   )
+}
+
+function GrammarStepView({ point }: { point: import('../../content/types').GrammarPoint }) {
+  useEffect(() => {
+    void updateGrammar(point.id, { learned: true })
+  }, [point.id])
+  return <GrammarCard point={point} showLibraryLink />
 }
 
 function StepBar({ lesson, stepIndex }: { lesson: Lesson; stepIndex: number }) {
