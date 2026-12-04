@@ -15,6 +15,17 @@ npm run build        # đóng gói bản chính thức vào dist/
 npx vite preview --port 4173   # chạy bản đã đóng gói (có service worker, cài app được)
 ```
 
+## Dữ liệu từ vựng (Mốc 2)
+
+Dữ liệu đã build sẵn nằm trong `public/data/` (đã commit), không cần chạy lại khi chỉ sửa giao diện.
+
+```powershell
+npm run data:fetch   # tải nguồn gốc vào data/raw/ (hsk30, CC-CEDICT, Make Me a Hanzi, Unihan, font Noto Sans SC)
+npm run data:build   # tạo public/data/*.json, file nét chữ, báo cáo data/report.md và font chữ Hán cắt gọn
+```
+
+Phần do AI soạn tay nằm ở `data/curated/`: âm Hán Việt theo từng cách đọc (`hanviet.tsv`), nghĩa tiếng Việt + đánh dấu "Hán Việt quen thuộc" / "bẫy Hán Việt" (`meanings-hsk*.tsv`), và ghi đè nghĩa tiếng Anh (`english-overrides.tsv`). Script dừng với lỗi nếu thiếu số lượng hoặc thiếu pinyin / nghĩa / Hán Việt.
+
 ## Kiểm thử
 
 ```powershell
@@ -25,8 +36,11 @@ npm run test:e2e     # build + test luồng chính bằng Playwright, chạy tr�
 ## Cấu trúc thư mục
 
 ```
-data/raw/        dữ liệu gốc tải về (Mốc 2)
-scripts/         build-data, validate-content (Mốc 2, 4)
+data/raw/        dữ liệu gốc tải về (không commit)
+data/curated/    phần soạn tay: Hán Việt, nghĩa tiếng Việt, ghi đè
+data/report.md   báo cáo kiểm tra dữ liệu
+public/data/     JSON từ vựng, chữ Hán, nét chữ (do build-data tạo)
+scripts/         fetch-data, build-data, build-font
 src/content/     nội dung bài học dạng JSON
 src/db/          Dexie: schema, migration, tự lưu, sao lưu/khôi phục
 src/features/    các màn hình theo tính năng

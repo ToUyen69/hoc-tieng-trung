@@ -1,4 +1,7 @@
 import { useEffect } from 'react'
+import { WordListPage } from './features/words/WordListPage'
+import { WordDetailPage } from './features/words/WordDetailPage'
+import { CharDetailPage } from './features/words/CharDetailPage'
 import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { AppLayout } from './features/layout/AppLayout'
 import { HomePage } from './features/dashboard/HomePage'
@@ -27,6 +30,9 @@ export default function App() {
           <Route path="luyen/*" element={<ComingSoon title={vi.nav.practice} desc={vi.placeholder.practice} milestone={6} />} />
           <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
           <Route path="ngu-phap" element={<ComingSoon title={vi.nav.grammar} desc={vi.placeholder.grammar} milestone={4} />} />
+          <Route path="tu-vung" element={<WordListPage />} />
+          <Route path="tu/:id" element={<WordDetailPage />} />
+          <Route path="chu/:char" element={<CharDetailPage />} />
           <Route path="so-tay" element={<ComingSoon title={vi.nav.notebook} desc={vi.placeholder.notebook} milestone={5} />} />
           <Route path="thi-thu" element={<ComingSoon title={vi.nav.mockTest} desc={vi.placeholder.mockTest} milestone={9} />} />
           <Route path="tien-do" element={<ProgressPage />} />

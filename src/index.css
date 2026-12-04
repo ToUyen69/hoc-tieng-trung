@@ -6,13 +6,20 @@
 @import "@fontsource/quicksand/600.css";
 @import "@fontsource/quicksand/700.css";
 
+/* Noto Sans SC bản cắt gọn chỉ gồm chữ app dùng (scripts/build-font.ts) — giấy phép SIL OFL 1.1 */
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("./assets/fonts/noto-sans-sc-subset.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-sans: "Be Vietnam Pro", system-ui, "Segoe UI", sans-serif;
   /* Chữ tròn, dễ thương cho tiêu đề */
   --font-display: "Quicksand", "Be Vietnam Pro", system-ui, sans-serif;
-  /* Noto Sans SC bản cắt gọn (tự host) được nạp ở src/fonts.css */
   --font-han: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", sans-serif;
 
   /* Hồng pastel — màu chủ đạo */
