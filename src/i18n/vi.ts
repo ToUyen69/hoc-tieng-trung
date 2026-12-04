@@ -438,7 +438,8 @@ export const vi = {
       { name: 'pitchy — đo cao độ giọng cho đồ thị thanh điệu (chạy trên máy)', license: 'MIT', url: 'https://github.com/ianprime0509/pitchy' },
       { name: 'pinyin-pro — chọn chữ đọc mẫu cho từng âm tiết pinyin', license: 'MIT', url: 'https://github.com/zh-lx/pinyin-pro' },
       { name: 'Make Me a Hanzi (dictionary.txt) — bộ thủ, cấu tạo chữ', license: 'LGPL 3.0 (đồ họa nét: Arphic Public License)', url: 'https://github.com/skishore/makemeahanzi' },
-      { name: 'Be Vietnam Pro, Noto Sans SC — phông chữ', license: 'SIL Open Font License', url: 'https://fonts.google.com/' },
+      { name: 'ts-fsrs — thuật toán ôn tập ngắt quãng FSRS', license: 'MIT', url: 'https://github.com/open-spaced-repetition/ts-fsrs' },
+      { name: 'Be Vietnam Pro, Quicksand, Noto Sans SC — phông chữ', license: 'SIL Open Font License', url: 'https://fonts.google.com/' },
     ],
     privacyTitle: 'Quyền riêng tư',
     privacy:
