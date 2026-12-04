@@ -487,7 +487,7 @@ function ResultView({ exam, score, answers, savedMistakes }: { exam: Exam; score
   const [onlyWrong, setOnlyWrong] = useState(true)
   const pct = score.total ? Math.round((score.correct / score.total) * 100) : 0
   const pass = score.total > 0 && score.correct / score.total >= PASS_RATIO
-  let n = 0
+  const numbered = exam.sections.flatMap((s) => s.questions.map((q) => ({ q, skill: s.skill }))).map((x, i) => ({ ...x, n: i + 1 }))
   return (
     <div className="space-y-4" data-testid="exam-result">
       <PageHeader title={`${t.result} · ${t.level(exam.level)} · ${t.paper(exam.no)}`} />
@@ -544,9 +544,7 @@ function ResultView({ exam, score, answers, savedMistakes }: { exam: Exam; score
           </div>
         </div>
         <ol className="space-y-3">
-          {exam.sections.flatMap((s) =>
-            s.questions.map((q) => {
-              n++
+          {numbered.map(({ q, skill, n }) => {
               const ok = isCorrect(q, answers[q.id])
               if (onlyWrong && ok) return null
               return (
@@ -555,7 +553,7 @@ function ResultView({ exam, score, answers, savedMistakes }: { exam: Exam; score
                     {ok ? <CheckCircle2 size={18} className="shrink-0 text-emerald-500" aria-label="Đúng" /> : <XCircle size={18} className="shrink-0 text-rose-500" aria-label="Sai" />}
                     <div className="min-w-0 space-y-1">
                       <div className="font-semibold">
-                        {t.question(n)} · {t.skills[s.skill]}
+                        {t.question(n)} · {t.skills[skill]}
                         <span className="font-han ml-2 font-normal">{questionLabel(q)}</span>
                       </div>
                       <div>
@@ -566,8 +564,7 @@ function ResultView({ exam, score, answers, savedMistakes }: { exam: Exam; score
                   </div>
                 </li>
               )
-            }),
-          )}
+            })}
         </ol>
       </section>
     </div>
