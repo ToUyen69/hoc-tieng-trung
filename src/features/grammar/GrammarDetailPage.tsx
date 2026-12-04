@@ -5,6 +5,7 @@ import { ArrowLeft, RotateCcw, Star } from 'lucide-react'
 import { db } from '../../db/db'
 import { updateGrammar, lessonPath } from '../../db/progress'
 import { loadGrammar, useLoad } from '../../data/load'
+import type { HskLevel } from '../../data/types'
 import { getLessonMeta } from '../../content'
 import type { ChoiceItem } from '../../content/types'
 import type { AnswerRecord } from '../../db/types'
@@ -16,7 +17,9 @@ import { ChoiceView } from '../lesson/ChoiceView'
 export function GrammarDetailPage() {
   const { id = '' } = useParams()
   const t = vi.grammarLib
-  const data = useLoad(() => loadGrammar(1), [])
+  // mã điểm ngữ pháp dạng g{cấp}-{số}, ví dụ g2-71
+  const level = (Number(/^g(\d)-/.exec(id)?.[1]) || 1) as HskLevel
+  const data = useLoad(() => loadGrammar(level), [level])
   const progress = useLiveQuery(() => db.grammarProgress.get(id), [id])
 
   if (data.status === 'loading') return <p className="text-stone-500">{vi.common.loading}</p>
@@ -28,7 +31,7 @@ export function GrammarDetailPage() {
 
   return (
     <article className="space-y-4">
-      <Link to="/ngu-phap" className="btn-ghost -ml-2 px-2">
+      <Link to={level === 1 ? '/ngu-phap' : `/ngu-phap?cap=${level}`} className="btn-ghost -ml-2 px-2">
         <ArrowLeft size={18} aria-hidden /> {t.back}
       </Link>
       <GrammarCard point={point} />

@@ -1,0 +1,174 @@
+# Truyện đọc HSK 3 — nội dung do AI soạn, chỉ dùng từ HSK 1–3 (và vài tên riêng cho phép).
+# @số emoji 中文标题 | Tiêu đề tiếng Việt
+# Mỗi dòng: câu tiếng Trung | bản dịch. Dòng trống = sang đoạn mới.
+# Q câu hỏi | dịch câu hỏi | đáp án đúng | phương án sai...
+
+@01 🏠 搬家 | Chuyển nhà
+上个月，我们家搬到了一个新小区。 | Tháng trước, nhà mình chuyển đến một khu nhà mới.
+新房子在十二层，有电梯，很方便。 | Nhà mới ở tầng mười hai, có thang máy, rất tiện.
+小区的环境很好，附近有超市，也有公园。 | Môi trường trong khu rất tốt, gần đó có siêu thị, cũng có công viên.
+
+搬家那天，我们累坏了。 | Hôm chuyển nhà, cả nhà mệt rã rời.
+邻居王阿姨看见了，马上过来帮忙。 | Hàng xóm là cô Vương nhìn thấy, lập tức sang giúp.
+她还给我们做了一盘饺子。 | Cô ấy còn làm cho nhà mình một đĩa sủi cảo.
+妈妈说：“有这么热情的邻居，真好！” | Mẹ nói: "Có hàng xóm nhiệt tình như vậy, thật tốt!"
+Q 新房子在几层？ | Nhà mới ở tầng mấy? | 十二层 | 十层 | 二层 | 二十层
+Q 王阿姨给他们做了什么？ | Cô Vương làm gì cho họ? | 一盘饺子 | 一碗面条 | 一个蛋糕 | 一杯茶
+
+@02 📖 一本旧词典 | Cuốn từ điển cũ
+我有一本很旧的词典。 | Mình có một cuốn từ điển rất cũ.
+这是我初中的时候，爷爷送给我的。 | Đây là quà ông tặng mình hồi học cấp hai.
+词典已经很旧了，可是我一直不愿意换。 | Từ điển đã rất cũ, nhưng mình vẫn luôn không muốn đổi.
+
+每次查词典的时候，我就会想起爷爷。 | Mỗi lần tra từ điển, mình lại nhớ đến ông.
+爷爷说过：“只要每天学一点儿，就一定能学好。” | Ông từng nói: "Chỉ cần mỗi ngày học một chút, nhất định sẽ học tốt."
+现在我的汉语水平越来越高了。 | Bây giờ trình độ tiếng Trung của mình ngày càng cao.
+我想，这里面也有爷爷的帮助。 | Mình nghĩ, trong đó cũng có sự giúp đỡ của ông.
+Q 词典是谁送的？ | Từ điển do ai tặng? | 爷爷 | 爸爸 | 老师 | 朋友
+Q 爷爷说了什么？ | Ông đã nói gì? | 每天学一点儿就能学好 | 要多玩游戏 | 不用学习 | 要买新词典
+
+@03 🚲 丢了的自行车 | Chiếc xe đạp bị mất
+有一天放学后，小明发现他的自行车不见了。 | Một hôm sau giờ tan học, Tiểu Minh phát hiện xe đạp của mình không thấy đâu.
+他着急地到处找，可是哪儿都没有。 | Cậu ấy sốt ruột đi tìm khắp nơi, nhưng ở đâu cũng không có.
+他想：“是不是被别人骑走了？” | Cậu ấy nghĩ: "Có phải bị người khác đạp đi rồi không?"
+
+这时候，同学小李跑过来说：“对不起！” | Lúc này, bạn Tiểu Lý chạy đến nói: "Xin lỗi!"
+“我的车坏了，就借你的车去买了一瓶水。” | "Xe mình hỏng, nên mượn xe bạn đi mua một chai nước."
+小明笑了：“没关系，下次先跟我说一声就行。” | Tiểu Minh cười: "Không sao, lần sau báo mình một tiếng là được."
+Q 自行车被谁骑走了？ | Xe đạp bị ai đạp đi? | 同学小李 | 老师 | 弟弟 | 不知道
+Q 小李为什么借车？ | Vì sao Tiểu Lý mượn xe? | 去买水 | 去医院 | 回家 | 去图书馆
+
+@04 🐼 看大熊猫 | Đi xem gấu trúc
+假期的时候，阿兰和朋友们一起去动物园。 | Kỳ nghỉ, A Lan cùng các bạn đi vườn thú.
+她最想看的动物是大熊猫。 | Con vật cô ấy muốn xem nhất là gấu trúc.
+动物园里游客很多，大家都在等。 | Trong vườn thú rất đông khách, mọi người đều đang chờ.
+
+等了半天，她们终于看见了大熊猫。 | Đợi mãi, cuối cùng họ cũng thấy gấu trúc.
+一只大熊猫在吃东西，一只在树上睡觉。 | Một con gấu trúc đang ăn, một con đang ngủ trên cây.
+它们看起来又胖又可爱，大家都开心极了。 | Chúng trông vừa béo vừa đáng yêu, mọi người đều vui vô cùng.
+阿兰照了很多照片，发给了妈妈。 | A Lan chụp rất nhiều ảnh, gửi cho mẹ.
+Q 阿兰最想看什么动物？ | A Lan muốn xem con vật nào nhất? | 大熊猫 | 马 | 羊 | 猫
+Q 一只大熊猫在哪儿睡觉？ | Một con gấu trúc ngủ ở đâu? | 树上 | 草地上 | 河边 | 房子里
+
+@05 ☔ 一把伞 | Một chiếc ô
+早上出门的时候，天气很好，太阳也很大。 | Sáng lúc ra khỏi nhà, trời rất đẹp, nắng cũng to.
+妈妈说：“今天可能会下雨，你最好带一把伞。” | Mẹ nói: "Hôm nay có thể mưa, con tốt nhất nên mang một chiếc ô."
+我觉得不会下雨，就没带。 | Mình nghĩ sẽ không mưa, nên không mang.
+
+下午放学的时候，突然刮起了大风，然后下起了大雨。 | Chiều lúc tan học, đột nhiên nổi gió to, sau đó mưa to.
+我站在学校门口，不知道怎么办。 | Mình đứng ở cổng trường, không biết làm sao.
+这时候，我看见妈妈拿着伞向我走过来。 | Lúc đó, mình thấy mẹ cầm ô đi về phía mình.
+从那天起，我出门都会看一下天气。 | Từ hôm đó, mỗi lần ra ngoài mình đều xem thời tiết.
+Q “我”为什么没带伞？ | Vì sao "mình" không mang ô? | 觉得不会下雨 | 伞丢了 | 忘了 | 没有伞
+Q 谁给“我”送伞？ | Ai mang ô cho "mình"? | 妈妈 | 爸爸 | 同学 | 老师
+
+@06 🎤 新年晚会 | Tiệc năm mới
+学校要开新年晚会，每个班都要准备一个节目。 | Trường sắp tổ chức tiệc năm mới, lớp nào cũng phải chuẩn bị một tiết mục.
+我们班决定表演唱歌和跳舞。 | Lớp mình quyết định biểu diễn hát và múa.
+可是小明很害怕，他从来没在大家面前表演过。 | Nhưng Tiểu Minh rất sợ, cậu ấy chưa từng biểu diễn trước mọi người.
+
+同学们都关心他，每天放学后跟他一起练习。 | Các bạn đều quan tâm cậu ấy, ngày nào tan học cũng luyện cùng cậu.
+晚会那天，小明一边唱歌，一边跳舞，表演得好极了。 | Hôm tiệc, Tiểu Minh vừa hát vừa múa, biểu diễn tuyệt vời.
+表演结束以后，大家都为他感到高兴。 | Biểu diễn xong, mọi người đều vui cho cậu ấy.
+Q 他们班表演什么节目？ | Lớp họ biểu diễn tiết mục gì? | 唱歌和跳舞 | 讲故事 | 打篮球 | 画画
+Q 小明为什么害怕？ | Vì sao Tiểu Minh sợ? | 没在大家面前表演过 | 生病了 | 不会唱歌 | 没有衣服
+
+@07 🍉 买西瓜 | Mua dưa hấu
+夏天到了，天气越来越热。 | Mùa hè đến rồi, trời ngày càng nóng.
+爸爸让我去超市买一个西瓜。 | Bố bảo mình đi siêu thị mua một quả dưa hấu.
+超市里的西瓜个个都很大，我不知道该选哪个。 | Dưa hấu trong siêu thị quả nào cũng to, mình không biết nên chọn quả nào.
+
+一位阿姨告诉我：“声音好听的西瓜比较甜。” | Một cô nói với mình: "Quả dưa hấu nào gõ nghe tiếng hay thì ngọt hơn."
+我照她说的选了一个，一共二十八块。 | Mình làm theo lời cô ấy chọn một quả, tổng cộng hai mươi tám tệ.
+回到家，我们一起尝了尝，真的又甜又新鲜！ | Về đến nhà, cả nhà cùng nếm thử, quả thật vừa ngọt vừa tươi!
+Q 西瓜多少钱？ | Quả dưa hấu bao nhiêu tiền? | 二十八块 | 十八块 | 八块 | 三十块
+Q 阿姨说怎样的西瓜比较甜？ | Cô ấy nói dưa hấu thế nào thì ngọt? | 声音好听的 | 最大的 | 最小的 | 最便宜的
+
+@08 🏥 照顾奶奶 | Chăm sóc bà
+上个星期，奶奶感冒发烧，住院了。 | Tuần trước, bà bị cảm sốt, phải nằm viện.
+爸爸妈妈工作很忙，我就请了两天假去照顾她。 | Bố mẹ bận việc, mình xin nghỉ hai ngày để chăm bà.
+我每天给奶奶读报纸，跟她聊天儿。 | Ngày nào mình cũng đọc báo cho bà nghe, trò chuyện với bà.
+
+医生检查以后说：“病人好多了，明天就能出院。” | Bác sĩ khám xong nói: "Bệnh nhân đỡ nhiều rồi, mai có thể ra viện."
+奶奶笑着对我说：“有你在身边，我一点儿也不担心。” | Bà nắm tay mình nói: "Có cháu ở bên, bà chẳng lo chút nào."
+我心里也很高兴。 | Trong lòng mình cũng rất vui.
+Q 奶奶为什么住院？ | Vì sao bà nằm viện? | 感冒发烧 | 腿疼 | 牙疼 | 眼睛不好
+Q “我”每天给奶奶做什么？ | Mỗi ngày "mình" làm gì cho bà? | 读报纸，聊天儿 | 做蛋糕 | 唱歌 | 打扫房间
+
+@09 🚄 坐高铁去上海 | Đi tàu cao tốc đến Thượng Hải
+周末，我和同事坐高铁去上海开会。 | Cuối tuần, mình và đồng nghiệp đi tàu cao tốc đến Thượng Hải họp.
+我们早上七点出发，检票以后就上了车。 | Bảy giờ sáng chúng mình xuất phát, soát vé xong là lên tàu.
+高铁又快又安静，比坐飞机还方便。 | Tàu cao tốc vừa nhanh vừa yên tĩnh, còn tiện hơn đi máy bay.
+
+在车上，同事一边看电子书，一边听音乐。 | Trên tàu, đồng nghiệp vừa đọc sách điện tử vừa nghe nhạc.
+我看着外面，发现路边的树都变了颜色。 | Mình nhìn ra ngoài, phát hiện cây bên đường đều đã đổi màu.
+大概四个半小时以后，我们就到上海了。 | Khoảng bốn tiếng rưỡi sau, chúng mình đã đến Thượng Hải.
+Q 他们去上海做什么？ | Họ đến Thượng Hải làm gì? | 开会 | 旅游 | 看朋友 | 买东西
+Q 坐高铁大概要多长时间？ | Đi tàu cao tốc mất khoảng bao lâu? | 四个半小时 | 两个小时 | 一个小时 | 七个小时
+
+@10 ✉️ 一封信 | Một lá thư
+现在大家都用手机聊天儿，很少有人写信了。 | Bây giờ ai cũng dùng điện thoại để trò chuyện, rất ít người viết thư.
+可是我的同学阿兰还是喜欢写信。 | Nhưng bạn học A Lan của mình vẫn thích viết thư.
+她说：“写信的时候，可以慢慢想自己想说的。” | Cô ấy nói: "Khi viết thư, có thể từ từ nghĩ điều mình muốn nói."
+
+上个月我过生日，收到了阿兰的一封信。 | Tháng trước sinh nhật mình, mình nhận được một lá thư của A Lan.
+信里写着：“谢谢你一直在我身边，我们是最好的朋友。” | Trong thư viết: "Cảm ơn bạn luôn ở bên mình, chúng mình là bạn tốt nhất."
+我把这封信放在了我的桌子上，每天都能看见。 | Mình để lá thư này trên bàn của mình, ngày nào cũng nhìn thấy.
+Q 阿兰喜欢做什么？ | A Lan thích làm gì? | 写信 | 打电话 | 玩游戏 | 拍照
+Q “我”把信放在哪儿？ | "Mình" để lá thư ở đâu? | 桌子上 | 书包里 | 冰箱上 | 沙发上
+
+@11 🏸 坚持锻炼 | Kiên trì rèn luyện
+我以前身体不太好，常常感冒。 | Trước đây sức khỏe mình không tốt lắm, hay bị cảm.
+医生说：“你需要多锻炼身体。” | Bác sĩ nói: "Bạn cần rèn luyện thân thể nhiều hơn."
+从那天起，我每天下班以后去体育馆打羽毛球。 | Từ hôm đó, ngày nào tan làm mình cũng đến nhà thi đấu đánh cầu lông.
+
+开始的时候，我打了十分钟就累了。 | Lúc đầu, mình đánh mười phút là mệt.
+可是我一直坚持下来，现在能打一个多小时。 | Nhưng mình luôn kiên trì, bây giờ đánh được hơn một tiếng.
+今年我几乎没有生病。 | Năm nay mình gần như không bị ốm.
+我认为，只有坚持，才能有健康的身体。 | Mình cho rằng, chỉ có kiên trì mới có cơ thể khỏe mạnh.
+Q “我”每天去体育馆做什么？ | Mỗi ngày "mình" đến nhà thi đấu làm gì? | 打羽毛球 | 游泳 | 跑步 | 打网球
+Q 现在“我”能打多长时间？ | Bây giờ "mình" đánh được bao lâu? | 一个多小时 | 十分钟 | 半个小时 | 两个小时
+
+@12 🗺️ 走错路 | Đi nhầm đường
+第一次来北京的时候，我一个人去找一家宾馆。 | Lần đầu đến Bắc Kinh, mình một mình đi tìm một khách sạn.
+我看着手机上的地图走，可是越走越远。 | Mình đi theo bản đồ trên điện thoại, nhưng càng đi càng xa.
+后来我才发现，我走错方向了。 | Về sau mình mới phát hiện, mình đi nhầm hướng.
+
+我只好问路边的一位叔叔。 | Mình đành hỏi một chú bên đường.
+叔叔很热情，他说：“往南走，到了红绿灯再往东走。” | Chú rất nhiệt tình, chú nói: "Đi về phía nam, đến đèn giao thông thì rẽ về phía đông."
+我照他说的走，不一会儿就到了宾馆。 | Mình đi theo lời chú, chẳng mấy chốc đã đến khách sạn.
+Q “我”遇到了什么问题？ | "Mình" gặp vấn đề gì? | 走错方向了 | 手机丢了 | 没有钱 | 生病了
+Q 叔叔让“我”先往哪儿走？ | Chú bảo "mình" đi về hướng nào trước? | 南 | 北 | 东 | 西
+
+@13 🍰 第一次做蛋糕 | Lần đầu làm bánh kem
+妈妈的生日快到了，我决定自己给她做一个蛋糕。 | Sắp đến sinh nhật mẹ, mình quyết định tự làm cho mẹ một chiếc bánh kem.
+我在网上查了很多方法，觉得应该不难。 | Mình tra rất nhiều cách trên mạng, nghĩ chắc không khó.
+可是第一次做的蛋糕又难看又不好吃。 | Nhưng chiếc bánh làm lần đầu vừa xấu vừa không ngon.
+
+可是我没有不高兴，又做了两次。 | Nhưng mình không nản, làm thêm hai lần nữa.
+第三次的蛋糕终于做好了，看上去很漂亮。 | Chiếc bánh lần thứ ba cuối cùng cũng làm xong, trông rất đẹp.
+妈妈尝了一口，说：“这是我吃过的最好吃的蛋糕！” | Mẹ nếm một miếng, nói: "Đây là chiếc bánh ngon nhất mẹ từng ăn!"
+Q “我”一共做了几次蛋糕？ | "Mình" làm bánh tổng cộng mấy lần? | 三次 | 一次 | 两次 | 四次
+Q 第一次的蛋糕怎么样？ | Chiếc bánh lần đầu thế nào? | 又难看又不好吃 | 很好吃 | 很漂亮 | 很甜
+
+@14 🌱 种树 | Trồng cây
+春天到了，学校要求每个班级在校园里种树。 | Mùa xuân đến, trường yêu cầu mỗi lớp trồng cây trong sân trường.
+我们班的同学一块儿去了花园旁边。 | Các bạn lớp mình cùng nhau ra bên cạnh vườn hoa.
+男生们搬东西，女生们在旁边帮忙。 | Các bạn nam chuyển đồ, các bạn nữ giúp đỡ bên cạnh.
+
+老师说：“这些树就像你们一样，会一天一天长大。” | Thầy nói: "Cây này cũng giống các em, sẽ lớn lên từng ngày."
+三年过去了，这些树已经比我们还高了。 | Ba năm trôi qua, những cái cây đã cao hơn cả chúng mình.
+每次经过那里，我们都会去看看它们。 | Mỗi lần đi qua đó, chúng mình đều ghé ngắm chúng.
+Q 学校要求每个班做什么？ | Trường yêu cầu mỗi lớp làm gì? | 种树 | 打扫教室 | 表演节目 | 参加比赛
+Q 三年以后，这些树怎么样了？ | Ba năm sau, cái cây thế nào? | 比同学们还高 | 不见了 | 开花了 | 很小
+
+@15 🎓 我的选择 | Lựa chọn của mình
+高中最后一年，我要选择上哪个大学。 | Năm cuối cấp ba, mình phải chọn học trường đại học nào.
+爸爸妈妈希望我在家附近上大学，可是我想去中国留学。 | Bố mẹ muốn mình học đại học gần nhà, nhưng mình muốn đi du học Trung Quốc.
+我告诉他们：“对我来说，学好汉语是一个很好的机会。” | Mình nói với bố mẹ: "Đối với con, học giỏi tiếng Trung là một cơ hội rất tốt."
+
+爸爸想了很久，最后说：“好吧，我们同意你去。” | Bố suy nghĩ rất lâu, cuối cùng nói: "Được rồi, bố mẹ đồng ý cho con đi."
+妈妈说：“到了那边，你一定要照顾好自己。” | Mẹ nói: "Sang bên đó, con nhất định phải tự chăm sóc bản thân thật tốt."
+现在我已经在北京学习两年了，我相信这是一个对的选择。 | Bây giờ mình đã học ở Bắc Kinh được hai năm, mình tin đây là một lựa chọn đúng.
+Q “我”想去哪儿学习？ | "Mình" muốn đi học ở đâu? | 中国 | 家附近 | 越南 | 上海
+Q “我”在北京学习多长时间了？ | "Mình" học ở Bắc Kinh bao lâu rồi? | 两年 | 一年 | 三年 | 半年

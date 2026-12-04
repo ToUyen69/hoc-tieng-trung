@@ -13,9 +13,16 @@ export const EXTRAS: Record<string, { p: string; h: string; m: string }> = {
   越南: { p: 'Yuènán', h: 'việt nam', m: 'Việt Nam' },
   河内: { p: 'Hénèi', h: 'hà nội', m: 'Hà Nội' },
   北京: { p: 'Běijīng', h: 'bắc kinh', m: 'Bắc Kinh' },
+  上海: { p: 'Shànghǎi', h: 'thượng hải', m: 'Thượng Hải' },
   没: { p: 'méi', h: 'một', m: 'không, chưa (phủ định quá khứ; xem điểm ngữ pháp 20)' },
   杯: { p: 'bēi', h: 'bôi', m: 'cốc, ly (lượng từ; xem điểm ngữ pháp 13)' },
   啊: { p: 'a', h: 'a', m: 'trợ từ cảm thán cuối câu' },
+  常: { p: 'cháng', h: 'thường', m: 'thường, hay (xem điểm ngữ pháp HSK 2 số 87)' },
+  瓶: { p: 'píng', h: 'bình', m: 'chai, bình (lượng từ; danh từ là 瓶子 HSK 3)' },
+  假: { p: 'jià', h: 'giá', m: 'kỳ nghỉ (khi tách 放假: 放了假, 放几天假)' },
+  澡: { p: 'zǎo', h: 'táo', m: 'tắm (khi tách 洗澡: 洗个澡)' },
+  成: { p: 'chéng', h: 'thành', m: 'xong, thành (bổ ngữ kết quả: 完不成)' },
+  盘: { p: 'pán', h: 'bàn', m: 'đĩa (lượng từ; xem điểm ngữ pháp HSK 3 số 161)' },
 }
 
 const PUNCT_MAP: Record<string, string> = { '，': ',', '。': '.', '！': '!', '？': '?', '、': ',', '：': ':', '；': ';', '“': '“', '”': '”', '（': '(', '）': ')', '…': '…', '—': '—' }

@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CheckCircle2, Circle, Search, Star } from 'lucide-react'
 import { db } from '../../db/db'
 import { loadGrammar, useLoad } from '../../data/load'
+import type { HskLevel } from '../../data/types'
 import { listLessons } from '../../content'
 import type { GrammarPoint } from '../../content/types'
 import type { GrammarProgress } from '../../db/types'
@@ -14,7 +15,9 @@ type Filter = 'all' | 'todo' | 'mastered'
 
 export function GrammarListPage() {
   const t = vi.grammarLib
-  const data = useLoad(() => loadGrammar(1), [])
+  const [params, setParams] = useSearchParams()
+  const level = (Number(params.get('cap')) || 1) as HskLevel
+  const data = useLoad(() => loadGrammar(level), [level])
   const progress = useLiveQuery(() => db.grammarProgress.toArray(), []) ?? []
   const byId = new Map(progress.map((p) => [p.grammarId, p]))
   const [filter, setFilter] = useState<Filter>('all')
@@ -32,7 +35,7 @@ export function GrammarListPage() {
   const groups = useMemo(() => {
     const out: { name: string; items: GrammarPoint[] }[] = []
     if (group === 'lesson') {
-      for (const l of listLessons(1)) out.push({ name: l.title, items: shown.filter((g) => g.lessonId === l.id) })
+      for (const l of listLessons(level)) out.push({ name: l.title, items: shown.filter((g) => g.lessonId === l.id) })
     } else {
       for (const g of shown) {
         const name = g.category.split(' › ')[0]
@@ -49,8 +52,18 @@ export function GrammarListPage() {
     <>
       <PageHeader title={t.title}>{t.intro}</PageHeader>
       <div className="mb-4 flex flex-wrap items-center gap-2">
-        <span className="rounded-full bg-brand-500 px-3 py-1 text-sm font-semibold text-white">{t.level(1)}</span>
-        <span className="rounded-full bg-brand-50 px-3 py-1 text-sm text-stone-400 dark:bg-stone-800">{t.level(2)} · {vi.common.comingSoon(8)}</span>
+        {([1, 2, 3] as HskLevel[]).map((l) => (
+          <button
+            key={l}
+            type="button"
+            aria-pressed={level === l}
+            onClick={() => setParams(l === 1 ? {} : { cap: String(l) }, { replace: true })}
+            data-testid={`grammar-level-${l}`}
+            className={`rounded-full px-3 py-1 text-sm font-semibold ${level === l ? 'bg-brand-500 text-white' : 'bg-brand-50 text-brand-800 hover:bg-brand-100 dark:bg-stone-800 dark:text-brand-100'}`}
+          >
+            {t.level(l)}
+          </button>
+        ))}
         {points.length > 0 && (
           <span className="ml-auto text-sm font-semibold text-brand-700 dark:text-brand-300" data-testid="grammar-count">
             {t.count(masteredCount, points.length)}

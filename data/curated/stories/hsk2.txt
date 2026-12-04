@@ -1,0 +1,170 @@
+# Truyện đọc HSK 2 — nội dung do AI soạn, chỉ dùng từ HSK 1–2 (và vài tên riêng cho phép).
+# @số emoji 中文标题 | Tiêu đề tiếng Việt
+# Mỗi dòng: câu tiếng Trung | bản dịch. Dòng trống = sang đoạn mới.
+# Q câu hỏi | dịch câu hỏi | đáp án đúng | phương án sai...
+
+@01 🏃 早上跑步 | Chạy bộ buổi sáng
+小明的爱好是跑步。 | Sở thích của Tiểu Minh là chạy bộ.
+他每天早上六点起床，起床后去外边跑步。 | Sáng nào cậu ấy cũng dậy lúc sáu giờ, dậy xong thì ra ngoài chạy bộ.
+他跑得很快，一次跑半个小时。 | Cậu ấy chạy rất nhanh, mỗi lần chạy nửa tiếng.
+
+有一天下雨了，小明没有去跑步。 | Có một hôm trời mưa, Tiểu Minh không đi chạy bộ.
+他在家里看书，但是觉得没意思。 | Cậu ấy ở nhà đọc sách, nhưng thấy chán.
+第二天天气很好，他很高兴地去跑步了。 | Hôm sau trời đẹp, cậu ấy vui vẻ đi chạy bộ.
+Q 小明每天几点起床？ | Tiểu Minh dậy lúc mấy giờ? | 六点 | 七点 | 五点 | 八点
+Q 下雨的时候，小明做什么？ | Khi trời mưa, Tiểu Minh làm gì? | 在家看书 | 去跑步 | 去游泳 | 去学校
+
+@02 🎂 妈妈的生日 | Sinh nhật mẹ
+明天是妈妈的生日。 | Ngày mai là sinh nhật mẹ.
+我和爸爸想给妈妈一个快乐的生日。 | Mình và bố muốn cho mẹ một ngày sinh nhật vui vẻ.
+爸爸去商店买了花，我给妈妈画了一个小猫。 | Bố đến cửa hàng mua hoa, mình vẽ tặng mẹ một chú mèo con.
+
+晚上妈妈回家的时候，我们说：“生日快乐！” | Tối mẹ về nhà, chúng mình nói: "Chúc mừng sinh nhật!"
+妈妈笑了，她说：“谢谢你们，我非常高兴！” | Mẹ cười, mẹ nói: "Cảm ơn hai bố con, mẹ rất vui!"
+那天晚上，我们一起吃了很多好吃的菜。 | Tối hôm đó, cả nhà cùng ăn nhiều món ngon.
+Q 爸爸给妈妈买了什么？ | Bố mua gì cho mẹ? | 花 | 衣服 | 手表 | 书
+Q “我”给妈妈画了什么？ | "Mình" vẽ gì tặng mẹ? | 小猫 | 小狗 | 花 | 鱼
+
+@03 🚕 去机场 | Ra sân bay
+姐姐今天要坐飞机去北京。 | Hôm nay chị gái phải đi máy bay đến Bắc Kinh.
+飞机下午三点飞，我们十二点就出门了。 | Máy bay ba giờ chiều bay, mười hai giờ chúng mình đã ra khỏi nhà.
+我们坐出租车去机场。 | Chúng mình đi taxi ra sân bay.
+
+路上车很多，出租车走得很慢。 | Trên đường rất nhiều xe, taxi đi rất chậm.
+姐姐有点儿不高兴，问：“我们几点能到？” | Chị hơi không vui, hỏi: "Mấy giờ chúng ta tới được?"
+开车的先生说：“没关系，一点半能到。” | Bác lái xe nói: "Không sao, một giờ rưỡi tới được."
+我们一点二十就到了机场，姐姐笑了。 | Một giờ hai mươi chúng mình đã đến sân bay, chị cười.
+Q 姐姐要去哪儿？ | Chị gái đi đâu? | 北京 | 上海 | 河内 | 越南
+Q 他们几点到机场？ | Mấy giờ họ đến sân bay? | 一点二十 | 一点半 | 三点 | 十二点
+
+@04 🐱 小猫找家 | Mèo con tìm nhà
+我家门口有一只白色的小猫。 | Trước cửa nhà mình có một con mèo nhỏ màu trắng.
+它很小，眼睛大大的，看起来很累。 | Nó rất nhỏ, mắt to to, trông rất mệt.
+我给它一些吃的，它吃得很快。 | Mình cho nó ít đồ ăn, nó ăn rất nhanh.
+
+我问妈妈：“我们可以让它住在我们家吗？” | Mình hỏi mẹ: "Chúng ta để nó ở nhà mình được không?"
+妈妈说：“可以，但是你要每天给它吃东西。” | Mẹ nói: "Được, nhưng con phải cho nó ăn mỗi ngày."
+从那天开始，小猫就是我们家的一个人了。 | Từ hôm đó, mèo con là một thành viên trong nhà mình.
+Q 小猫的眼睛怎么样？ | Mắt mèo con thế nào? | 大大的 | 小小的 | 不好看 | 很累
+Q 妈妈让“我”每天做什么？ | Mẹ bảo "mình" mỗi ngày làm gì? | 给小猫吃东西 | 跑步 | 写字 | 买东西
+
+@05 🚇 坐地铁 | Đi tàu điện ngầm
+阿兰的学校离家很远。 | Trường của A Lan cách nhà rất xa.
+过去她坐公交车上学，路上要一个多小时。 | Trước đây cô ấy đi xe buýt đến trường, trên đường mất hơn một tiếng.
+上个月，她家旁边开了一个地铁站。 | Tháng trước, bên cạnh nhà cô ấy mở một ga tàu điện ngầm.
+
+现在她坐地铁上学，只要二十分钟。 | Bây giờ cô ấy đi tàu điện ngầm đến trường, chỉ mất hai mươi phút.
+地铁比公交车快多了。 | Tàu điện ngầm nhanh hơn xe buýt nhiều.
+她每天可以多睡半个小时，非常高兴。 | Mỗi ngày cô ấy được ngủ thêm nửa tiếng, rất vui.
+Q 阿兰过去怎么上学？ | Trước đây A Lan đi học bằng gì? | 坐公交车 | 坐地铁 | 走路 | 打车
+Q 现在阿兰去学校要多长时间？ | Bây giờ A Lan đến trường mất bao lâu? | 二十分钟 | 一个小时 | 半个小时 | 十分钟
+
+@06 💊 生病了 | Bị ốm
+昨天晚上，我的头很疼，身体也不舒服。 | Tối hôm qua, mình đau đầu, người cũng khó chịu.
+今天早上，妈妈和我去医院看病。 | Sáng nay, mẹ cùng mình đi bệnh viện khám.
+医生问：“你哪儿不舒服？” | Bác sĩ hỏi: "Cháu khó chịu ở đâu?"
+我说：“我头疼，不想吃饭。” | Mình nói: "Cháu đau đầu, không muốn ăn cơm."
+
+医生说：“你生病了，要吃药，多喝水，多休息。” | Bác sĩ nói: "Cháu bị ốm rồi, phải uống thuốc, uống nhiều nước, nghỉ ngơi nhiều."
+我吃了药，睡了一个下午，晚上就好多了。 | Mình uống thuốc, ngủ cả buổi chiều, đến tối đã đỡ nhiều.
+Q “我”哪儿不舒服？ | "Mình" khó chịu ở đâu? | 头 | 手 | 眼睛 | 身体
+Q 医生让“我”做什么？ | Bác sĩ bảo "mình" làm gì? | 吃药，多休息 | 去上学 | 去跑步 | 多吃肉
+
+@07 ✈️ 第一次出国 | Lần đầu ra nước ngoài
+今年七月，小明第一次出国旅游。 | Tháng bảy năm nay, Tiểu Minh lần đầu đi du lịch nước ngoài.
+他和爸爸妈妈坐飞机去中国。 | Cậu ấy cùng bố mẹ đi máy bay sang Trung Quốc.
+飞机上的人很多，有中国人，也有外国人。 | Trên máy bay rất đông người, có người Trung Quốc, cũng có người nước ngoài.
+
+他们住在北京的一个酒店。 | Họ ở một khách sạn tại Bắc Kinh.
+酒店离商场很近，走路十分钟就到了。 | Khách sạn rất gần trung tâm thương mại, đi bộ mười phút là tới.
+小明说：“我很喜欢北京，明年我还想来！” | Tiểu Minh nói: "Mình rất thích Bắc Kinh, sang năm mình còn muốn đến nữa!"
+Q 小明去哪个国家旅游？ | Tiểu Minh đi du lịch nước nào? | 中国 | 越南 | 外国
+Q 他们住在哪儿？ | Họ ở đâu? | 酒店 | 朋友家 | 学校 | 医院
+
+@08 📚 考试前 | Trước kỳ thi
+下个星期就要考试了。 | Tuần sau là thi rồi.
+阿兰每天晚上都在家准备考试。 | Tối nào A Lan cũng ở nhà chuẩn bị cho kỳ thi.
+有的题她不懂，就去问老师。 | Có những bài cô ấy không hiểu thì đi hỏi thầy.
+老师告诉她：“没关系，多看几次就懂了。” | Thầy nói với cô ấy: "Không sao, xem thêm vài lần là hiểu."
+
+考试那天，阿兰觉得题她都会做。 | Hôm thi, A Lan thấy đề nào mình cũng làm được.
+她考得很好，老师和同学都很高兴。 | Cô ấy thi rất tốt, thầy và các bạn đều rất vui.
+Q 阿兰不懂的时候做什么？ | Khi không hiểu A Lan làm gì? | 问老师 | 问妈妈 | 上网 | 睡觉
+Q 阿兰考得怎么样？ | A Lan thi thế nào? | 很好 | 不好 | 不错 | 没考
+
+@09 🎁 送什么东西 | Tặng quà gì
+下个星期是爷爷的生日。 | Tuần sau là sinh nhật ông nội.
+我想送爷爷一个东西，但是不知道送什么。 | Mình muốn tặng ông một món quà, nhưng không biết tặng gì.
+姐姐说：“爷爷的手表坏了，你送他一个新手表吧。” | Chị nói: "Đồng hồ của ông hỏng rồi, em tặng ông một chiếc đồng hồ mới đi."
+
+我和姐姐去商场买了一个手表。 | Mình và chị đến trung tâm thương mại mua một chiếc đồng hồ.
+手表有点儿贵，但是很漂亮。 | Đồng hồ hơi đắt, nhưng rất đẹp.
+爷爷生日那天，他看见手表，笑得很高兴。 | Hôm sinh nhật ông, ông nhìn thấy đồng hồ, cười rất vui.
+Q “我”送爷爷什么？ | "Mình" tặng ông cái gì? | 手表 | 衣服 | 书 | 手机
+Q 为什么送这个？ | Vì sao tặng món này? | 爷爷的手表坏了 | 爷爷喜欢运动 | 爷爷要出国 | 姐姐想要
+
+@10 ⚽ 踢足球 | Trận bóng đá
+小明很喜欢踢足球。 | Tiểu Minh rất thích đá bóng.
+每个星期六下午，他都和同学们一起踢球。 | Chiều thứ Bảy nào cậu ấy cũng đá bóng cùng các bạn.
+今天他们班和别的班踢球。 | Hôm nay lớp cậu ấy đá bóng với lớp khác.
+
+开始的时候，他们踢得不好。 | Lúc đầu, họ đá không tốt.
+后来，小明跑得很快，进了一个球！ | Về sau, Tiểu Minh chạy rất nhanh, ghi được một bàn!
+同学们都很高兴，大家一起说：“小明，你真好！” | Các bạn đều rất vui, mọi người cùng nói: "Tiểu Minh, cậu giỏi thật!"
+Q 小明什么时候踢足球？ | Tiểu Minh đá bóng khi nào? | 星期六下午 | 星期天上午 | 每天晚上 | 星期一
+Q 小明做了什么？ | Tiểu Minh đã làm gì? | 进了一个球 | 生病了 | 没去 | 回家了
+
+@11 🍜 一家小饭馆 | Một quán ăn nhỏ
+我家旁边有一家小饭馆。 | Bên cạnh nhà mình có một quán ăn nhỏ.
+饭馆不大，但是菜很好吃，也很便宜。 | Quán không to, nhưng món ăn rất ngon, cũng rất rẻ.
+我最喜欢他们的面条儿和饺子。 | Mình thích nhất mì và sủi cảo của quán.
+
+开饭馆的是一位奶奶。 | Người mở quán là một bà cụ.
+她每天早上五点就起来准备做饭。 | Sáng nào bà cũng dậy từ năm giờ để chuẩn bị nấu ăn.
+她说：“看见大家吃得高兴，我就快乐。” | Bà nói: "Thấy mọi người ăn ngon lành là bà vui."
+Q 饭馆的菜怎么样？ | Món ăn ở quán thế nào? | 好吃，便宜 | 很贵 | 不好吃 | 很少
+Q 奶奶每天几点起来？ | Bà cụ mấy giờ dậy? | 五点 | 六点 | 七点 | 八点
+
+@12 🌧️ 下雨天 | Ngày mưa
+今天下午，外面下雨了。 | Chiều nay, bên ngoài trời mưa.
+阿兰没有车，也不能走路回家。 | A Lan không có xe, cũng không đi bộ về nhà được.
+她在学校门口等了很长时间。 | Cô ấy đợi rất lâu ở cổng trường.
+
+这时候，一个同学走过来，说：“我们一起走吧！” | Lúc này, một bạn cùng lớp đi tới, nói: "Chúng mình cùng đi nhé!"
+同学送阿兰到了家门口。 | Bạn đưa A Lan về tận cửa nhà.
+阿兰说：“谢谢你！明天我请你喝奶茶。” | A Lan nói: "Cảm ơn bạn! Mai mình mời bạn uống trà sữa."
+Q 阿兰为什么不能回家？ | Vì sao A Lan không về nhà được? | 下雨了 | 生病了 | 考试 | 没有钱
+Q 阿兰要请同学喝什么？ | A Lan sẽ mời bạn uống gì? | 奶茶 | 咖啡 | 红茶 | 牛奶
+
+@13 🐟 爷爷的鱼 | Đàn cá của ông
+我爷爷家有很多鱼。 | Nhà ông nội mình có rất nhiều cá.
+有红色的，有黑色的，也有白色的。 | Có con màu đỏ, có con màu đen, cũng có con màu trắng.
+爷爷每天早上给鱼吃东西。 | Sáng nào ông cũng cho cá ăn.
+
+我问爷爷：“您为什么这么喜欢鱼？” | Mình hỏi ông: "Sao ông thích cá thế ạ?"
+爷爷说：“看它们游来游去，我觉得很舒服。” | Ông nói: "Nhìn chúng bơi qua bơi lại, ông thấy rất dễ chịu."
+现在，我也开始喜欢鱼了。 | Bây giờ, mình cũng bắt đầu thích cá rồi.
+Q 爷爷家的鱼有什么颜色？ | Cá nhà ông có những màu gì? | 红色、黑色、白色 | 只有红色 | 只有黑色 | 绿色
+Q 爷爷什么时候给鱼吃东西？ | Ông cho cá ăn lúc nào? | 每天早上 | 每天晚上 | 中午 | 星期天
+
+@14 🏫 新同学 | Bạn học mới
+今天我们班来了一个新同学。 | Hôm nay lớp mình có một bạn học mới.
+她是外国人，个子高高的。 | Bạn ấy là người nước ngoài, dáng cao cao.
+老师让她介绍一下自己。 | Thầy bảo bạn ấy tự giới thiệu một chút.
+
+她说：“我从小就喜欢中国，现在我在学习汉语。” | Mary nói: "Từ nhỏ mình đã thích Trung Quốc, bây giờ mình đang học tiếng Trung."
+下课后，我们一起去打篮球。 | Tan học, chúng mình cùng đi chơi bóng rổ.
+我希望我们能是好朋友。 | Mình hy vọng chúng mình có thể là bạn thân.
+Q 新同学是哪儿的人？ | Bạn học mới là người ở đâu? | 外国人 | 北京人 | 越南人 | 上海人
+Q 下课后他们做什么？ | Tan học họ làm gì? | 打篮球 | 踢足球 | 游泳 | 看电影
+
+@15 🎉 过年 | Đón Tết
+快要过年了，大家都很忙。 | Sắp Tết rồi, mọi người đều rất bận.
+妈妈去商场买了很多东西，爸爸在家里洗衣服。 | Mẹ đi trung tâm thương mại mua nhiều đồ, bố ở nhà giặt quần áo.
+我帮妈妈做饭，还帮爸爸洗衣服。 | Mình giúp mẹ nấu cơm, còn giúp bố giặt quần áo.
+
+过年那天，爷爷奶奶来我们家。 | Hôm Tết, ông bà đến nhà mình.
+我们一起吃饭，一起看电视，非常快乐。 | Cả nhà cùng ăn cơm, cùng xem ti vi, rất vui.
+爷爷说：“这是我过得最快乐的一个年！” | Ông nói: "Đây là cái Tết vui nhất của ông!"
+Q 爸爸在家做什么？ | Bố ở nhà làm gì? | 洗衣服 | 做饭 | 看电视 | 睡觉
+Q 过年那天谁来了？ | Hôm Tết ai đến? | 爷爷奶奶 | 老师 | 同学 | 朋友

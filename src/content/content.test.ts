@@ -10,7 +10,12 @@ const readDir = (dir: string) =>
   readdirSync(dir)
     .filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')) as Lesson)
-const lessons: Lesson[] = [...readDir('src/content/intro'), ...readDir('src/content/hsk1/lessons')]
+const lessons: Lesson[] = [
+  ...readDir('src/content/intro'),
+  ...readDir('src/content/hsk1/lessons'),
+  ...readDir('src/content/hsk2/lessons'),
+  ...readDir('src/content/hsk3/lessons'),
+]
 
 function soundsOf(it: LessonItem): string[] {
   const out: string[] = []
@@ -25,28 +30,31 @@ function soundsOf(it: LessonItem): string[] {
 }
 
 describe('bài học', () => {
-  it('Nhập môn có 9 bài, HSK 1 có 20 bài, id không trùng, lộ trình khớp file', () => {
+  it('Nhập môn có 9 bài, HSK 1 / 2 / 3 có 20 / 10 / 20 bài, id không trùng, lộ trình khớp file', () => {
     expect(listLessons(0).map((l) => l.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9])
-    expect(listLessons(1).map((l) => l.order)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1))
+    for (const [stage, n] of [[1, 20], [2, 10], [3, 20]])
+      expect(listLessons(stage).map((l) => l.order)).toEqual(Array.from({ length: n }, (_, i) => i + 1))
     expect(new Set(lessons.map((l) => l.id)).size).toBe(lessons.length)
     expect(listLessons().map((l) => l.id).sort()).toEqual(lessons.map((l) => l.id).sort())
   })
 
-  it('bài HSK 1 có đủ 7 bước theo thứ tự, 15 từ mới, tổng 300 từ không trùng', () => {
-    const hsk = lessons.filter((l) => l.stage === 1)
-    const all: string[] = []
-    for (const l of hsk) {
-      expect(l.steps.map((s) => s.kind), l.id).toEqual(['review', 'words', 'grammar', 'dialogue', 'practice', 'test', 'summary'])
-      const words = l.steps[1].items.filter((i) => i.kind === 'word')
-      expect(words.length, l.id).toBe(15)
-      for (const w of words) if (w.kind === 'word') {
-        expect(w.word.examples.length, w.word.hanzi).toBeGreaterThanOrEqual(2)
-        all.push(w.word.id)
+  // cấp → [số từ mỗi bài, tổng số từ]; cộng lại 300 + 200 + 500 = 1000 từ
+  for (const [stage, perLesson, total] of [[1, 15, 300], [2, 20, 200], [3, 25, 500]])
+    it(`bài HSK ${stage} có đủ 7 bước theo thứ tự, ${perLesson} từ mới, tổng ${total} từ không trùng`, () => {
+      const hsk = lessons.filter((l) => l.stage === stage)
+      const all: string[] = []
+      for (const l of hsk) {
+        expect(l.steps.map((s) => s.kind), l.id).toEqual(['review', 'words', 'grammar', 'dialogue', 'practice', 'test', 'summary'])
+        const words = l.steps[1].items.filter((i) => i.kind === 'word')
+        expect(words.length, l.id).toBe(perLesson)
+        for (const w of words) if (w.kind === 'word') {
+          expect(w.word.examples.length, w.word.hanzi).toBeGreaterThanOrEqual(2)
+          all.push(w.word.id)
+        }
       }
-    }
-    expect(all.length).toBe(300)
-    expect(new Set(all).size).toBe(300)
-  })
+      expect(all.length).toBe(total)
+      expect(new Set(all).size).toBe(total)
+    })
 
   for (const lesson of lessons) {
     describe(lesson.title, () => {

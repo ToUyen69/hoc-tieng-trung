@@ -1,6 +1,6 @@
-// Biên dịch nguồn bài học HSK (data/curated/hsk1/*.txt) thành bài 7 bước hoàn chỉnh.
+// Biên dịch nguồn bài học HSK (data/curated/hsk{n}/*.txt) thành bài 7 bước hoàn chỉnh.
 // Dùng chung cho scripts/build-lessons.ts (ghi file) và scripts/validate-content.ts (chỉ kiểm tra).
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import type { Char, Word } from '../../src/data/types.ts'
 import type {
   ChoiceItem,
@@ -175,17 +175,42 @@ const toneless = (p: string) => p.normalize('NFD').replace(/[̀-ͯ]/g, '').repla
 
 // ---------- Biên dịch ----------
 
-export function buildHsk1(): BuildResult {
+export type Level = 1 | 2 | 3
+export const WORDS_PER_LESSON: Record<Level, number> = { 1: 15, 2: 20, 3: 25 }
+export const GRAMMAR_COUNT: Record<Level, number> = { 1: 70, 2: 78, 3: 96 }
+export const LESSON_COUNT: Record<Level, number> = { 1: 20, 2: 10, 3: 20 }
+const LEVEL_NAME: Record<Level, string> = { 1: '一级', 2: '二级', 3: '三级' }
+
+export const hasSource = (level: Level) => existsSync(`data/curated/hsk${level}/lessons.txt`)
+export const buildHsk1 = () => buildLevel(1)
+
+export function buildLevel(level: Level): BuildResult {
   const errors: Issue[] = []
   const warnings: Issue[] = []
-  const words = JSON.parse(readFileSync('public/data/words-hsk1.json', 'utf8')) as Word[]
-  const higher = [2, 3].flatMap((l) => JSON.parse(readFileSync(`public/data/words-hsk${l}.json`, 'utf8')) as Word[])
+  const byLevel = ([1, 2, 3] as Level[]).map((l) => JSON.parse(readFileSync(`public/data/words-hsk${l}.json`, 'utf8')) as Word[])
+  const words = byLevel[level - 1]
   const chars = JSON.parse(readFileSync('public/data/chars.json', 'utf8')) as Char[]
-  const tool = new TextTool([...words, ...higher], chars)
+  const charMap = new Map(chars.map((c) => [c.char, c]))
+  // cấp thấp đứng trước: chữ trùng (还, 会…) trong câu được gắn với nghĩa ở cấp thấp
+  const tool = new TextTool(byLevel.flat(), chars, level)
+  const lessonId = (no: number) => lessonIdOf(no, level)
 
-  const lessonSrc = parseBlocks(readFileSync('data/curated/hsk1/lessons.txt', 'utf8'))
-  const grammarSrc = parseBlocks(readFileSync('data/curated/hsk1/grammar.txt', 'utf8'))
-  const csv = parseCsv(readFileSync('data/raw/ofou/语法.csv', 'utf8')).filter((r) => r[1] === '一级')
+  const lessonSrc = parseBlocks(readFileSync(`data/curated/hsk${level}/lessons.txt`, 'utf8'))
+  const grammarSrc = parseBlocks(readFileSync(`data/curated/hsk${level}/grammar.txt`, 'utf8'))
+  const csv = parseCsv(readFileSync('data/raw/ofou/语法.csv', 'utf8')).filter((r) => r[1] === LEVEL_NAME[level])
+
+  /** Từ của cấp đang soạn: viết chữ Hán, hoặc mã từ (hsk2-guo-2) khi một chữ có hai mục trong cấp */
+  const levelWord = (h: string, where: string): Word | undefined => {
+    if (h.startsWith('hsk')) {
+      const w = words.find((x) => x.id === h)
+      if (!w) errors.push({ where, msg: `Không có mã từ "${h}" ở HSK ${level}` })
+      return w
+    }
+    const hits = words.filter((x) => x.hanzi === h)
+    if (!hits.length) errors.push({ where, msg: `"${h}" không phải từ HSK ${level}` })
+    else if (hits.length > 1) errors.push({ where, msg: `"${h}" có ${hits.length} mục ở HSK ${level} — ghi mã: ${hits.map((x) => x.id).join(' / ')}` })
+    return hits.length === 1 ? hits[0] : undefined
+  }
 
   // Thứ tự bài học của từng từ (để cảnh báo câu dùng từ chưa học)
   const lessonOfWord = new Map<string, number>()
@@ -200,7 +225,7 @@ export function buildHsk1(): BuildResult {
   }
   const checkScope = (segs: Seg[], where: string, lessonNo?: number) => {
     const bad = segs.filter((s) => s.kind === 'higher' || s.kind === 'unknown').map((s) => s.t)
-    if (bad.length) errors.push({ where, msg: `Ngoài phạm vi HSK 1: ${bad.join(', ')}` })
+    if (bad.length) errors.push({ where, msg: `Ngoài phạm vi HSK ${level}: ${bad.join(', ')}` })
     if (lessonNo != null) {
       const later = segs.filter((s) => s.word && (lessonOfWord.get(s.word.id) ?? 0) > lessonNo).map((s) => s.t)
       if (later.length) warnings.push({ where, msg: `Dùng từ của bài sau: ${[...new Set(later)].join(', ')}` })
@@ -211,8 +236,8 @@ export function buildHsk1(): BuildResult {
   for (const b of lessonSrc) {
     const w = b.lines.find((l) => l.key === 'W')
     for (const h of (w?.val ?? '').split(/\s+/).filter(Boolean)) {
-      const word = tool.hsk1Word(h)
-      if (!word) errors.push({ where: `Bài ${b.no}`, msg: `"${h}" không phải từ HSK 1` })
+      const word = levelWord(h, `Bài ${b.no}`)
+      if (!word) continue
       else if (lessonOfWord.has(word.id)) errors.push({ where: `Bài ${b.no}`, msg: `"${h}" đã có ở bài ${lessonOfWord.get(word.id)}` })
       else lessonOfWord.set(word.id, b.no)
     }
@@ -239,10 +264,10 @@ export function buildHsk1(): BuildResult {
     const lno = lid ? Number(lid.slice(-2)) : undefined
     if (!lid) errors.push({ where, msg: 'Chưa gán vào bài nào' })
     const [title, summary = ''] = cells(src.head)
-    const id = `g1-${String(no).padStart(2, '0')}`
+    const id = `g${level}-${String(no).padStart(2, '0')}`
     const point: GrammarPoint = {
       id,
-      level: 1,
+      level,
       no,
       category: [row[2], row[3]].filter(Boolean).map((c) => CAT_VI[c] ?? c).join(' › '),
       title,
@@ -329,7 +354,8 @@ export function buildHsk1(): BuildResult {
       if (l.key === 'W')
         p.words = c[0]
           .split(/\s+/)
-          .map((h) => tool.hsk1Word(h))
+          .filter(Boolean)
+          .map((h) => words.find((x) => (h.startsWith('hsk') ? x.id === h : x.hanzi === h)))
           .filter((w): w is Word => !!w)
       else if (l.key === 'G')
         p.grammar = c[0]
@@ -357,14 +383,14 @@ export function buildHsk1(): BuildResult {
       } else errors.push({ where: at, msg: `Khóa lạ "${l.key}"` })
     }
     if (!p.dialogue || p.dialogue.lines.length < 4) errors.push({ where, msg: 'Hội thoại cần ít nhất 4 câu' })
-    if (p.words.length !== 15) warnings.push({ where, msg: `Có ${p.words.length} từ (dự kiến 15)` })
+    if (p.words.length !== WORDS_PER_LESSON[level]) warnings.push({ where, msg: `Có ${p.words.length} từ (dự kiến ${WORDS_PER_LESSON[level]})` })
     parsed.push(p)
   }
   parsed.sort((a, b) => a.no - b.no)
 
   // Câu ví dụ cho từng từ: ưu tiên câu "E:" của chính bài, rồi hội thoại của bài, rồi câu của bài sau
   const wordInfo = new Map<string, { lessonId: string; examples: Sentence[] }>()
-  const hasWord = (s: Sentence, id: string) => s.tokens.some((t) => t.w === id)
+  const hasWord = (s: Sentence, w: Word) => s.tokens.some((t) => t.w === w.id || t.t === w.hanzi)
   for (const p of parsed) {
     const pools = [
       p.examples,
@@ -375,7 +401,7 @@ export function buildHsk1(): BuildResult {
       const ex: Sentence[] = []
       for (const pool of pools)
         for (const s of pool)
-          if (ex.length < 2 && hasWord(s, w.id) && !ex.some((e) => e.zh === s.zh)) ex.push({ zh: s.zh, pinyin: s.pinyin, vi: s.vi, tokens: s.tokens })
+          if (ex.length < 2 && hasWord(s, w) && !ex.some((e) => e.zh === s.zh)) ex.push({ zh: s.zh, pinyin: s.pinyin, vi: s.vi, tokens: s.tokens })
       if (ex.length < 2) errors.push({ where: `Bài ${p.no}`, msg: `Từ "${w.hanzi}" mới có ${ex.length} câu ví dụ (cần 2)` })
       wordInfo.set(w.id, { lessonId: lessonId(p.no), examples: ex })
     }
@@ -383,7 +409,8 @@ export function buildHsk1(): BuildResult {
 
   // ---- Lượt 3: dựng 7 bước ----
   const lessons: Lesson[] = []
-  const learned: Word[] = []
+  // Ôn nhanh ở bài đầu của HSK 2, 3: lấy từ của cấp trước
+  const learned: Word[] = level > 1 ? [...byLevel[level - 2]] : []
   for (const p of parsed) {
     const id = lessonId(p.no)
     const r = rng(id)
@@ -502,14 +529,19 @@ export function buildHsk1(): BuildResult {
     sentencePick.slice(2, 4).forEach((s, k) =>
       practice.push({ kind: 'speak', id: `p${k + 11}`, zh: s.zh, pinyin: s.pinyin, audio: s.zh, vi: s.vi } satisfies SpeakItem),
     )
-    const strokeWord = ws.find((w) => [...w.hanzi].length === 1) ?? ws[0]
-    const strokeChar = [...strokeWord.hanzi][0]
+    // Chữ tập viết: HSK 1 tùy chọn; từ HSK 2 ưu tiên chữ nằm trong danh sách phải viết tay của cấp
+    const mustWrite = level > 1 ? ws.flatMap((w) => [...w.hanzi].map((c, i) => ({ w, c, i }))).find((x) => charMap.get(x.c)?.writeLevel === level) : undefined
+    const strokeWord = mustWrite?.w ?? ws.find((w) => [...w.hanzi].length === 1) ?? ws[0]
+    const strokeIdx = mustWrite?.i ?? 0
+    const strokeSyl = syllablesMarked(strokeWord.pinyin)
     practice.push({
       kind: 'stroke',
-      char: strokeChar,
-      pinyin: syllablesMarked(strokeWord.pinyin)[0],
-      vi: shortMeaning(strokeWord.meaningVi),
-      note: 'Ở HSK 1, viết tay là tùy chọn — bạn có thể bỏ qua nếu chưa muốn tập.',
+      char: [...strokeWord.hanzi][strokeIdx],
+      pinyin: strokeSyl.length === [...strokeWord.hanzi].length ? strokeSyl[strokeIdx] : strokeSyl[0],
+      vi: mustWrite && [...strokeWord.hanzi].length > 1 ? `chữ trong ${strokeWord.hanzi} (${shortMeaning(strokeWord.meaningVi)})` : shortMeaning(strokeWord.meaningVi),
+      note: mustWrite
+        ? `Chữ này nằm trong danh sách phải viết tay ở HSK ${level}. Tập thêm ở Luyện viết nhé.`
+        : 'Ở HSK 1, viết tay là tùy chọn — bạn có thể bỏ qua nếu chưa muốn tập.',
       practice: true,
     } satisfies StrokeItem)
 
@@ -541,7 +573,7 @@ export function buildHsk1(): BuildResult {
 
     lessons.push({
       id,
-      stage: 1,
+      stage: level,
       order: p.no,
       title: `Bài ${p.no}: ${p.title}`,
       desc: p.desc,
@@ -579,12 +611,12 @@ export function buildHsk1(): BuildResult {
     for (const sn of [...(p.dialogue?.lines ?? []), ...p.examples]) {
       if (seen.has(sn.zh)) continue
       seen.add(sn.zh)
-      sentences.push({ zh: sn.zh, pinyin: sn.pinyin, vi: sn.vi, tokens: sn.tokens, lessonId: lessonId(p.no), level: 1 })
+      sentences.push({ zh: sn.zh, pinyin: sn.pinyin, vi: sn.vi, tokens: sn.tokens, lessonId: lessonId(p.no), level })
     }
   return { lessons, meta, grammar, wordInfo, sentences, errors, warnings }
 }
 
-export const lessonId = (no: number) => `hsk1-bai-${String(no).padStart(2, '0')}`
+export const lessonIdOf = (no: number, level = 1) => `hsk${level}-bai-${String(no).padStart(2, '0')}`
 
 /** Hai từ đồng nghĩa (ví dụ 哪儿 / 哪里) không nên làm phương án nhiễu của nhau */
 function sharesMeaning(a: Word, b: Word): boolean {

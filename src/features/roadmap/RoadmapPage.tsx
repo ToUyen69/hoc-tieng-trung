@@ -46,9 +46,9 @@ export function RoadmapPage() {
                   <Table2 size={16} aria-hidden /> {t.pinyinChart}
                 </Link>
               )}
-              {idx === 1 && (
-                <Link to="/ngu-phap" className="btn-ghost mt-3 -ml-2 px-2 text-sm">
-                  <BookOpenCheck size={16} aria-hidden /> {t.grammarLib}
+              {idx >= 1 && (
+                <Link to={idx === 1 ? '/ngu-phap' : `/ngu-phap?cap=${idx}`} className="btn-ghost mt-3 -ml-2 px-2 text-sm" data-testid={`stage-grammar-${idx}`}>
+                  <BookOpenCheck size={16} aria-hidden /> {t.grammarLib(idx)}
                 </Link>
               )}
               {lessons.length > 0 ? (

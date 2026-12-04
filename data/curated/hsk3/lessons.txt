@@ -1,0 +1,1290 @@
+# Nguồn 20 bài HSK 3 — NỘI DUNG DO AI (Claude) SOẠN, cần giáo viên duyệt lại.
+# Định dạng giống data/curated/hsk2/lessons.txt. Mỗi bài 25 từ HSK 3; câu chỉ dùng từ HSK 1–3.
+# Chữ có hai mục trong HSK 3 thì ghi mã từ ở dòng W (hsk3-de = trợ từ/được, hsk3-dei = phải).
+# Dấu cách trong câu = ép tách từ.
+
+@1 Hàng xóm mới | Chào hỏi người quen, giới thiệu người khác, nói về quê quán
+W: 阿姨 叔叔 邻居 爱人 夫妻 姐妹 大人 老人 男人 女人 年轻 老 来自 欢迎 认得 了解 留学 留学生 名人 有名 热情 聪明 可爱 一样 像
+G: 149 150 158 180 222
+D: Chào hàng xóm | A Lan vừa chuyển đến, gặp cô Vương nhà bên cạnh.
+Lan: 阿姨，您好！我是新来的邻居，我叫阿兰。 | Chào cô ạ! Cháu là hàng xóm mới đến, cháu tên là A Lan.
+Cô Vương: 欢迎欢迎！你是留学生吧？ | Chào mừng, chào mừng! Cháu là du học sinh phải không?
+Lan: 对，我来自越南，在北京留学。 | Vâng, cháu đến từ Việt Nam, đang du học ở Bắc Kinh.
+Cô Vương: 我爱人老李也去过越南，他说越南人特别热情。 | Chồng cô là lão Lý cũng từng đến Việt Nam, chú ấy nói người Việt Nam rất nhiệt tình.
+Lan: 那位叔叔就是您爱人吗？ | Chú kia chính là chồng cô ạ?
+Cô Vương: 是啊。那两个女孩儿是我女儿，她们是姐妹，一样高。 | Đúng rồi. Hai cô bé kia là con gái cô, chúng là chị em, cao bằng nhau.
+Lan: 她们真可爱！姐姐很像您。 | Các bé thật dễ thương! Chị lớn rất giống cô.
+Cô Vương: 以后有什么事，你就来找我们。咱们是邻居！ | Sau này có việc gì cháu cứ tìm cô chú nhé. Chúng ta là hàng xóm mà!
+Q: A Lan đến từ đâu? | Bắc Kinh / Việt Nam / Thượng Hải | 2
+Q: Hai cô bé là gì của cô Vương? | Cháu gái / Con gái / Học sinh | 2
+E: 王阿姨是我的邻居。 | Cô Vương là hàng xóm của mình.
+E: 阿姨，请问这是您的书吗？ | Cô ơi, cho cháu hỏi đây là sách của cô ạ?
+E: 李叔叔是一名医生。 | Chú Lý là một bác sĩ.
+E: 叔叔，您请进！ | Chú ơi, mời chú vào!
+E: 我们的邻居非常热情。 | Hàng xóm của chúng mình vô cùng nhiệt tình.
+E: 她爱人是老师。 | Chồng cô ấy là giáo viên.
+E: 我和我爱人都来自越南。 | Tôi và vợ tôi đều đến từ Việt Nam.
+E: 他们夫妻都是医生。 | Hai vợ chồng họ đều là bác sĩ.
+E: 那对夫妻很年轻。 | Đôi vợ chồng đó rất trẻ.
+E: 她们是姐妹，可是不太像。 | Họ là chị em, nhưng không giống nhau lắm.
+E: 我家有三个姐妹。 | Nhà mình có ba chị em gái.
+E: 大人和孩子都喜欢这个电影。 | Người lớn và trẻ con đều thích bộ phim này.
+E: 这是大人的事，你别问了。 | Đây là chuyện của người lớn, con đừng hỏi nữa.
+E: 那位老人是我的邻居。 | Ông cụ kia là hàng xóm của mình.
+E: 老人们早上在外边运动。 | Các cụ già buổi sáng vận động ở bên ngoài.
+E: 那个男人是谁？ | Người đàn ông kia là ai?
+E: 这里男人和女人一样多。 | Ở đây đàn ông và phụ nữ nhiều như nhau.
+E: 那个女人是我阿姨。 | Người phụ nữ kia là dì của mình.
+E: 他爱人很年轻。 | Vợ anh ấy rất trẻ.
+E: 年轻人都喜欢这个歌。 | Người trẻ đều thích bài hát này.
+E: 我爷爷老了，可是身体很好。 | Ông nội mình già rồi, nhưng sức khỏe rất tốt.
+E: 这家饭店的经理老王是我的朋友。 | Lão Vương, giám đốc nhà hàng này, là bạn của mình.
+E: 老李，你也来了！ | Lão Lý, anh cũng đến à!
+E: 我来自越南河内。 | Mình đến từ Hà Nội, Việt Nam.
+E: 这些留学生来自很多国家。 | Những du học sinh này đến từ nhiều nước.
+E: 欢迎你来我家！ | Chào mừng bạn đến nhà mình!
+E: 欢迎大家来北京！ | Chào mừng mọi người đến Bắc Kinh!
+E: 你认得这个字吗？ | Bạn có nhận ra chữ này không?
+E: 我不认得那个人。 | Mình không quen người đó.
+E: 我想多了解一下中国。 | Mình muốn tìm hiểu thêm về Trung Quốc.
+E: 你了解他吗？ | Bạn có hiểu anh ấy không?
+E: 我想去中国留学。 | Mình muốn đi du học Trung Quốc.
+E: 她在上海留学。 | Cô ấy du học ở Thượng Hải.
+E: 我们班有十个留学生。 | Lớp mình có mười du học sinh.
+E: 他是越南留学生。 | Cậu ấy là du học sinh Việt Nam.
+E: 他是一个名人。 | Anh ấy là một người nổi tiếng.
+E: 很多名人来过这家饭店。 | Nhiều người nổi tiếng đã từng đến nhà hàng này.
+E: 这家饭店很有名。 | Nhà hàng này rất nổi tiếng.
+E: 她是一个有名的医生。 | Cô ấy là một bác sĩ nổi tiếng.
+E: 北京人很热情。 | Người Bắc Kinh rất nhiệt tình.
+E: 这个孩子很聪明。 | Đứa trẻ này rất thông minh.
+E: 我妹妹聪明可爱。 | Em gái mình thông minh, đáng yêu.
+E: 你的女儿真可爱！ | Con gái bạn thật dễ thương!
+E: 我的爱好跟他一样。 | Sở thích của mình giống cậu ấy.
+E: 你很像你爸爸。 | Bạn rất giống bố bạn.
+E: 他像一个大孩子。 | Anh ấy giống như một đứa trẻ lớn.
+
+@2 Ngoại hình và cảm xúc | Tả dáng người, khuôn mặt; nói vui buồn, giận
+W: 矮 胖 瘦 身高 头发 脸 嘴 耳朵 牙 脚 腿 长 照片 照相 拍照 相机 好像 差不多 不同 特别 一般 其实 开心 难过 生气
+G: 183 188 189 199 223 224
+D: Xem ảnh hồi nhỏ | Tiểu Minh cho A Lan xem ảnh của mình và anh trai.
+Minh: 阿兰，你看，这是我小时候的照片。 | A Lan, bạn xem, đây là ảnh hồi nhỏ của mình.
+Lan: 哪个是你？这两个男孩儿差不多高。 | Đâu là bạn? Hai cậu bé này cao gần bằng nhau.
+Minh: 左边那个胖胖的是我，右边那个瘦瘦的是我哥哥。 | Cậu béo béo bên trái là mình, cậu gầy gầy bên phải là anh mình.
+Lan: 你小时候看起来很开心，笑得很可爱。 | Hồi nhỏ trông bạn rất vui vẻ, cười rất đáng yêu.
+Minh: 其实那天我很难过，因为哥哥拿了我的相机。 | Thật ra hôm đó mình rất buồn, vì anh lấy mất máy ảnh của mình.
+Lan: 难过什么啊！你现在比你哥哥还高吧？ | Buồn gì chứ! Bây giờ bạn còn cao hơn anh bạn rồi nhỉ?
+Minh: 不，我的身高不比他高，我们一样高。 | Không, mình không cao hơn anh ấy, bọn mình cao bằng nhau.
+Lan: 那我们一起照相吧！ | Vậy chúng mình cùng chụp ảnh đi!
+Q: Trong ảnh, Tiểu Minh là cậu bé nào? | Cậu gầy bên phải / Cậu béo bên trái / Cậu cao nhất | 2
+Q: Vì sao hôm đó Tiểu Minh buồn? | Bị ốm / Anh lấy máy ảnh / Bị điểm kém | 2
+E: 我弟弟比我矮。 | Em trai mình thấp hơn mình.
+E: 他个子不高不矮。 | Anh ấy dáng không cao không thấp.
+E: 我最近胖了。 | Dạo này mình béo lên rồi.
+E: 太胖了不好，太瘦了也不好。 | Béo quá không tốt, gầy quá cũng không tốt.
+E: 她看上去很瘦。 | Cô ấy trông rất gầy.
+E: 你的身高是多少？ | Chiều cao của bạn là bao nhiêu?
+E: 我和哥哥身高差不多。 | Mình và anh trai chiều cao gần như nhau.
+E: 她的头发很长。 | Tóc cô ấy rất dài.
+E: 那个短头发的女孩儿是谁？ | Cô bé tóc ngắn kia là ai?
+E: 他的脸很长。 | Mặt anh ấy rất dài.
+E: 她的脸小小的，眼睛大大的。 | Mặt cô ấy nhỏ nhỏ, mắt to to.
+E: 你的嘴怎么了？ | Miệng bạn sao thế?
+E: 这个孩子嘴很甜。 | Đứa bé này rất ngọt miệng.
+E: 他的耳朵很大。 | Tai anh ấy rất to.
+E: 我的耳朵不舒服。 | Tai mình khó chịu.
+E: 我的牙不好，不能吃太多糖。 | Răng mình không tốt, không được ăn quá nhiều kẹo.
+E: 她的牙很好看。 | Răng cô ấy rất đẹp.
+E: 我的脚很大。 | Chân (bàn chân) mình rất to.
+E: 走了一天，脚很累。 | Đi bộ cả ngày, chân rất mỏi.
+E: 他的腿很长。 | Chân anh ấy rất dài.
+E: 跑步以后我的腿很累。 | Sau khi chạy bộ chân mình rất mỏi.
+E: 你长得真像你妈妈。 | Bạn trông thật giống mẹ bạn.
+E: 这孩子长高了。 | Đứa trẻ này cao lên rồi.
+E: 你看看这张照片。 | Bạn xem tấm ảnh này đi.
+E: 这里不能照相。 | Ở đây không được chụp ảnh.
+E: 我喜欢拍照。 | Mình thích chụp ảnh.
+E: 他用手机拍照。 | Anh ấy dùng điện thoại để chụp ảnh.
+E: 这个相机是新的。 | Chiếc máy ảnh này là đồ mới.
+E: 我想买一个相机。 | Mình muốn mua một chiếc máy ảnh.
+E: 她好像不开心。 | Cô ấy có vẻ không vui.
+E: 外面好像下雨了。 | Bên ngoài hình như mưa rồi.
+E: 我们的爱好不同。 | Sở thích của chúng mình khác nhau.
+E: 这两张照片有什么不同？ | Hai tấm ảnh này có gì khác nhau?
+E: 她特别喜欢拍照。 | Cô ấy đặc biệt thích chụp ảnh.
+E: 今天特别冷。 | Hôm nay đặc biệt lạnh.
+E: 这个电影很一般。 | Bộ phim này rất bình thường.
+E: 我一般七点起床。 | Mình thường bảy giờ dậy.
+E: 他看起来很胖，其实不胖。 | Anh ấy trông có vẻ béo, thật ra không béo.
+E: 这个问题其实不难。 | Câu hỏi này thật ra không khó.
+E: 今天我很开心。 | Hôm nay mình rất vui.
+E: 别难过了！ | Đừng buồn nữa!
+E: 她很难过，一句也不说。 | Cô ấy rất buồn, chẳng nói một câu nào.
+E: 妈妈生气了。 | Mẹ giận rồi.
+E: 你别生气！ | Bạn đừng giận!
+
+@3 Chuyển nhà | Nhà cửa, đồ đạc, dọn dẹp và nói về khu mình ở
+W: 搬 搬家 房子 屋子 小区 楼梯 电梯 层 室 卫生间 沙发 冰箱 空调 洗衣机 灯 打扫 扫 干净 脏 安静 附近 方便 环境 放 箱子
+G: 160 210 215 226
+D: Nhà mới | Tiểu Minh đến giúp A Lan chuyển nhà.
+Minh: 阿兰，这些箱子放在哪儿？ | A Lan, mấy cái thùng này để đâu?
+Lan: 你把箱子放在沙发旁边吧。谢谢你来帮我搬家！ | Bạn để thùng bên cạnh sofa nhé. Cảm ơn bạn đến giúp mình chuyển nhà!
+Minh: 不客气。这个房子在几层？ | Không có gì. Căn nhà này ở tầng mấy?
+Lan: 在八层。小区里有电梯，很方便。 | Ở tầng tám. Trong khu có thang máy, rất tiện.
+Minh: 屋子不大，可是很干净，环境也好得很。 | Nhà không to, nhưng rất sạch sẽ, môi trường cũng tốt lắm.
+Lan: 对，这里很安静，附近还有超市。 | Đúng vậy, ở đây rất yên tĩnh, gần đây còn có siêu thị.
+Minh: 冰箱、空调、洗衣机都有吗？ | Tủ lạnh, điều hòa, máy giặt đều có chứ?
+Lan: 都有。晚上我们一起打扫一下吧！ | Có hết. Tối nay chúng mình cùng dọn dẹp một chút nhé!
+Q: Nhà của A Lan ở tầng mấy? | Tầng năm / Tầng tám / Tầng mười | 2
+Q: Gần nhà A Lan có gì? | Siêu thị / Bệnh viện / Trường học | 1
+E: 我们把桌子搬到外边吧。 | Chúng ta chuyển cái bàn ra bên ngoài đi.
+E: 这个箱子我一个人搬不了。 | Cái thùng này một mình mình không chuyển được.
+E: 我下个月搬家。 | Tháng sau mình chuyển nhà.
+E: 搬家很累。 | Chuyển nhà rất mệt.
+E: 这个房子很大。 | Căn nhà này rất to.
+E: 他们买了新房子。 | Họ đã mua nhà mới.
+E: 屋子有点儿小，可是很干净。 | Căn phòng hơi nhỏ, nhưng rất sạch sẽ.
+E: 屋子里很安静。 | Trong phòng rất yên tĩnh.
+E: 我们小区很安静。 | Khu nhà mình rất yên tĩnh.
+E: 小区附近有超市吗？ | Gần khu nhà có siêu thị không?
+E: 我每天走楼梯上楼。 | Ngày nào mình cũng đi cầu thang lên lầu.
+E: 电梯人太多了，我们走楼梯吧。 | Thang máy đông người quá, chúng ta đi cầu thang bộ đi.
+E: 这个楼有电梯吗？ | Tòa nhà này có thang máy không?
+E: 坐电梯去十层。 | Đi thang máy lên tầng mười.
+E: 我家在五层。 | Nhà mình ở tầng năm.
+E: 这个房子有两个室和一个卫生间。 | Căn nhà này có hai phòng và một nhà vệ sinh.
+E: 我住的是一室的房子，很小。 | Mình ở nhà một phòng, rất nhỏ.
+E: 卫生间在哪儿？ | Nhà vệ sinh ở đâu?
+E: 洗衣机在卫生间里。 | Máy giặt ở trong nhà vệ sinh.
+E: 我们坐在沙发上看电视。 | Chúng mình ngồi trên sofa xem ti vi.
+E: 这个沙发很舒服。 | Cái sofa này rất thoải mái.
+E: 冰箱里有水果。 | Trong tủ lạnh có trái cây.
+E: 你把牛奶放在冰箱里吧。 | Bạn để sữa vào tủ lạnh đi.
+E: 太热了，开空调吧。 | Nóng quá, bật điều hòa đi.
+E: 这个房间没有空调。 | Phòng này không có điều hòa.
+E: 我们家买了一个新洗衣机。 | Nhà mình mua một chiếc máy giặt mới.
+E: 晚上我在灯下看书。 | Buổi tối mình đọc sách dưới đèn.
+E: 你出去的时候别忘了关灯。 | Lúc ra ngoài bạn đừng quên tắt đèn.
+E: 我每个星期打扫房间。 | Mỗi tuần mình dọn dẹp phòng.
+E: 屋子打扫得很干净。 | Căn phòng được dọn rất sạch sẽ.
+E: 你扫一下地吧。 | Bạn quét nhà một chút đi.
+E: 门口我已经扫了。 | Trước cửa mình đã quét rồi.
+E: 你的衣服脏了。 | Quần áo bạn bẩn rồi.
+E: 房间太脏了，我们打扫一下吧。 | Phòng bẩn quá, chúng ta dọn dẹp một chút đi.
+E: 我家附近有一个大超市。 | Gần nhà mình có một siêu thị lớn.
+E: 这里买东西很方便。 | Ở đây mua đồ rất tiện.
+E: 住在这儿方便得很。 | Sống ở đây tiện lắm.
+E: 这里的环境好得很。 | Môi trường ở đây tốt lắm.
+E: 小区的环境很好。 | Môi trường trong khu rất tốt.
+E: 你把箱子放在这儿吧。 | Bạn để cái thùng ở đây đi.
+E: 书放在桌子上。 | Sách để trên bàn.
+E: 楼上搬来了一家人。 | Trên lầu có một gia đình mới chuyển đến.
+
+@4 Ăn uống | Đói no, mùi vị, đồ ăn thức uống, gọi món
+W: 饱 饿 渴 尝 甜 糖 蛋糕 冰激凌 西瓜 香蕉 新鲜 饮料 矿泉水 啤酒 酒 菜单 筷子 勺子 盘子 碗 瓶子 外卖 方便面 鸡 牛
+G: 161 162 163 211 233
+D: Ở nhà hàng | Tiểu Minh và A Lan đi ăn tối sau giờ học.
+Minh: 我饿坏了！服务员，请给我们菜单。 | Mình đói lắm rồi! Phục vụ ơi, cho chúng tôi thực đơn.
+Phục vụ: 好的。你们想喝什么？ | Vâng ạ. Hai bạn muốn uống gì?
+Lan: 我有点儿渴，要一瓶矿泉水。 | Mình hơi khát, cho một chai nước khoáng.
+Minh: 我要一碗米饭和一盘鸡。 | Mình lấy một bát cơm và một đĩa gà.
+Lan: 你尝尝这个菜，又新鲜又好吃。 | Bạn nếm thử món này đi, vừa tươi vừa ngon.
+Minh: 我尝了一口，好吃极了！ | Mình nếm một miếng rồi, ngon tuyệt!
+Lan: 吃饱了吗？我们再吃一个冰激凌吧。 | No chưa? Chúng mình ăn thêm một cây kem nhé.
+Minh: 好啊，我最喜欢甜的东西。 | Được đó, mình thích nhất đồ ngọt.
+Q: A Lan gọi đồ uống gì? | Bia / Nước khoáng / Trà | 2
+Q: Tiểu Minh gọi món gì? | Cơm và gà / Mì ăn liền / Bánh kem | 1
+E: 我吃饱了。 | Mình ăn no rồi.
+E: 你吃饱了吗？ | Bạn ăn no chưa?
+E: 我饿了，想吃饭。 | Mình đói rồi, muốn ăn cơm.
+E: 一天没吃饭，饿坏了。 | Cả ngày chưa ăn gì, đói lả rồi.
+E: 我渴了，想喝水。 | Mình khát rồi, muốn uống nước.
+E: 你渴不渴？ | Bạn có khát không?
+E: 你尝尝这个菜。 | Bạn nếm thử món này đi.
+E: 我尝了一口，太甜了。 | Mình nếm một miếng, ngọt quá.
+E: 这个西瓜很甜。 | Quả dưa hấu này rất ngọt.
+E: 我不喜欢太甜的东西。 | Mình không thích đồ quá ngọt.
+E: 喝咖啡要不要加糖？ | Uống cà phê có cần thêm đường không?
+E: 孩子不能吃太多糖。 | Trẻ con không được ăn quá nhiều kẹo.
+E: 这是我为你做的蛋糕。 | Đây là bánh kem mình làm cho bạn.
+E: 生日蛋糕好吃极了。 | Bánh sinh nhật ngon tuyệt.
+E: 夏天我喜欢吃冰激凌。 | Mùa hè mình thích ăn kem.
+E: 我要一个冰激凌。 | Mình muốn một cây kem.
+E: 这些西瓜个个都很甜。 | Mấy quả dưa hấu này quả nào cũng ngọt.
+E: 我买了三斤香蕉。 | Mình mua ba cân chuối.
+E: 香蕉又便宜又好吃。 | Chuối vừa rẻ vừa ngon.
+E: 这些水果很新鲜。 | Mấy loại trái cây này rất tươi.
+E: 这里的鸡蛋很新鲜。 | Trứng ở đây rất tươi.
+E: 你想喝什么饮料？ | Bạn muốn uống nước gì?
+E: 冰箱里有饮料。 | Trong tủ lạnh có nước uống.
+E: 我要一瓶矿泉水。 | Mình muốn một chai nước khoáng.
+E: 矿泉水多少钱一瓶？ | Nước khoáng bao nhiêu tiền một chai?
+E: 爸爸喜欢喝啤酒。 | Bố thích uống bia.
+E: 来两瓶啤酒！ | Cho hai chai bia!
+E: 他不喝酒。 | Anh ấy không uống rượu.
+E: 开车的时候不能喝酒。 | Khi lái xe không được uống rượu.
+E: 服务员，请给我菜单。 | Phục vụ ơi, cho tôi thực đơn.
+E: 你看看菜单，想吃什么就点什么。 | Bạn xem thực đơn đi, muốn ăn gì thì gọi nấy.
+E: 你会用筷子吗？ | Bạn biết dùng đũa không?
+E: 请给我一双筷子。 | Cho tôi một đôi đũa.
+E: 孩子用勺子吃饭。 | Đứa bé dùng thìa ăn cơm.
+E: 请给我一个勺子。 | Cho tôi một cái thìa.
+E: 盘子里有很多菜。 | Trên đĩa có nhiều thức ăn.
+E: 这个盘子很漂亮。 | Cái đĩa này rất đẹp.
+E: 我要一碗米饭。 | Tôi muốn một bát cơm.
+E: 中午我吃了一盘饺子。 | Buổi trưa mình ăn một đĩa sủi cảo.
+E: 瓶子里还有水。 | Trong chai vẫn còn nước.
+E: 这个瓶子打不开。 | Cái chai này không mở ra được.
+E: 今天我们叫外卖吧。 | Hôm nay chúng mình gọi đồ ăn ngoài nhé.
+E: 他常常吃外卖。 | Cậu ấy thường xuyên ăn đồ ăn gọi ngoài.
+E: 我饿了，吃一碗方便面。 | Mình đói rồi, ăn một bát mì ăn liền.
+E: 方便面不能天天吃。 | Mì ăn liền không thể ngày nào cũng ăn.
+E: 我喜欢吃鸡。 | Mình thích ăn gà.
+E: 他家有一只鸡。 | Nhà anh ấy có một con gà.
+E: 他家有两头牛。 | Nhà anh ấy có hai con bò.
+E: 那头牛很大。 | Con bò kia rất to.
+
+@5 Ở trường | Lớp học, đồ dùng học tập, bài tập và điểm số
+W: 班级 年级 学期 校园 校长 黑板 课本 课文 笔记 笔记本 铅笔 词典 字典 句子 句 页 作业 复习 练习 练 数学 历史 体育 成绩 认真
+G: 182 195 196 200 229
+D: Trước giờ thi | A Lan và Tiểu Minh nói chuyện ở sân trường.
+Lan: 小明，下个星期考试，你该复习了吧？ | Tiểu Minh, tuần sau thi rồi, bạn nên ôn bài rồi chứ?
+Minh: 是啊。可是我数学一点儿也不好。 | Đúng vậy. Nhưng toán của mình chẳng giỏi chút nào.
+Lan: 你上课的时候记笔记了吗？ | Lúc lên lớp bạn có ghi chép không?
+Minh: 记了，可是我的笔记本找不到了。 | Có ghi, nhưng không tìm thấy cuốn vở của mình nữa.
+Lan: 我的笔记给你看吧。你今天上课上得怎么样？ | Cho bạn xem ghi chép của mình nhé. Hôm nay bạn học trên lớp thế nào?
+Minh: 不太好，黑板上的句子我一句也没看懂。 | Không tốt lắm, câu trên bảng mình chẳng hiểu câu nào.
+Lan: 别着急，我们一页一页地复习。 | Đừng vội, chúng mình ôn từng trang một.
+Minh: 谢谢你！你学习真认真。 | Cảm ơn bạn! Bạn học thật chăm chỉ.
+Q: Tiểu Minh học kém môn gì? | Lịch sử / Toán / Thể dục | 2
+Q: Tiểu Minh bị mất gì? | Vở ghi / Bút chì / Từ điển | 1
+E: 我们班级有三十个学生。 | Lớp mình có ba mươi học sinh.
+E: 这是我们班级的照片。 | Đây là ảnh của lớp mình.
+E: 你上几年级？ | Bạn học lớp mấy?
+E: 我弟弟上三年级。 | Em trai mình học lớp ba.
+E: 这个学期我很忙。 | Học kỳ này mình rất bận.
+E: 下个学期我想学历史。 | Học kỳ sau mình muốn học lịch sử.
+E: 我们的校园很漂亮。 | Sân trường chúng mình rất đẹp.
+E: 校园里有很多树。 | Trong sân trường có nhiều cây.
+E: 校长来了。 | Hiệu trưởng đến rồi.
+E: 我们的校长很年轻。 | Hiệu trưởng của chúng mình rất trẻ.
+E: 请看黑板。 | Mời nhìn lên bảng.
+E: 黑板上的字你看得见吗？ | Bạn có nhìn thấy chữ trên bảng không?
+E: 请打开课本。 | Mời mở sách giáo khoa.
+E: 我忘了带课本。 | Mình quên mang sách giáo khoa.
+E: 老师一句一句地教我们读课文。 | Thầy dạy chúng mình đọc bài khóa từng câu một.
+E: 课文很有意思。 | Bài khóa rất thú vị.
+E: 上课的时候我认真地写笔记。 | Lúc lên lớp mình chăm chú ghi chép.
+E: 你的笔记写得很好。 | Ghi chép của bạn viết rất tốt.
+E: 这是我的笔记本。 | Đây là cuốn vở của mình.
+E: 我买了一个新笔记本。 | Mình mua một cuốn vở mới.
+E: 我用铅笔写字。 | Mình viết chữ bằng bút chì.
+E: 你有铅笔吗？ | Bạn có bút chì không?
+E: 这本词典很好。 | Cuốn từ điển này rất tốt.
+E: 不认识的字可以查词典。 | Chữ không biết có thể tra từ điển.
+E: 我的字典在桌子上。 | Tự điển của mình ở trên bàn.
+E: 你可以用我的字典。 | Bạn có thể dùng tự điển của mình.
+E: 这个句子是什么意思？ | Câu này có nghĩa là gì?
+E: 请用这个词说一个句子。 | Hãy dùng từ này nói một câu.
+E: 来中国以前，我一句汉语也不会说。 | Trước khi đến Trung Quốc, mình không biết nói một câu tiếng Trung nào.
+E: 请再说一句。 | Xin nói thêm một câu.
+E: 请打开书，看第五页。 | Mời mở sách, xem trang năm.
+E: 这本书有二百页。 | Cuốn sách này có hai trăm trang.
+E: 今天的作业很多。 | Bài tập hôm nay rất nhiều.
+E: 你做完作业了吗？ | Bạn làm xong bài tập chưa?
+E: 下个星期考试，我该复习了。 | Tuần sau thi, mình phải ôn bài rồi.
+E: 考试以前要认真复习。 | Trước khi thi phải ôn tập cẩn thận.
+E: 我们应该多练习说汉语。 | Chúng ta nên luyện nói tiếng Trung nhiều hơn.
+E: 这些练习不难。 | Những bài luyện tập này không khó.
+E: 我每天练写汉字。 | Ngày nào mình cũng luyện viết chữ Hán.
+E: 多听多练，你的汉语会越来越好。 | Nghe nhiều luyện nhiều, tiếng Trung của bạn sẽ ngày càng tốt.
+E: 我数学不好。 | Mình học toán không giỏi.
+E: 他数学成绩很好。 | Điểm toán của cậu ấy rất tốt.
+E: 历史课很有意思。 | Giờ lịch sử rất thú vị.
+E: 中国的历史很长。 | Lịch sử Trung Quốc rất dài.
+E: 我最喜欢上体育课。 | Mình thích nhất giờ thể dục.
+E: 他体育很好，跑得很快。 | Cậu ấy giỏi thể dục, chạy rất nhanh.
+E: 这次考试的成绩一点儿也不好。 | Điểm thi lần này chẳng tốt chút nào.
+E: 他学习很认真。 | Cậu ấy học rất chăm chỉ.
+E: 老师认真地看了我的作业。 | Thầy xem bài tập của mình rất kỹ.
+E: 你今天上课上得怎么样？ | Hôm nay bạn học trên lớp thế nào?
+
+@6 Học ngoại ngữ | Hỏi đáp trên lớp, cách học, trình độ và sự cố gắng
+W: 讲 回答 明白 清楚 懂得 记 忘记 查 简单 难 容易 难题 水平 提高 努力 坚持 方法 办法 比如 遍 段 外语 语言 对话 终于
+G: 170 205 206 208 209
+D: Cách học tốt | A Lan hỏi cô Vương cách nâng cao trình độ tiếng Trung.
+Lan: 王老师，您讲的这段对话我听不懂。 | Cô Vương ơi, đoạn hội thoại cô giảng em nghe không hiểu.
+Cô Vương: 没关系，我再讲一遍。现在听得清楚吗？ | Không sao, cô giảng lại một lần nữa. Bây giờ nghe rõ không?
+Lan: 听清楚了，我终于明白了！ | Nghe rõ rồi, cuối cùng em đã hiểu!
+Cô Vương: 学外语不容易，你要找到好方法。 | Học ngoại ngữ không dễ, em phải tìm được phương pháp tốt.
+Lan: 比如什么方法呢？ | Ví dụ phương pháp gì ạ?
+Cô Vương: 比如每天记十个词，不懂就查词典。 | Ví dụ mỗi ngày nhớ mười từ, không hiểu thì tra từ điển.
+Lan: 我常常忘记学过的词，怎么办？ | Em hay quên những từ đã học, phải làm sao ạ?
+Cô Vương: 多复习，努力坚持下去，你的水平一定会提高。 | Ôn tập nhiều, cố gắng kiên trì, trình độ của em nhất định sẽ nâng cao.
+Q: Cô Vương giảng lại mấy lần? | Một lần / Hai lần / Ba lần | 1
+Q: Cô Vương khuyên làm gì khi không hiểu từ? | Hỏi bạn / Tra từ điển / Bỏ qua | 2
+E: 老师讲得很清楚。 | Thầy giảng rất rõ ràng.
+E: 请你再讲一遍。 | Xin bạn giảng lại một lần nữa.
+E: 请回答我的问题。 | Hãy trả lời câu hỏi của tôi.
+E: 这个问题我回答不了。 | Câu hỏi này mình không trả lời được.
+E: 你明白我的意思吗？ | Bạn hiểu ý mình không?
+E: 我终于明白了。 | Cuối cùng mình đã hiểu.
+E: 黑板上的字太小，我看不清楚。 | Chữ trên bảng nhỏ quá, mình nhìn không rõ.
+E: 他懂得很多。 | Anh ấy hiểu biết rất nhiều.
+E: 孩子长大了，懂得关心别人了。 | Đứa trẻ lớn rồi, biết quan tâm người khác rồi.
+E: 老师说的话我都记住了。 | Lời thầy nói mình nhớ hết rồi.
+E: 我记不住这么多汉字。 | Mình không nhớ nổi nhiều chữ Hán như vậy.
+E: 我忘记他的名字了。 | Mình quên tên anh ấy rồi.
+E: 别忘记带护照。 | Đừng quên mang hộ chiếu.
+E: 不认识的词你可以查一下。 | Từ không biết bạn có thể tra một chút.
+E: 我查了词典，还是不明白。 | Mình tra từ điển rồi mà vẫn không hiểu.
+E: 这个问题很简单。 | Câu hỏi này rất đơn giản.
+E: 这本书很简单，我看得懂。 | Cuốn sách này đơn giản, mình đọc hiểu được.
+E: 学外语难不难？ | Học ngoại ngữ có khó không?
+E: 汉字很难写。 | Chữ Hán rất khó viết.
+E: 这个题很容易。 | Bài này rất dễ.
+E: 学好一门语言不容易。 | Học giỏi một ngôn ngữ không dễ.
+E: 这个难题我想出来了！ | Bài khó này mình nghĩ ra rồi!
+E: 这些难题你都会做吗？ | Những bài khó này bạn đều làm được à?
+E: 他的汉语水平很高。 | Trình độ tiếng Trung của anh ấy rất cao.
+E: 我想提高我的汉语水平。 | Mình muốn nâng cao trình độ tiếng Trung của mình.
+E: 多听多说，才能提高。 | Nghe nhiều nói nhiều mới có thể tiến bộ.
+E: 他学习非常努力。 | Cậu ấy học vô cùng cố gắng.
+E: 只要努力，就能学好。 | Chỉ cần cố gắng là có thể học tốt.
+E: 学汉语要坚持。 | Học tiếng Trung phải kiên trì.
+E: 虽然很难，但是我一定会坚持下去。 | Tuy rất khó nhưng mình nhất định sẽ kiên trì tiếp.
+E: 你学汉语的方法很好。 | Phương pháp học tiếng Trung của bạn rất tốt.
+E: 我们想出了一个好办法。 | Chúng mình đã nghĩ ra một cách hay.
+E: 没有办法，我们只能等。 | Không có cách nào, chúng mình chỉ có thể đợi.
+E: 我喜欢很多水果，比如苹果和香蕉。 | Mình thích nhiều loại trái cây, ví dụ táo và chuối.
+E: 对不起，我没听懂，请再说一遍。 | Xin lỗi, mình nghe chưa hiểu, xin nói lại một lần.
+E: 这个电影我看了三遍。 | Bộ phim này mình đã xem ba lần.
+E: 请大家读一下这段课文。 | Mời mọi người đọc đoạn bài khóa này.
+E: 我在北京住过一段时间。 | Mình từng sống ở Bắc Kinh một thời gian.
+E: 你会说几门外语？ | Bạn biết nói mấy ngoại ngữ?
+E: 学外语要多说。 | Học ngoại ngữ phải nói nhiều.
+E: 语言是一个国家的文化。 | Ngôn ngữ là văn hóa của một đất nước.
+E: 我喜欢学习别的国家的语言。 | Mình thích học ngôn ngữ của các nước khác.
+E: 这段对话很有意思。 | Đoạn hội thoại này rất thú vị.
+E: 请两个同学读一下对话。 | Mời hai bạn đọc đoạn hội thoại.
+E: 经过一年的努力，他终于考上了大学。 | Sau một năm cố gắng, cuối cùng cậu ấy đã đỗ đại học.
+E: 你想起她的名字了没有？ | Bạn nhớ ra tên cô ấy chưa?
+E: 请在这儿写下您的电话。 | Xin hãy ghi lại số điện thoại của ông/bà ở đây.
+
+@7 Thời gian | Nói về trước sau, sớm muộn, lịch trình trong tuần
+W: 前天 后天 前年 后年 周末 工作日 半天 刻 以前 以后 刚 刚才 刚刚 马上 不久 久 好久 后来 然后 先 最后 直到 迟到 晚点 平时
+G: 166 184 230 242
+D: Hẹn cuối tuần | Tiểu Minh gọi điện cho A Lan.
+Minh: 阿兰，好久没见了！你这个周末有 时间吗？ | A Lan, lâu rồi không gặp! Cuối tuần này bạn có thời gian không?
+Lan: 我刚下课。平时工作日很忙，周末有 时间。 | Mình vừa tan học. Ngày thường rất bận, cuối tuần thì rảnh.
+Minh: 后天是星期六，我们先去看电影，然后去吃饭，好吗？ | Ngày kia là thứ Bảy, chúng mình đi xem phim trước, sau đó đi ăn, được không?
+Lan: 好啊。电影几点开始？ | Được đó. Phim mấy giờ bắt đầu?
+Minh: 两点一刻。你别迟到啊！ | Hai giờ mười lăm. Bạn đừng đến muộn nhé!
+Lan: 放心，我吃了午饭就出发。上次是公交车晚点了。 | Yên tâm, ăn trưa xong mình đi luôn. Lần trước là do xe buýt đến trễ.
+Minh: 好，那我们电影院门口见。 | Được, vậy chúng mình gặp ở cửa rạp chiếu phim.
+Q: Hai bạn hẹn nhau ngày nào? | Hôm nay / Ngày mai / Ngày kia | 3
+Q: Phim bắt đầu lúc mấy giờ? | 2 giờ / 2 giờ 15 / 2 giờ 30 | 2
+E: 前天我去了医院。 | Hôm kia mình đã đi bệnh viện.
+E: 前天晚上下了很大的雨。 | Tối hôm kia mưa rất to.
+E: 后天是我的生日。 | Ngày kia là sinh nhật mình.
+E: 我们后天见！ | Chúng ta gặp nhau ngày kia nhé!
+E: 前年我去过北京。 | Năm kia mình đã đi Bắc Kinh.
+E: 他前年来中国留学。 | Cậu ấy đến Trung Quốc du học từ năm kia.
+E: 后年我想去北京留学。 | Năm sau nữa mình muốn đi Bắc Kinh du học.
+E: 后年我想去中国工作。 | Năm sau nữa mình muốn sang Trung Quốc làm việc.
+E: 这个周末你做什么？ | Cuối tuần này bạn làm gì?
+E: 周末我常常去爬山。 | Cuối tuần mình thường đi leo núi.
+E: 工作日我很忙。 | Ngày làm việc mình rất bận.
+E: 地铁里工作日的人很多。 | Ngày làm việc tàu điện ngầm rất đông người.
+E: 我等了你半天了。 | Mình đợi bạn mãi rồi.
+E: 我们只休息半天。 | Chúng mình chỉ nghỉ nửa ngày.
+E: 现在是八点一刻。 | Bây giờ là tám giờ mười lăm.
+E: 我们三点一刻见。 | Chúng ta gặp nhau lúc ba giờ mười lăm.
+E: 考试以前，你一定要认真复习。 | Trước khi thi, bạn nhất định phải ôn tập cẩn thận.
+E: 来到中国以后，我慢慢习惯了这里的生活。 | Sau khi đến Trung Quốc, mình dần quen với cuộc sống ở đây.
+E: 他刚到家，还没有吃饭呢。 | Anh ấy vừa về đến nhà, còn chưa ăn cơm.
+E: 我刚来北京，不太习惯。 | Mình mới đến Bắc Kinh, chưa quen lắm.
+E: 刚才谁给我打电话了？ | Vừa nãy ai gọi điện cho mình vậy?
+E: 刚才我在洗澡。 | Lúc nãy mình đang tắm.
+E: 我刚刚吃完饭。 | Mình vừa mới ăn xong.
+E: 他刚刚走，你快去找他吧。 | Anh ấy vừa mới đi, bạn mau đi tìm anh ấy đi.
+E: 请等一下，我马上来。 | Đợi một chút, mình đến ngay.
+E: 电影马上就要开始了。 | Phim sắp bắt đầu ngay rồi.
+E: 不久以前，我搬家了。 | Cách đây không lâu, mình đã chuyển nhà.
+E: 他到北京不久就找到了工作。 | Anh ấy đến Bắc Kinh không lâu thì tìm được việc.
+E: 你等了多久？ | Bạn đợi bao lâu rồi?
+E: 你在中国住了多久？ | Bạn đã sống ở Trung Quốc bao lâu?
+E: 我学汉语不久，说得不好。 | Mình học tiếng Trung chưa lâu, nói chưa tốt.
+E: 好久没见，你好吗？ | Lâu rồi không gặp, bạn khỏe không?
+E: 我好久没去看电影了。 | Lâu lắm rồi mình không đi xem phim.
+E: 我们以前是同学，后来变成了好朋友。 | Trước đây chúng mình là bạn học, về sau trở thành bạn thân.
+E: 后来呢？他回国了吗？ | Sau đó thì sao? Anh ấy về nước chưa?
+E: 我想先吃饭，然后回房间休息。 | Mình muốn ăn cơm trước, sau đó về phòng nghỉ.
+E: 你先走吧，我还有工作要做。 | Bạn đi trước đi, mình còn việc phải làm.
+E: 你先去买票，再来这里找我。 | Bạn đi mua vé trước, rồi đến đây tìm mình.
+E: 最后一个问题是什么？ | Câu hỏi cuối cùng là gì?
+E: 他最后一个到。 | Anh ấy là người đến cuối cùng.
+E: 他直到晚上十点才回家。 | Anh ấy mãi đến mười giờ tối mới về nhà.
+E: 我直到今天才知道这件事。 | Mãi đến hôm nay mình mới biết chuyện này.
+E: 对不起，我迟到了。 | Xin lỗi, mình đến muộn.
+E: 上课不要迟到。 | Đi học đừng đến muộn.
+E: 火车晚点了一个小时。 | Tàu hỏa đến trễ một tiếng.
+E: 飞机又晚点了。 | Máy bay lại trễ giờ rồi.
+E: 平时我七点起床。 | Bình thường mình bảy giờ dậy.
+E: 他平时很少看电视。 | Ngày thường anh ấy ít xem ti vi.
+E: 不一会儿，老师就来了。 | Chẳng mấy chốc, thầy đã đến.
+E: 我打算下了课就去图书馆。 | Mình định tan học xong là đi thư viện.
+
+@8 Đi lại và giao thông | Phương tiện, đường xá, an toàn và chuẩn bị đi xa
+W: 汽车 自行车 骑 船 高铁 司机 辆 马路 街 路口 路边 红绿灯 安全 小心 注意 经过 方向 地图 地点 地方 出发 起飞 检票 护照 行李
+G: 173 225 227 243 244
+D: Đi Thượng Hải | Tiểu Minh và A Lan chuẩn bị đi Thượng Hải bằng tàu cao tốc.
+Minh: 阿兰，你的行李多吗？护照带了没有？ | A Lan, hành lý của bạn có nhiều không? Mang hộ chiếu chưa?
+Lan: 带了。我们坐高铁去上海，几点出发？ | Mang rồi. Chúng mình đi tàu cao tốc đến Thượng Hải, mấy giờ xuất phát?
+Minh: 九点。我们比火车早到车站半个小时吧。 | Chín giờ. Chúng mình đến ga sớm hơn tàu nửa tiếng nhé.
+Lan: 从这儿到车站大概多长时间？ | Từ đây đến ga khoảng bao lâu?
+Minh: 坐出租车大概二十分钟。你看，前边开过来一辆出租车！ | Đi taxi khoảng hai mươi phút. Bạn xem, đằng trước có một chiếc taxi chạy tới kìa!
+Lan: 太好了！司机，去火车站，谢谢。 | Tuyệt quá! Bác tài, đến ga tàu, cảm ơn.
+Minh: 到了车站，我们先检票，然后找车。 | Đến ga, chúng mình soát vé trước, sau đó tìm tàu.
+Lan: 好的。路上人多，大家注意安全！ | Được. Trên đường đông người, mọi người chú ý an toàn!
+Q: Hai bạn đi Thượng Hải bằng gì? | Máy bay / Tàu cao tốc / Tàu thủy | 2
+Q: Từ đây đến ga đi taxi mất khoảng bao lâu? | 10 phút / 20 phút / 30 phút | 2
+E: 他每天开汽车上班。 | Anh ấy ngày nào cũng lái ô tô đi làm.
+E: 这辆汽车是新的。 | Chiếc ô tô này là xe mới.
+E: 我骑自行车上学。 | Mình đi xe đạp đến trường.
+E: 我的自行车被朋友借走了。 | Xe đạp của mình bị bạn mượn mất rồi.
+E: 你会骑马吗？ | Bạn biết cưỡi ngựa không?
+E: 他骑得很快。 | Anh ấy đạp xe rất nhanh.
+E: 我们坐船去吧。 | Chúng mình đi thuyền đi.
+E: 河上有一条船。 | Trên sông có một chiếc thuyền.
+E: 坐高铁去上海很方便。 | Đi tàu cao tốc đến Thượng Hải rất tiện.
+E: 高铁比飞机便宜。 | Tàu cao tốc rẻ hơn máy bay.
+E: 我爸爸是出租车司机。 | Bố mình là tài xế taxi.
+E: 司机开车很小心。 | Tài xế lái xe rất cẩn thận.
+E: 路边有三辆自行车。 | Bên đường có ba chiếc xe đạp.
+E: 过马路的时候要小心。 | Lúc qua đường phải cẩn thận.
+E: 马路上车很多。 | Trên đường có rất nhiều xe.
+E: 这条街很有名。 | Con phố này rất nổi tiếng.
+E: 街上人很多。 | Trên phố rất đông người.
+E: 在前面的路口往左走。 | Đến ngã tư phía trước thì rẽ trái.
+E: 路口有红绿灯。 | Ở ngã tư có đèn giao thông.
+E: 我在路边等你。 | Mình đợi bạn ở bên đường.
+E: 过马路要看红绿灯。 | Qua đường phải nhìn đèn giao thông.
+E: 开车要注意安全。 | Lái xe phải chú ý an toàn.
+E: 晚上一个人出去不安全。 | Buổi tối ra ngoài một mình không an toàn.
+E: 小心！前边有车！ | Cẩn thận! Phía trước có xe!
+E: 请注意，火车马上就要出发了。 | Xin chú ý, tàu sắp xuất phát.
+E: 上课的时候要注意听。 | Lúc lên lớp phải chú ý nghe.
+E: 去学校要经过一个公园。 | Đi đến trường phải đi qua một công viên.
+E: 经过这次比赛，我认识了很多朋友。 | Qua lần thi đấu này, mình quen được nhiều bạn.
+E: 他向门口走去。 | Anh ấy đi về phía cửa.
+E: 我不知道方向，你能帮帮我吗？ | Mình không biết phương hướng, bạn giúp mình được không?
+E: 你走错方向了。 | Bạn đi nhầm hướng rồi.
+E: 我们看看地图吧。 | Chúng mình xem bản đồ đi.
+E: 手机上的地图很方便。 | Bản đồ trên điện thoại rất tiện.
+E: 见面的地点在哪儿？ | Địa điểm gặp mặt ở đâu?
+E: 考试的时间和地点你知道吗？ | Bạn biết thời gian và địa điểm thi không?
+E: 这个地方很漂亮。 | Nơi này rất đẹp.
+E: 你去过什么地方？ | Bạn đã đi những nơi nào?
+E: 我们明天早上七点出发。 | Sáng mai bảy giờ chúng ta xuất phát.
+E: 飞机几点起飞？ | Máy bay mấy giờ cất cánh?
+E: 飞机已经起飞了。 | Máy bay đã cất cánh rồi.
+E: 火车站开始检票了。 | Ga tàu bắt đầu soát vé rồi.
+E: 检票的时候要看护照。 | Lúc soát vé phải xem hộ chiếu.
+E: 你的护照在哪儿？ | Hộ chiếu của bạn ở đâu?
+E: 我的行李太多了。 | Hành lý của mình nhiều quá.
+E: 请把行李放在这儿。 | Xin để hành lý ở đây.
+E: 我比他早到十分钟。 | Mình đến sớm hơn anh ấy mười phút.
+E: 车站开走了一辆汽车。 | Ở bến có một chiếc xe ô tô vừa chạy đi.
+E: 教室里来了七八个学生。 | Trong lớp có bảy tám học sinh đến.
+
+@9 Du lịch và thiên nhiên | Kỳ nghỉ, thành phố, núi sông, động vật
+W: 游客 宾馆 假期 放假 休假 外地 城市 国家 世界 海 山 河 草 草地 花园 公园 动物 动物园 大熊猫 马 羊 树 开花 爬 园
+G: 153 156 157 221 231
+D: Kế hoạch kỳ nghỉ | Sắp được nghỉ, A Lan và Tiểu Minh bàn chuyện đi chơi.
+Lan: 下个星期就放假了，你打算去哪儿？ | Tuần sau là được nghỉ rồi, bạn định đi đâu?
+Minh: 我想去外地旅游，或者去海边，或者去爬山。 | Mình muốn đi du lịch tỉnh khác, hoặc đi biển, hoặc đi leo núi.
+Lan: 我想去动物园看大熊猫。 | Mình muốn đến vườn thú xem gấu trúc.
+Minh: 大熊猫谁都喜欢！可是假期的时候游客很多。 | Gấu trúc thì ai cũng thích! Nhưng kỳ nghỉ thì khách du lịch rất đông.
+Lan: 没关系，我们早一点儿找宾馆。 | Không sao, chúng mình tìm khách sạn sớm một chút.
+Minh: 好，那里的山比这里更高，树也更多。 | Được, núi ở đó còn cao hơn ở đây, cây cũng nhiều hơn.
+Lan: 我们放了假就出发吧！ | Được nghỉ là chúng mình xuất phát luôn nhé!
+Q: A Lan muốn xem con vật gì? | Ngựa / Gấu trúc / Cừu | 2
+Q: Kỳ nghỉ có vấn đề gì? | Khách du lịch đông / Trời mưa / Vé đắt | 1
+E: 这个城市每年都有很多游客。 | Thành phố này năm nào cũng có nhiều khách du lịch.
+E: 游客们在拍照。 | Các du khách đang chụp ảnh.
+E: 这家宾馆很干净。 | Khách sạn này rất sạch sẽ.
+E: 我们住在学校附近的宾馆。 | Chúng mình ở khách sạn gần trường.
+E: 假期你去哪儿玩了？ | Kỳ nghỉ bạn đi chơi đâu?
+E: 这个假期我哪儿都没去。 | Kỳ nghỉ này mình chẳng đi đâu cả.
+E: 我放了假就去旅游。 | Mình được nghỉ là đi du lịch luôn.
+E: 学校什么时候放假？ | Khi nào trường cho nghỉ?
+E: 爸爸下个星期休假。 | Tuần sau bố được nghỉ phép.
+E: 休假的时候，我想去海边。 | Lúc nghỉ phép, mình muốn đi biển.
+E: 他是外地人。 | Anh ấy là người tỉnh khác.
+E: 我常常去外地工作。 | Mình thường đi công tác tỉnh khác.
+E: 北京是一个大城市。 | Bắc Kinh là một thành phố lớn.
+E: 你去过别的城市吗？ | Bạn đã đến thành phố khác chưa?
+E: 你去过几个国家？ | Bạn đã đi mấy nước rồi?
+E: 世界上有很多国家。 | Trên thế giới có rất nhiều quốc gia.
+E: 我想去看看世界。 | Mình muốn đi ngắm nhìn thế giới.
+E: 这里的海很漂亮。 | Biển ở đây rất đẹp.
+E: 我想去看海。 | Mình muốn đi ngắm biển.
+E: 这里的山很高。 | Núi ở đây rất cao.
+E: 我们一起去爬山吧。 | Chúng mình cùng đi leo núi đi.
+E: 学校旁边有一条河。 | Bên cạnh trường có một con sông.
+E: 这条河很长。 | Con sông này rất dài.
+E: 羊在吃草。 | Cừu đang ăn cỏ.
+E: 这里的草很多。 | Ở đây có rất nhiều cỏ.
+E: 孩子们在草地上玩。 | Bọn trẻ đang chơi trên bãi cỏ.
+E: 请不要进草地。 | Xin đừng đi vào bãi cỏ.
+E: 我家后面有一个小花园。 | Sau nhà mình có một khu vườn nhỏ.
+E: 花园里的花都开了。 | Hoa trong vườn đều nở cả rồi.
+E: 周末我们去公园吧。 | Cuối tuần chúng mình đi công viên nhé.
+E: 公园里有很多老人。 | Trong công viên có rất nhiều người già.
+E: 你最喜欢什么动物？ | Bạn thích con vật nào nhất?
+E: 我喜欢小动物。 | Mình thích động vật nhỏ.
+E: 我们明天去动物园。 | Ngày mai chúng mình đi vườn thú.
+E: 动物园里有大熊猫吗？ | Trong vườn thú có gấu trúc không?
+E: 大熊猫来自中国。 | Gấu trúc đến từ Trung Quốc.
+E: 大熊猫看起来很可爱。 | Gấu trúc trông rất dễ thương.
+E: 那里有很多马和羊。 | Ở đó có rất nhiều ngựa và cừu.
+E: 那里的马跑得很快。 | Ngựa ở đó chạy rất nhanh.
+E: 他家有一百多只羊。 | Nhà anh ấy có hơn một trăm con cừu.
+E: 路边有很多树。 | Bên đường có rất nhiều cây.
+E: 这里的树比那里的还高。 | Cây ở đây còn cao hơn cây ở kia.
+E: 春天到了，花都开花了。 | Mùa xuân đến rồi, hoa đều nở cả.
+E: 这些树每年三月开花。 | Những cây này tháng ba hằng năm nở hoa.
+E: 孩子在地上爬。 | Đứa bé đang bò dưới đất.
+E: 他爬到树上去了。 | Cậu ấy trèo lên cây rồi.
+E: 园里有很多大熊猫。 | Trong vườn có rất nhiều gấu trúc.
+E: 我们去园里看看花吧。 | Chúng mình vào vườn ngắm hoa đi.
+E: 我好像在哪儿见过她。 | Hình như mình đã gặp cô ấy ở đâu đó.
+E: 我们已经很长时间没见过面了。 | Chúng mình đã lâu lắm rồi không gặp nhau.
+
+@10 Thể thao và sức khỏe | Rèn luyện, thi đấu, ốm đau và chăm sóc
+W: 锻炼 比赛 运动会 运动员 球场 体育馆 网球 羽毛球 跳 得分 健康 感冒 发烧 病人 住院 出院 检查 担心 放心 照顾 关心 刷 牙刷 洗澡 习惯
+G: 171 174 202 203 241
+D: Bạn bị ốm | Tiểu Minh bị cảm, A Lan đến thăm.
+Lan: 小明，听说你感冒了，现在怎么样？ | Tiểu Minh, nghe nói bạn bị cảm, giờ thế nào rồi?
+Minh: 昨天发烧了，今天好多了。不用担心。 | Hôm qua bị sốt, hôm nay đỡ nhiều rồi. Không cần lo đâu.
+Lan: 医生给你检查了吗？ | Bác sĩ khám cho bạn chưa?
+Minh: 检查了，医生说多休息就好，不用住院。 | Khám rồi, bác sĩ nói nghỉ ngơi nhiều là khỏi, không cần nằm viện.
+Lan: 那就好。下个星期的运动会你还参加吗？ | Vậy thì tốt. Hội thao tuần sau bạn còn tham gia không?
+Minh: 当然参加！为了这次比赛，我每天都去体育馆锻炼。 | Đương nhiên tham gia! Vì cuộc thi lần này, ngày nào mình cũng đến nhà thi đấu rèn luyện.
+Lan: 身体健康最重要。你好好照顾自己，我们就放心了。 | Sức khỏe là quan trọng nhất. Bạn chăm sóc bản thân thật tốt thì bọn mình yên tâm.
+Q: Hôm qua Tiểu Minh bị làm sao? | Bị sốt / Bị ngã / Đau răng | 1
+Q: Tiểu Minh rèn luyện ở đâu? | Công viên / Nhà thi đấu / Sân trường | 2
+E: 为了身体健康，我们应该坚持锻炼。 | Vì sức khỏe, chúng ta nên kiên trì rèn luyện.
+E: 爷爷每天早上锻炼身体。 | Ông nội sáng nào cũng rèn luyện thân thể.
+E: 明天有足球比赛。 | Ngày mai có trận đấu bóng đá.
+E: 这次比赛我们班得了第一。 | Cuộc thi lần này lớp mình được giải nhất.
+E: 学校下个月开运动会。 | Tháng sau trường tổ chức hội thao.
+E: 你参加运动会吗？ | Bạn có tham gia hội thao không?
+E: 她以前是一名羽毛球运动员。 | Cô ấy trước đây là vận động viên cầu lông.
+E: 运动员们都很累。 | Các vận động viên đều rất mệt.
+E: 学校的球场很大。 | Sân bóng của trường rất rộng.
+E: 我们在球场打篮球。 | Chúng mình chơi bóng rổ ở sân bóng.
+E: 下课以后，我常常去体育馆。 | Sau giờ học, mình thường đến nhà thi đấu.
+E: 体育馆里人很多。 | Trong nhà thi đấu rất đông người.
+E: 你会打网球吗？ | Bạn biết chơi quần vợt không?
+E: 我喜欢打网球。 | Mình thích chơi quần vợt.
+E: 我们去打羽毛球吧。 | Chúng mình đi đánh cầu lông đi.
+E: 他羽毛球打得很好。 | Anh ấy đánh cầu lông rất giỏi.
+E: 他跳得很高。 | Anh ấy nhảy rất cao.
+E: 小狗跳上了沙发。 | Chú chó nhỏ nhảy lên sofa.
+E: 这次比赛谁得分最多？ | Trận này ai ghi được nhiều điểm nhất?
+E: 他又得分了！ | Anh ấy lại ghi điểm rồi!
+E: 身体健康最重要。 | Sức khỏe là quan trọng nhất.
+E: 健康的身体比什么都重要。 | Cơ thể khỏe mạnh quan trọng hơn tất cả.
+E: 我感冒了，不能去上课。 | Mình bị cảm, không thể đi học.
+E: 一到冬天，孩子就容易感冒。 | Cứ đến mùa đông là trẻ con dễ bị cảm.
+E: 他发烧了，要去医院。 | Cậu ấy bị sốt, phải đi bệnh viện.
+E: 你发烧了吗？ | Bạn bị sốt à?
+E: 病人要多休息。 | Người bệnh cần nghỉ ngơi nhiều.
+E: 病人已经被送到医院了。 | Người bệnh đã được đưa đến bệnh viện rồi.
+E: 爷爷住院了。 | Ông nội nằm viện rồi.
+E: 他住院住了一个星期。 | Ông ấy nằm viện một tuần.
+E: 奶奶明天出院。 | Ngày mai bà nội ra viện.
+E: 出院以后要好好休息。 | Sau khi ra viện phải nghỉ ngơi cho tốt.
+E: 医生给我检查了身体。 | Bác sĩ đã khám sức khỏe cho mình.
+E: 请检查一下你的作业。 | Hãy kiểm tra lại bài tập của bạn.
+E: 别担心，我没事。 | Đừng lo, mình không sao.
+E: 妈妈很担心我。 | Mẹ rất lo cho mình.
+E: 放心，我一定会来。 | Yên tâm, mình nhất định sẽ đến.
+E: 你放心吧，我会照顾好自己。 | Bạn yên tâm đi, mình sẽ tự chăm sóc tốt bản thân.
+E: 姐姐在医院照顾妈妈。 | Chị gái đang chăm sóc mẹ ở bệnh viện.
+E: 谢谢你照顾我。 | Cảm ơn bạn đã chăm sóc mình.
+E: 老师很关心我们。 | Thầy cô rất quan tâm chúng mình.
+E: 我们要关心别人。 | Chúng ta phải quan tâm người khác.
+E: 我每天早上和晚上刷牙。 | Mình đánh răng buổi sáng và buổi tối.
+E: 你刷完牙了吗？ | Bạn đánh răng xong chưa?
+E: 我买了一个新牙刷。 | Mình mua một cái bàn chải đánh răng mới.
+E: 你的牙刷在卫生间里。 | Bàn chải đánh răng của bạn ở trong nhà vệ sinh.
+E: 你先去洗个澡，休息一会儿。 | Bạn đi tắm trước đi, nghỉ một lát.
+E: 我每天晚上洗澡。 | Tối nào mình cũng tắm.
+E: 洗澡以后我觉得很舒服。 | Tắm xong mình thấy rất dễ chịu.
+E: 我已经习惯了这里的生活。 | Mình đã quen với cuộc sống ở đây.
+E: 早睡早起是一个好习惯。 | Ngủ sớm dậy sớm là một thói quen tốt.
+E: 不用担心，我们帮你一起准备。 | Không cần lo, chúng mình cùng giúp bạn chuẩn bị.
+E: 哭没有用。 | Khóc cũng chẳng ích gì.
+E: 多穿一点儿比较好。 | Mặc nhiều một chút thì tốt hơn.
+E: 为了早一点儿到家，我打算坐飞机。 | Để về đến nhà sớm một chút, mình định đi máy bay.
+
+@11 Đi mua sắm | Quần áo, cỡ số, màu sắc, trả tiền và đổi hàng
+W: 衬衫 裙子 短裤 上衣 大衣 鞋 双 大小 合适 黄色 蓝 换 试 卡 信用卡 银行 银行卡 斤 公斤 毛 角 一共 加 满意 短
+G: 165 179 191 204 238
+D: Mua áo sơ mi | A Lan đi mua quần áo cùng Tiểu Minh.
+Lan: 小明，你看这件蓝衬衫怎么样？ | Tiểu Minh, bạn thấy cái áo sơ mi xanh này thế nào?
+Minh: 挺好看的。你试试吧。 | Đẹp đấy. Bạn mặc thử đi.
+Lan: 大小很合适，可是我更喜欢黄色的。 | Cỡ rất vừa, nhưng mình thích màu vàng hơn.
+Người bán: 黄色的也有，我给你换一件。 | Màu vàng cũng có, tôi đổi cho bạn một cái.
+Lan: 这件衬衫和那条裙子一共多少钱？ | Cái áo sơ mi này và cái váy kia tổng cộng bao nhiêu tiền?
+Người bán: 一共三百五十块。可以用信用卡。 | Tổng cộng ba trăm năm mươi tệ. Có thể dùng thẻ tín dụng.
+Minh: 你满意的话，咱们就买吧。 | Nếu bạn hài lòng thì chúng mình mua nhé.
+Lan: 好，就要这两件。 | Được, lấy hai cái này thôi.
+Q: Cuối cùng A Lan chọn áo màu gì? | Xanh / Vàng / Đen | 2
+Q: Hai món tổng cộng bao nhiêu tiền? | 305 tệ / 350 tệ / 530 tệ | 2
+E: 他今天穿了一件新衬衫。 | Hôm nay anh ấy mặc một chiếc áo sơ mi mới.
+E: 这件衬衫有点儿大。 | Chiếc áo sơ mi này hơi rộng.
+E: 这条裙子很漂亮。 | Chiếc váy này rất đẹp.
+E: 夏天我喜欢穿裙子。 | Mùa hè mình thích mặc váy.
+E: 天太热了，我穿短裤。 | Trời nóng quá, mình mặc quần đùi.
+E: 这条短裤多少钱？ | Chiếc quần đùi này bao nhiêu tiền?
+E: 这件上衣跟裙子很合适。 | Chiếc áo này hợp với chiếc váy.
+E: 我想买一件上衣。 | Mình muốn mua một chiếc áo.
+E: 冬天要穿大衣。 | Mùa đông phải mặc áo khoác dày.
+E: 这件大衣很贵。 | Chiếc áo khoác dày này rất đắt.
+E: 我在网上买了两双鞋。 | Mình mua hai đôi giày trên mạng.
+E: 这双鞋有点儿小。 | Đôi giày này hơi chật.
+E: 请给我一双筷子。 | Cho tôi một đôi đũa.
+E: 这件衣服大小正好。 | Bộ quần áo này cỡ vừa khít.
+E: 你穿多大的？——大小都可以试试。 | Bạn mặc cỡ nào? — Cỡ nào cũng thử được.
+E: 这件衣服不大不小，特别合适。 | Bộ quần áo này không to không nhỏ, rất vừa.
+E: 这个工作对你很合适。 | Công việc này rất hợp với bạn.
+E: 我最喜欢黄色。 | Mình thích màu vàng nhất.
+E: 那件黄色的衬衫是谁的？ | Chiếc áo sơ mi màu vàng kia là của ai?
+E: 我喜欢蓝的衣服。 | Mình thích quần áo màu xanh lam.
+E: 前面那个穿着蓝衬衫的高个子的人就是我哥哥。 | Người cao mặc áo sơ mi xanh phía trước chính là anh trai mình.
+E: 这件太大了，可以换一件吗？ | Cái này rộng quá, có thể đổi cái khác không?
+E: 我想换一个工作。 | Mình muốn đổi công việc.
+E: 我可以试试这件衣服吗？ | Mình có thể thử bộ quần áo này không?
+E: 你试一下，看看合适不合适。 | Bạn thử đi, xem có vừa không.
+E: 这张卡不能用了。 | Thẻ này không dùng được nữa.
+E: 你有卡吗？ | Bạn có thẻ không?
+E: 可以用信用卡吗？ | Có thể dùng thẻ tín dụng không?
+E: 我没有信用卡。 | Mình không có thẻ tín dụng.
+E: 我去银行换钱。 | Mình đi ngân hàng đổi tiền.
+E: 银行几点开门？ | Ngân hàng mấy giờ mở cửa?
+E: 我的银行卡不见了。 | Thẻ ngân hàng của mình mất rồi.
+E: 你带银行卡了吗？ | Bạn mang thẻ ngân hàng chưa?
+E: 我就要两斤苹果，不要别的。 | Mình chỉ lấy hai cân táo, không lấy cái khác.
+E: 香蕉多少钱一斤？ | Chuối bao nhiêu tiền một cân?
+E: 我现在六十公斤。 | Bây giờ mình nặng sáu mươi ký.
+E: 这个箱子有二十公斤。 | Cái thùng này nặng hai mươi ký.
+E: 一共三块五毛。 | Tổng cộng ba tệ năm hào.
+E: 这个苹果八毛钱。 | Quả táo này tám hào.
+E: 一个鸡蛋五角钱。 | Một quả trứng năm hào.
+E: 两块五角。 | Hai tệ năm hào.
+E: 这些水果一共多少钱？ | Chỗ trái cây này tổng cộng bao nhiêu tiền?
+E: 你们班一共有多少留学生？ | Lớp bạn tổng cộng có bao nhiêu du học sinh?
+E: 再加一个菜吧。 | Gọi thêm một món nữa đi.
+E: 咖啡里要加糖吗？ | Cà phê có cần thêm đường không?
+E: 你对这件衣服满意吗？ | Bạn hài lòng với bộ quần áo này không?
+E: 老师对我的作业很满意。 | Thầy rất hài lòng với bài tập của mình.
+E: 这条裤子太短了。 | Chiếc quần này ngắn quá.
+E: 她的头发很短。 | Tóc cô ấy rất ngắn.
+E: 你喜欢的话，就送给你吧。 | Nếu bạn thích thì tặng bạn luôn.
+E: 我觉得这些照片照得不怎么样。 | Mình thấy mấy tấm ảnh này chụp chẳng ra sao.
+E: 你跟我一块儿去，好吗？ | Bạn đi cùng mình được không?
+
+@12 Công việc | Văn phòng, họp hành, nhiệm vụ, xin nghỉ
+W: 办公室 经理 同事 会议 会 开会 办 服务 完成 结束 需要 要求 重要 主要 决定 解决 打算 机会 请假 关机 开机 邮件 邮箱 网站 号码
+G: 152 154 172 176 194
+D: Ở văn phòng | Tiểu Minh thực tập ở một công ty, nói chuyện với đồng nghiệp.
+Minh: 王经理在办公室吗？ | Giám đốc Vương có ở văn phòng không?
+Lan: 他在开会。这个会议很重要，下午三点才结束。 | Ông ấy đang họp. Cuộc họp này rất quan trọng, ba giờ chiều mới kết thúc.
+Minh: 我明天想请假，需要跟他说一下。 | Ngày mai mình muốn xin nghỉ, cần nói với ông ấy một chút.
+Lan: 你可以先给他发邮件。他的邮箱你有吗？ | Bạn có thể gửi email cho ông ấy trước. Bạn có hộp thư của ông ấy không?
+Minh: 有。可是今天的工作我可能完不成了。 | Có. Nhưng công việc hôm nay mình có lẽ không hoàn thành được.
+Lan: 别着急，我们是同事，我来帮你。 | Đừng lo, chúng ta là đồng nghiệp, mình giúp bạn.
+Minh: 太谢谢你了！对我来说，这是一个很好的机会。 | Cảm ơn bạn nhiều lắm! Với mình, đây là một cơ hội rất tốt.
+Q: Cuộc họp mấy giờ kết thúc? | 2 giờ / 3 giờ / 4 giờ | 2
+Q: Ngày mai Tiểu Minh muốn làm gì? | Xin nghỉ / Đi họp / Đi công tác | 1
+E: 经理的办公室在三层。 | Văn phòng của giám đốc ở tầng ba.
+E: 办公室里就张老师一个人。 | Trong văn phòng chỉ có mỗi thầy Trương.
+E: 这家饭店的经理很年轻。 | Giám đốc nhà hàng này rất trẻ.
+E: 经理让我明天去开会。 | Giám đốc bảo mình ngày mai đi họp.
+E: 他是我的同事。 | Anh ấy là đồng nghiệp của mình.
+E: 我和同事们一起吃午饭。 | Mình ăn trưa cùng các đồng nghiệp.
+E: 会议几点开始？ | Cuộc họp mấy giờ bắt đầu?
+E: 根据要求，我们必须参加明天的会议。 | Theo yêu cầu, chúng ta bắt buộc phải tham gia cuộc họp ngày mai.
+E: 明天上午有一个会。 | Sáng mai có một cuộc họp.
+E: 这个会很重要。 | Cuộc họp này rất quan trọng.
+E: 我们下午开会。 | Chiều nay chúng ta họp.
+E: 经理正在开会。 | Giám đốc đang họp.
+E: 这件事我来办。 | Việc này để mình làm.
+E: 这件事很难办。 | Việc này rất khó làm.
+E: 这家饭店的服务很好。 | Phục vụ của nhà hàng này rất tốt.
+E: 我们为大家服务。 | Chúng tôi phục vụ mọi người.
+E: 我已经完成了今天的工作。 | Mình đã hoàn thành công việc hôm nay.
+E: 这个工作明天能完成吗？ | Công việc này ngày mai có hoàn thành được không?
+E: 今天的作业我可能完不成了。 | Bài tập hôm nay có lẽ mình làm không xong.
+E: 考试结束了。 | Kỳ thi kết thúc rồi.
+E: 会议结束以后，我们一起吃饭吧。 | Họp xong chúng ta cùng đi ăn nhé.
+E: 医生说我感冒了，需要吃药。 | Bác sĩ nói mình bị cảm, cần uống thuốc.
+E: 从这儿过去，大概需要多长时间？ | Từ đây đi qua đó khoảng mất bao lâu?
+E: 老师要求我们每天复习。 | Thầy yêu cầu chúng mình ôn bài mỗi ngày.
+E: 你有什么要求？ | Bạn có yêu cầu gì?
+E: 这个机会对他很重要。 | Cơ hội này rất quan trọng với anh ấy.
+E: 身体健康最重要。 | Sức khỏe là quan trọng nhất.
+E: 这个城市主要的问题是车太多。 | Vấn đề chính của thành phố này là quá nhiều xe.
+E: 我们主要学习汉语。 | Chúng mình chủ yếu học tiếng Trung.
+E: 我决定去中国留学。 | Mình quyết định đi du học Trung Quốc.
+E: 这件事你来决定吧。 | Việc này bạn quyết định đi.
+E: 只有大家一起想办法，才能解决这个问题。 | Chỉ khi mọi người cùng nghĩ cách thì mới giải quyết được vấn đề này.
+E: 问题已经解决了。 | Vấn đề đã được giải quyết.
+E: 你打算什么时候回国？ | Bạn định khi nào về nước?
+E: 结婚以后，你还打算工作吗？ | Sau khi kết hôn bạn còn định đi làm không?
+E: 这是一个很好的机会。 | Đây là một cơ hội rất tốt.
+E: 我想找机会去中国。 | Mình muốn tìm cơ hội đi Trung Quốc.
+E: 如果你不能去上课，应该向老师请假。 | Nếu bạn không thể đi học, nên xin phép thầy nghỉ.
+E: 他生病了，今天请假了。 | Anh ấy bị ốm, hôm nay xin nghỉ rồi.
+E: 上课的时候请关机。 | Lúc lên lớp xin tắt máy.
+E: 我的手机关机了。 | Điện thoại của mình tắt máy rồi.
+E: 下了飞机，我就开机了。 | Xuống máy bay là mình bật máy luôn.
+E: 你的手机开机了吗？ | Điện thoại của bạn bật máy chưa?
+E: 我给你发了一封邮件。 | Mình đã gửi cho bạn một email.
+E: 你收到我的邮件了吗？ | Bạn nhận được email của mình chưa?
+E: 你的邮箱是什么？ | Hộp thư của bạn là gì?
+E: 请看一下你的邮箱。 | Bạn xem hộp thư của mình đi.
+E: 这个网站很有用。 | Trang web này rất hữu ích.
+E: 我在网站上买了一本书。 | Mình mua một cuốn sách trên trang web.
+E: 你的手机号码是多少？ | Số điện thoại của bạn là bao nhiêu?
+E: 请写一下你的号码。 | Hãy viết số của bạn.
+E: 已经十一点了，你该睡觉了。 | Đã mười một giờ rồi, bạn nên đi ngủ rồi.
+E: 我当然愿意帮助你。 | Đương nhiên mình sẵn lòng giúp bạn.
+E: 关于这个问题，我们明天再说吧。 | Về vấn đề này, ngày mai chúng ta nói tiếp nhé.
+E: 对我来说，学习汉语很有意思。 | Đối với mình, học tiếng Trung rất thú vị.
+E: 我打不开这瓶水，你能帮帮我吗？ | Mình không mở được chai nước này, bạn giúp mình được không?
+
+@13 Liên lạc và giải trí | Thư từ, điện thoại, tin tức, âm nhạc, trò chơi
+W: 电 电子书 耳机 发 封 信 收 收到 新闻 报纸 声音 声 用 有用 常用 游戏 聊 聊天儿 见面 丢 不见 纸 张 一边 音乐
+G: 168 207 220 232 234
+D: Thư của bà | A Lan nhận được thư của bà ngoại từ Việt Nam.
+Lan: 小明，你看，我收到了一封信！ | Tiểu Minh, bạn xem, mình nhận được một lá thư!
+Minh: 现在大家都发邮件，谁还写信啊？ | Bây giờ mọi người đều gửi email, ai còn viết thư nữa?
+Lan: 是我奶奶写的。她不常用手机。 | Bà mình viết đấy. Bà không hay dùng điện thoại.
+Minh: 你奶奶真好！你们多长时间没见面了？ | Bà bạn thật tốt! Các bạn bao lâu rồi chưa gặp nhau?
+Lan: 一年了。我一边看信，一边想她。 | Một năm rồi. Mình vừa đọc thư vừa nhớ bà.
+Minh: 你可以给她打电话，听听她的声音。 | Bạn có thể gọi điện cho bà, nghe giọng bà.
+Lan: 这个办法好！我们一打电话就会聊起来。 | Ý hay! Bọn mình cứ gọi điện là sẽ trò chuyện rôm rả.
+Q: Ai viết thư cho A Lan? | Mẹ / Bà / Bạn học | 2
+Q: A Lan và bà bao lâu chưa gặp? | Một tháng / Nửa năm / Một năm | 3
+E: 我的手机没电了。 | Điện thoại của mình hết pin rồi.
+E: 这个房间没有电。 | Phòng này không có điện.
+E: 我喜欢看电子书。 | Mình thích đọc sách điện tử.
+E: 电子书很方便。 | Sách điện tử rất tiện.
+E: 我喜欢听着音乐做运动。 | Mình thích vừa nghe nhạc vừa tập thể dục.
+E: 我的耳机不见了。 | Tai nghe của mình mất rồi.
+E: 你可以用我的耳机。 | Bạn có thể dùng tai nghe của mình.
+E: 我给他发了一个邮件。 | Mình gửi cho anh ấy một email.
+E: 照片你发给我吧。 | Bạn gửi ảnh cho mình đi.
+E: 我想给我的爸爸妈妈写一封信。 | Mình muốn viết một lá thư cho bố mẹ.
+E: 我收到了两封信。 | Mình nhận được hai lá thư.
+E: 现在很少有人写信了。 | Bây giờ rất ít người viết thư.
+E: 老师在收作业。 | Thầy đang thu bài tập.
+E: 这些东西你收好。 | Những đồ này bạn cất kỹ nhé.
+E: 我昨天收到了你的礼物。 | Hôm qua mình nhận được quà của bạn.
+E: 你看今天的新闻了吗？ | Bạn xem tin tức hôm nay chưa?
+E: 我每天早上看新闻。 | Sáng nào mình cũng xem tin tức.
+E: 爷爷每天看报纸。 | Ông nội ngày nào cũng đọc báo.
+E: 桌子上有一张报纸。 | Trên bàn có một tờ báo.
+E: 她的声音很好听。 | Giọng cô ấy rất hay.
+E: 请说话的声音小一点儿。 | Xin hãy nói nhỏ một chút.
+E: 她跟我说了一声“谢谢”就走了。 | Cô ấy nói với mình một tiếng "cảm ơn" rồi đi.
+E: 你走的时候，跟我说一声。 | Lúc bạn đi, báo mình một tiếng.
+E: 你会用筷子吗？ | Bạn biết dùng đũa không?
+E: 我可以用一下你的电脑吗？ | Mình dùng máy tính của bạn một chút được không?
+E: 这本书很有用。 | Cuốn sách này rất hữu ích.
+E: 这本词典对我很有用。 | Cuốn từ điển này rất có ích với mình.
+E: 哭有什么用？ | Khóc thì có ích gì?
+E: 这些是常用的汉字。 | Đây là những chữ Hán thường dùng.
+E: 这个词很常用。 | Từ này rất thông dụng.
+E: 儿子刚到家就玩上了电脑游戏。 | Con trai vừa về đến nhà đã chơi game máy tính.
+E: 孩子们在做游戏。 | Bọn trẻ đang chơi trò chơi.
+E: 我们聊聊你的爱好吧。 | Chúng mình nói chuyện về sở thích của bạn đi.
+E: 他们一见面就聊起来了。 | Họ vừa gặp nhau đã trò chuyện ngay.
+E: 我喜欢跟朋友聊天儿。 | Mình thích tán gẫu với bạn bè.
+E: 晚上我们在网上聊天儿。 | Buổi tối chúng mình chat trên mạng.
+E: 咱们明天见面吧。 | Ngày mai chúng ta gặp nhau nhé.
+E: 我们在哪儿见面？ | Chúng ta gặp nhau ở đâu?
+E: 我的护照丢了。 | Hộ chiếu của mình mất rồi.
+E: 别把钱丢了。 | Đừng làm mất tiền.
+E: 我的手机不见了。 | Điện thoại của mình không thấy đâu nữa.
+E: 我找了半天，还是不见他。 | Mình tìm mãi mà vẫn không thấy anh ấy.
+E: 请给我一张纸。 | Cho mình một tờ giấy.
+E: 纸上写着他的名字。 | Trên giấy có viết tên anh ấy.
+E: 桌子上放着几张照片。 | Trên bàn có để mấy tấm ảnh.
+E: 他画的画，张张都很漂亮。 | Tranh anh ấy vẽ, bức nào cũng đẹp.
+E: 孩子们高兴地一边唱歌一边跳舞。 | Bọn trẻ vui vẻ vừa hát vừa nhảy.
+E: 我喜欢一边跑步，一边听音乐。 | Mình thích vừa chạy bộ vừa nghe nhạc.
+E: 你喜欢听什么音乐？ | Bạn thích nghe nhạc gì?
+E: 老师总是笑着回答大家的问题。 | Thầy luôn mỉm cười trả lời câu hỏi của mọi người.
+E: 最近的天气一会儿冷，一会儿热。 | Thời tiết gần đây lúc lạnh lúc nóng.
+E: 妈妈一出门，孩子就哭起来了。 | Mẹ vừa ra khỏi nhà, đứa bé đã khóc òa lên.
+
+@14 Lễ hội và văn hóa | Ngày lễ, quà tặng, mời khách, sở thích văn hóa
+W: 节日 过节 新年 晚会 节目 表演 文化 礼物 请客 做客 客人 一块儿 结婚 生活 故事 画家 节 喜爱 兴趣 感兴趣 愿意 当然 一定 应该 该
+G: 181 201 216 228
+D: Tiệc năm mới | Lớp của A Lan chuẩn bị tiệc mừng năm mới.
+Lan: 小明，新年晚会你准备了什么节目？ | Tiểu Minh, tiệc năm mới bạn chuẩn bị tiết mục gì?
+Minh: 我和同学一块儿表演唱歌。你呢？ | Mình với bạn cùng lớp biểu diễn hát. Còn bạn?
+Lan: 我讲一个越南的故事，介绍一下越南的文化。 | Mình kể một câu chuyện Việt Nam, giới thiệu một chút về văn hóa Việt Nam.
+Minh: 太好了！大家对越南文化都很感兴趣。 | Tuyệt quá! Mọi người đều rất hứng thú với văn hóa Việt Nam.
+Lan: 我还给老师准备了礼物。晚会以后，我们把礼物送给老师吧。 | Mình còn chuẩn bị quà cho thầy cô. Sau tiệc, chúng mình tặng quà cho thầy cô nhé.
+Minh: 当然好！在大家的帮助下，这个晚会一定很有意思。 | Đương nhiên rồi! Với sự giúp đỡ của mọi người, buổi tiệc nhất định sẽ rất vui.
+Lan: 过节的时候大家都很开心！ | Ngày lễ mọi người đều rất vui!
+Q: Tiểu Minh biểu diễn tiết mục gì? | Hát / Múa / Kể chuyện | 1
+Q: A Lan định tặng quà cho ai? | Bạn học / Thầy cô / Bố mẹ | 2
+E: 新年是一个很重要的节日。 | Năm mới là một ngày lễ rất quan trọng.
+E: 你最喜欢什么节日？ | Bạn thích ngày lễ nào nhất?
+E: 过节的时候，大家都回家。 | Ngày lễ mọi người đều về nhà.
+E: 我们一起过节吧！ | Chúng mình cùng đón lễ nhé!
+E: 新年快乐！ | Chúc mừng năm mới!
+E: 中国人是怎样过新年的？ | Người Trung Quốc đón năm mới như thế nào?
+E: 如果你有 时间，我想请你参加我的生日晚会。 | Nếu bạn có thời gian, mình muốn mời bạn dự tiệc sinh nhật của mình.
+E: 晚会几点开始？ | Bữa tiệc mấy giờ bắt đầu?
+E: 这个节目很有意思。 | Tiết mục này rất thú vị.
+E: 你最喜欢哪个电视节目？ | Bạn thích chương trình ti vi nào nhất?
+E: 她的表演好极了。 | Màn biểu diễn của cô ấy tuyệt vời.
+E: 孩子们在表演节目。 | Bọn trẻ đang biểu diễn tiết mục.
+E: 我喜欢学习中国文化。 | Mình thích học văn hóa Trung Quốc.
+E: 每个国家的文化都不一样。 | Văn hóa của mỗi nước đều khác nhau.
+E: 我们把礼物送给老师了。 | Chúng mình đã tặng quà cho thầy cô.
+E: 这是我给你的礼物。 | Đây là quà mình tặng bạn.
+E: 今天我请客！ | Hôm nay mình mời!
+E: 他请客，我们去吃饭。 | Anh ấy mời, chúng mình đi ăn.
+E: 欢迎你来我家做客！ | Chào mừng bạn đến nhà mình chơi!
+E: 周末我去朋友家做客。 | Cuối tuần mình đến nhà bạn chơi.
+E: 家里来了客人。 | Nhà có khách đến.
+E: 客人们都走了。 | Khách đều đi cả rồi.
+E: 我们经常一块儿踢足球。 | Chúng mình thường cùng nhau đá bóng.
+E: 明天我们一块儿去吧。 | Ngày mai chúng mình cùng đi nhé.
+E: 他们下个月结婚。 | Tháng sau họ kết hôn.
+E: 我姐姐结婚了。 | Chị gái mình kết hôn rồi.
+E: 我越来越习惯这里的生活了。 | Mình ngày càng quen với cuộc sống ở đây.
+E: 在大学的生活很有意思。 | Cuộc sống đại học rất thú vị.
+E: 奶奶给我讲了一个故事。 | Bà kể cho mình một câu chuyện.
+E: 这个故事你听过吗？ | Câu chuyện này bạn nghe chưa?
+E: 你听说过这个画家吗？ | Bạn đã nghe nói về họa sĩ này chưa?
+E: 他是一个有名的画家。 | Ông ấy là một họa sĩ nổi tiếng.
+E: 今天我有四节课。 | Hôm nay mình có bốn tiết học.
+E: 下午还有一节汉语课。 | Buổi chiều còn một tiết tiếng Trung.
+E: 这是我最喜爱的歌。 | Đây là bài hát mình yêu thích nhất.
+E: 大熊猫很受大家喜爱。 | Gấu trúc rất được mọi người yêu thích.
+E: 你有什么兴趣？ | Bạn có sở thích gì?
+E: 他对音乐没有兴趣。 | Anh ấy không có hứng thú với âm nhạc.
+E: 我对中国历史很感兴趣。 | Mình rất hứng thú với lịch sử Trung Quốc.
+E: 谁感兴趣谁就去参加。 | Ai hứng thú thì người đó tham gia.
+E: 你愿意跟我一起去吗？ | Bạn có muốn đi cùng mình không?
+E: 我很愿意帮助你。 | Mình rất sẵn lòng giúp bạn.
+E: 当然没问题，欢迎你参加。 | Đương nhiên không vấn đề gì, hoan nghênh bạn tham gia.
+E: 放心，我一定会来。 | Yên tâm, mình nhất định sẽ đến.
+E: 你一定要来啊！ | Bạn nhất định phải đến đấy!
+E: 我们应该多练习说汉语。 | Chúng ta nên luyện nói tiếng Trung nhiều hơn.
+E: 你应该早一点儿休息。 | Bạn nên nghỉ ngơi sớm một chút.
+E: 八点了，该上课了。 | Tám giờ rồi, đến giờ vào lớp rồi.
+E: 你学了一天了，该休息休息了。 | Bạn học cả ngày rồi, nên nghỉ ngơi chút đi.
+E: 在学习上，老师和同学给了我很多帮助。 | Về mặt học tập, thầy cô và bạn bè đã giúp mình rất nhiều.
+E: 多写多练对学习汉字是很有帮助的。 | Viết nhiều luyện nhiều rất có ích cho việc học chữ Hán.
+E: 爬山回来，大家都累坏了。 | Leo núi về, mọi người đều mệt rã rời.
+
+@15 Cảm xúc và ý kiến | Sợ hãi, lo lắng, ngạc nhiên; nêu suy nghĩ của mình
+W: 害怕 怕 着急 急 奇怪 哭 感到 心里 难看 难听 关注 关系 影响 相信 同意 认为 以为 突然 别人 身边 好多 几乎 挺 极 更
+G: 164 169 186 190 214
+D: Trước kỳ thi | A Lan lo lắng vì sắp thi HSK.
+Lan: 小明，下个月就考试了，我心里有点儿害怕。 | Tiểu Minh, tháng sau là thi rồi, trong lòng mình hơi sợ.
+Minh: 你怕什么啊？你的汉语不是挺好的吗？ | Bạn sợ gì chứ? Tiếng Trung của bạn chẳng phải khá tốt sao?
+Lan: 我以为我准备好了，可是突然觉得什么都不会。 | Mình tưởng mình chuẩn bị xong rồi, nhưng đột nhiên thấy cái gì cũng không biết.
+Minh: 别着急。在我看来，你几乎每天都复习，一定没问题。 | Đừng lo. Theo mình thấy, bạn gần như ngày nào cũng ôn bài, nhất định không vấn đề gì.
+Lan: 你真的这么认为吗？ | Bạn thật sự nghĩ vậy sao?
+Minh: 当然！一般来说，认真复习的人成绩都不会差。我相信你！ | Đương nhiên! Nói chung, người ôn bài chăm chỉ thì điểm sẽ không tệ. Mình tin bạn!
+Lan: 谢谢你！有你在身边，我感到好多了。 | Cảm ơn bạn! Có bạn ở bên, mình cảm thấy đỡ hơn nhiều rồi.
+Q: Vì sao A Lan sợ? | Sắp thi / Bị ốm / Mất đồ | 1
+Q: Tiểu Minh nghĩ A Lan sẽ thế nào? | Sẽ đỗ / Sẽ trượt / Nên thi lại | 1
+E: 我害怕一个人在家。 | Mình sợ ở nhà một mình.
+E: 别害怕，我在这儿。 | Đừng sợ, có mình ở đây.
+E: 我怕冷，冬天不喜欢出去。 | Mình sợ lạnh, mùa đông không thích ra ngoài.
+E: 我怕他不来。 | Mình sợ anh ấy không đến.
+E: 快要考试了，你怎么一点儿也不着急？ | Sắp thi rồi, sao bạn chẳng sốt ruột chút nào?
+E: 别着急，慢慢说。 | Đừng vội, nói từ từ.
+E: 你急什么？时间还早。 | Bạn vội gì? Còn sớm mà.
+E: 他急着回家。 | Anh ấy vội về nhà.
+E: 真奇怪，他今天没来。 | Lạ thật, hôm nay anh ấy không đến.
+E: 这个问题很奇怪。 | Câu hỏi này rất lạ.
+E: 孩子哭了。 | Đứa bé khóc rồi.
+E: 别哭了，没关系。 | Đừng khóc nữa, không sao đâu.
+E: 看见考试成绩的时候，我高兴极了。 | Lúc nhìn thấy điểm thi, mình vui vô cùng.
+E: 大家都为我的好成绩感到高兴。 | Mọi người đều vui vì điểm tốt của mình.
+E: 我感到很累。 | Mình cảm thấy rất mệt.
+E: 我心里很高兴。 | Trong lòng mình rất vui.
+E: 他心里有事。 | Trong lòng anh ấy có chuyện.
+E: 这件衣服太难看了。 | Bộ quần áo này xấu quá.
+E: 他写的字不难看。 | Chữ anh ấy viết không xấu.
+E: 这个歌真难听。 | Bài hát này nghe dở thật.
+E: 他说的话很难听。 | Lời anh ấy nói rất khó nghe.
+E: 大家都很关注这次比赛。 | Mọi người đều rất quan tâm cuộc thi lần này.
+E: 很多年轻人关注这个网站。 | Nhiều người trẻ theo dõi trang web này.
+E: 我们的关系很好。 | Quan hệ của chúng mình rất tốt.
+E: 他们是什么关系？ | Họ có quan hệ gì?
+E: 在爸爸妈妈的影响下，我从小就对中文很感兴趣。 | Dưới ảnh hưởng của bố mẹ, từ nhỏ mình đã thích tiếng Trung.
+E: 看手机太多会影响学习。 | Xem điện thoại quá nhiều sẽ ảnh hưởng đến việc học.
+E: 我相信你。 | Mình tin bạn.
+E: 你相信他说的话吗？ | Bạn có tin lời anh ấy nói không?
+E: 我同意你说的。 | Mình đồng ý với điều bạn nói.
+E: 只要你同意，我们就这么决定了。 | Chỉ cần bạn đồng ý, chúng ta quyết định như vậy.
+E: 我认为这个办法很好。 | Mình cho rằng cách này rất tốt.
+E: 你认为呢？ | Bạn nghĩ sao?
+E: 我以为他回国了，其实他一直在中国。 | Mình tưởng anh ấy về nước rồi, thật ra anh ấy vẫn luôn ở Trung Quốc.
+E: 我以为你不来了。 | Mình tưởng bạn không đến nữa.
+E: 突然下雨了。 | Đột nhiên trời mưa.
+E: 他突然不说话了。 | Anh ấy đột nhiên im lặng.
+E: 我不太清楚，你问问别人吧。 | Mình không rõ lắm, bạn hỏi người khác đi.
+E: 别人能学好，我也一定能学好。 | Người khác học giỏi được thì mình cũng nhất định học giỏi được.
+E: 朋友们都在我身边。 | Bạn bè đều ở bên cạnh mình.
+E: 我身边有很多好朋友。 | Bên cạnh mình có nhiều bạn tốt.
+E: 公园里有好多人。 | Trong công viên có rất nhiều người.
+E: 我吃了药，好多了。 | Mình uống thuốc rồi, đỡ nhiều rồi.
+E: 我几乎每天都跑步。 | Mình gần như ngày nào cũng chạy bộ.
+E: 他几乎没有朋友。 | Anh ấy gần như không có bạn.
+E: 多穿一点儿衣服，外面挺冷的。 | Mặc thêm áo đi, bên ngoài khá lạnh đấy.
+E: 这个电影挺有意思的。 | Bộ phim này khá thú vị.
+E: 这里的环境好极了。 | Môi trường ở đây tốt cực kỳ.
+E: 搬家以后，我们的生活更方便了。 | Sau khi chuyển nhà, cuộc sống của chúng mình tiện hơn.
+E: 她的汉语比我更好。 | Tiếng Trung của cô ấy còn tốt hơn mình.
+E: 在我看来，坚持读书是一种很好的习惯。 | Theo mình, kiên trì đọc sách là một thói quen rất tốt.
+E: 一般来说，早上锻炼身体比较好。 | Nói chung, rèn luyện buổi sáng thì tốt hơn.
+E: 你不是写完作业了吗？ | Chẳng phải bạn làm xong bài tập rồi sao?
+E: 他大概已经回家了。 | Có lẽ anh ấy đã về nhà rồi.
+
+@16 Phương hướng | Đông tây nam bắc, ở giữa, trên dưới, ngoài ra
+W: 东北 东南 西北 西南 中间 中 面前 向 北 南 东 西 北方 南方 东方 西方 到处 地 以上 以下 以外 除了 其他 别的 站
+G: 151 159 185 192
+D: Đi du lịch đâu? | A Lan và Tiểu Minh xem bản đồ Trung Quốc.
+Lan: 小明，除了北京以外，你还去过别的城市吗？ | Tiểu Minh, ngoài Bắc Kinh ra, bạn còn đến thành phố nào khác chưa?
+Minh: 我去过西北和东北，南方我还没去过。 | Mình đã đến Tây Bắc và Đông Bắc, miền Nam thì chưa đến.
+Lan: 听说北方的冬天很冷，到处都是冰。 | Nghe nói mùa đông ở miền Bắc rất lạnh, đâu đâu cũng là băng.
+Minh: 是啊。你看地图，上海在东边，在北京和河内中间。 | Đúng vậy. Bạn xem bản đồ, Thượng Hải ở phía đông, ở giữa Bắc Kinh và Hà Nội.
+Lan: 我想去西南看看，那里的山很漂亮。 | Mình muốn đến Tây Nam xem thử, núi ở đó rất đẹp.
+Minh: 看来你很喜欢爬山！我们一起去吧，其他同学也可以一块儿去。 | Xem ra bạn rất thích leo núi! Chúng mình cùng đi nhé, các bạn khác cũng có thể đi cùng.
+Q: Tiểu Minh chưa đến vùng nào? | Tây Bắc / Đông Bắc / Miền Nam | 3
+Q: A Lan muốn đến đâu? | Tây Nam / Đông Nam / Đông Bắc | 1
+E: 我是东北人。 | Mình là người Đông Bắc.
+E: 东北的冬天很冷。 | Mùa đông ở Đông Bắc rất lạnh.
+E: 越南在中国的东南。 | Việt Nam ở phía đông nam của Trung Quốc.
+E: 东南的城市很漂亮。 | Các thành phố ở Đông Nam rất đẹp.
+E: 西北的风很大。 | Gió ở Tây Bắc rất to.
+E: 我想去西北旅游。 | Mình muốn đi du lịch Tây Bắc.
+E: 西南的山很多。 | Vùng Tây Nam có rất nhiều núi.
+E: 他是西南人，很热情。 | Anh ấy là người Tây Nam, rất nhiệt tình.
+E: 你们两个人中间的那个人是谁？ | Người đứng giữa hai bạn là ai?
+E: 学校在银行和医院中间。 | Trường học ở giữa ngân hàng và bệnh viện.
+E: 在这些水果中，我最喜欢苹果。 | Trong những loại trái cây này, mình thích táo nhất.
+E: 在这次比赛中，我认识了一些新朋友。 | Trong cuộc thi lần này, mình quen được vài người bạn mới.
+E: 他站在我面前。 | Anh ấy đứng trước mặt mình.
+E: 在老师面前，他很安静。 | Trước mặt thầy, cậu ấy rất yên lặng.
+E: 老师让大家看向前边。 | Thầy bảo mọi người nhìn về phía trước.
+E: 我们要向他学习。 | Chúng ta phải học tập anh ấy.
+E: 一直往北走就到了。 | Cứ đi thẳng về phía bắc là tới.
+E: 北边有一个大公园。 | Phía bắc có một công viên lớn.
+E: 往南走十分钟就到了。 | Đi về phía nam mười phút là tới.
+E: 我家在学校南边。 | Nhà mình ở phía nam trường.
+E: 太阳从东边出来。 | Mặt trời mọc ở phía đông.
+E: 往东走就是银行。 | Đi về phía đông là ngân hàng.
+E: 太阳从西边下去。 | Mặt trời lặn ở phía tây.
+E: 往西走五分钟就到了。 | Đi về phía tây năm phút là tới.
+E: 我听说北方的冬天很冷。 | Mình nghe nói mùa đông miền Bắc rất lạnh.
+E: 北方人喜欢吃饺子。 | Người miền Bắc thích ăn sủi cảo.
+E: 中国的北方和南方我都去过。 | Miền Bắc và miền Nam Trung Quốc mình đều đã đến.
+E: 南方的夏天很热。 | Mùa hè miền Nam rất nóng.
+E: 东方人和西方人的生活习惯不太一样。 | Thói quen sinh hoạt của người phương Đông và phương Tây không giống nhau lắm.
+E: 我对东方文化很感兴趣。 | Mình rất hứng thú với văn hóa phương Đông.
+E: 很多西方人喜欢中国文化。 | Nhiều người phương Tây thích văn hóa Trung Quốc.
+E: 过节的时候，街上到处都是人。 | Ngày lễ, trên phố đâu đâu cũng là người.
+E: 我到处找我的手机。 | Mình tìm điện thoại khắp nơi.
+E: 他高兴地说：“我考上了！” | Anh ấy vui vẻ nói: "Mình đỗ rồi!"
+E: 孩子坐在地上玩。 | Đứa bé ngồi chơi trên đất.
+E: 十八岁以上的人可以参加。 | Người từ mười tám tuổi trở lên có thể tham gia.
+E: 我们班有二十个人以上。 | Lớp mình có trên hai mươi người.
+E: 六岁以下的孩子不用买票。 | Trẻ em dưới sáu tuổi không cần mua vé.
+E: 这个电影十二岁以下的孩子不能看。 | Phim này trẻ em dưới mười hai tuổi không được xem.
+E: 除了北京以外，别的城市我都没去过。 | Ngoài Bắc Kinh ra, các thành phố khác mình đều chưa đến.
+E: 学校以外的地方，我都不太了解。 | Những nơi ngoài trường học mình đều không hiểu rõ lắm.
+E: 除了看足球比赛，你还有其他爱好吗？ | Ngoài xem bóng đá, bạn còn sở thích nào khác không?
+E: 除了看新闻以外，人们还可以在网上看电影。 | Ngoài xem tin tức, mọi người còn có thể xem phim trên mạng.
+E: 其他同学都回国了，只有我还在中国。 | Các bạn khác đều về nước rồi, chỉ còn mình vẫn ở Trung Quốc.
+E: 你还有其他问题吗？ | Bạn còn câu hỏi nào khác không?
+E: 你还去过别的国家吗？ | Bạn còn đến nước nào khác chưa?
+E: 我不要别的，就要这个。 | Mình không lấy cái khác, chỉ lấy cái này.
+E: 他站在门口等你。 | Anh ấy đứng ở cửa đợi bạn.
+E: 请大家站起来。 | Mời mọi người đứng dậy.
+E: 电梯坏了，看来咱们只能走楼梯了。 | Thang máy hỏng rồi, xem ra chúng ta chỉ có thể đi cầu thang bộ.
+E: 这么晚了，看来他今天不会来了。 | Muộn thế này rồi, xem ra hôm nay anh ấy sẽ không đến.
+
+@17 Thời tiết và thay đổi | Bốn mùa, gió mưa, sự thay đổi, gặp gỡ bất ngờ
+W: 春天 夏天 秋天 冬天 季节 季 四季 风 刮 凉快 太阳 月亮 雨衣 伞 冰 变 变化 变成 发现 发展 越 比较 差 遇到 遇见
+G: 167 187 197 236
+D: Mùa nào đẹp nhất? | A Lan và Tiểu Minh nói chuyện thời tiết ở Bắc Kinh.
+Lan: 北京的天气变化真大，昨天还很热，今天就刮风了。 | Thời tiết Bắc Kinh thay đổi thật nhiều, hôm qua còn nóng, hôm nay đã nổi gió rồi.
+Minh: 是啊，秋天到了，天气越来越凉快了。 | Đúng vậy, mùa thu đến rồi, trời ngày càng mát mẻ.
+Lan: 你最喜欢哪个季节？ | Bạn thích mùa nào nhất?
+Minh: 我最喜欢秋天，不冷不热。虽然冬天很冷，可是可以看冰。 | Mình thích mùa thu nhất, không lạnh không nóng. Tuy mùa đông rất lạnh, nhưng có thể ngắm băng.
+Lan: 我们河内四季都比较热，我总是穿短裤。 | Hà Nội chúng mình bốn mùa đều khá nóng, mình lúc nào cũng mặc quần đùi.
+Minh: 我发现你来北京以后变了很多，越来越像北京人了！ | Mình phát hiện từ khi đến Bắc Kinh bạn thay đổi nhiều lắm, ngày càng giống người Bắc Kinh!
+Q: Tiểu Minh thích mùa nào nhất? | Mùa xuân / Mùa thu / Mùa đông | 2
+Q: Hà Nội bốn mùa thời tiết thế nào? | Khá lạnh / Khá nóng / Hay mưa | 2
+E: 春天到了，花都开了。 | Mùa xuân đến rồi, hoa đều nở cả.
+E: 我最喜欢春天。 | Mình thích mùa xuân nhất.
+E: 夏天很热，我喜欢去游泳。 | Mùa hè rất nóng, mình thích đi bơi.
+E: 今年夏天特别热。 | Mùa hè năm nay đặc biệt nóng.
+E: 北京的秋天很漂亮。 | Mùa thu Bắc Kinh rất đẹp.
+E: 秋天的天气不冷不热。 | Thời tiết mùa thu không lạnh không nóng.
+E: 冬天要多穿衣服。 | Mùa đông phải mặc nhiều quần áo.
+E: 东北的冬天很长。 | Mùa đông ở Đông Bắc rất dài.
+E: 你最喜欢哪个季节？ | Bạn thích mùa nào nhất?
+E: 这个季节常常下雨。 | Mùa này thường hay mưa.
+E: 一年有四个季。 | Một năm có bốn mùa.
+E: 每个季的天气都不一样。 | Thời tiết mỗi mùa đều khác nhau.
+E: 这里四季都很漂亮。 | Ở đây bốn mùa đều rất đẹp.
+E: 一年四季我都喜欢跑步。 | Quanh năm bốn mùa mình đều thích chạy bộ.
+E: 今天风很大。 | Hôm nay gió rất to.
+E: 外边在刮大风。 | Bên ngoài đang có gió to.
+E: 昨天刮了一天的风。 | Hôm qua gió thổi cả ngày.
+E: 这儿从早到晚都有风，凉快得很。 | Ở đây từ sáng đến tối đều có gió, mát lắm.
+E: 外面太热了，屋子里还凉快一些。 | Bên ngoài nóng quá, trong nhà còn mát hơn một chút.
+E: 今天太阳很好。 | Hôm nay nắng đẹp.
+E: 太阳出来了。 | Mặt trời lên rồi.
+E: 今天晚上的月亮很大。 | Trăng tối nay rất to.
+E: 你看，月亮出来了！ | Bạn xem, trăng lên rồi!
+E: 下雨了，你带雨衣了吗？ | Trời mưa rồi, bạn mang áo mưa chưa?
+E: 骑自行车的时候要穿雨衣。 | Lúc đi xe đạp phải mặc áo mưa.
+E: 下雨了，记得带一把伞。 | Trời mưa rồi, nhớ mang một chiếc ô.
+E: 我的伞丢了。 | Ô của mình mất rồi.
+E: 冬天河上都是冰。 | Mùa đông trên sông toàn là băng.
+E: 我想喝冰水。 | Mình muốn uống nước đá.
+E: 天气变冷了。 | Trời trở lạnh rồi.
+E: 你一点儿也没变。 | Bạn chẳng thay đổi chút nào.
+E: 北京的天气变化很大。 | Thời tiết Bắc Kinh thay đổi rất nhiều.
+E: 这几年我们城市的变化很大。 | Mấy năm nay thành phố chúng mình thay đổi rất nhiều.
+E: 从那天起，我们就变成了好朋友。 | Từ hôm đó, chúng mình đã trở thành bạn tốt.
+E: 冰变成了水。 | Băng biến thành nước.
+E: 我发现他今天不太高兴。 | Mình phát hiện hôm nay anh ấy không vui lắm.
+E: 你发现了什么？ | Bạn phát hiện ra điều gì?
+E: 这个城市发展得很快。 | Thành phố này phát triển rất nhanh.
+E: 中国的发展很快。 | Trung Quốc phát triển rất nhanh.
+E: 我想认识中国朋友，越多越好。 | Mình muốn quen bạn Trung Quốc, càng nhiều càng tốt.
+E: 雨越下越大。 | Mưa càng lúc càng to.
+E: 听说学习中文的年轻人越来越多。 | Nghe nói người trẻ học tiếng Trung ngày càng nhiều.
+E: 这本书比较简单。 | Cuốn sách này khá đơn giản.
+E: 今天比较冷。 | Hôm nay khá lạnh.
+E: 我的汉语很差。 | Tiếng Trung của mình rất kém.
+E: 这次考试成绩不差。 | Điểm thi lần này không tệ.
+E: 学习上遇到问题，你可以问老师。 | Gặp vấn đề trong học tập, bạn có thể hỏi thầy.
+E: 我在路上遇到了一个老同学。 | Mình gặp một bạn học cũ trên đường.
+E: 昨天我在超市遇见了王老师。 | Hôm qua mình gặp thầy Vương ở siêu thị.
+E: 真没想到在这儿遇见你！ | Thật không ngờ gặp bạn ở đây!
+E: 虽然天气很冷，可是他还是坚持每天锻炼。 | Tuy trời rất lạnh nhưng anh ấy vẫn kiên trì rèn luyện mỗi ngày.
+E: 一到冬天，孩子就总生病。 | Cứ đến mùa đông là đứa bé lại hay ốm.
+
+@18 Từ nối và lập luận | Nếu… thì, chỉ cần, chỉ có, không những… mà còn
+W: 如果 的话 只要 只有 只 只能 只是 不但 而且 或者 或 可是 可 才 又 总 总是 常 常常 常见 为了 为 关于 根据 有关
+G: 177 178 235 237 239 240
+D: Học tiếng Trung thế nào? | Em trai A Lan hỏi cách học tiếng Trung.
+Lan: 如果你想学好汉语，就要每天练习。 | Nếu em muốn học giỏi tiếng Trung thì phải luyện tập mỗi ngày.
+Em trai: 可是我只有晚上有 时间。 | Nhưng em chỉ có buổi tối là rảnh.
+Lan: 没关系，只要你坚持，就一定能学好。 | Không sao, chỉ cần em kiên trì thì nhất định sẽ học tốt.
+Em trai: 我总是记不住汉字，怎么办？ | Em lúc nào cũng không nhớ được chữ Hán, làm sao bây giờ?
+Lan: 只有多写多看，才能记住。你可以看看有关汉字的书。 | Chỉ có viết nhiều đọc nhiều mới nhớ được. Em có thể đọc sách về chữ Hán.
+Em trai: 姐姐，你不但汉语说得好，而且很会教！ | Chị ơi, chị không những nói tiếng Trung giỏi mà còn rất biết dạy!
+Q: Em trai A Lan rảnh lúc nào? | Buổi sáng / Buổi chiều / Buổi tối | 3
+Q: Muốn nhớ chữ Hán thì phải làm gì? | Viết và đọc nhiều / Nghe nhạc / Ngủ sớm | 1
+E: 如果明天不下雨，我们就去爬山。 | Nếu ngày mai không mưa thì chúng mình đi leo núi.
+E: 如果你需要帮忙，就给我打电话。 | Nếu bạn cần giúp đỡ thì gọi điện cho mình.
+E: 你有 时间的话，就一起去吧。 | Nếu bạn rảnh thì cùng đi nhé.
+E: 如果明天下雨的话，我们就不去了。 | Nếu ngày mai mưa thì chúng mình không đi nữa.
+E: 只要你想学，就一定能学好。 | Chỉ cần bạn muốn học thì nhất định học tốt được.
+E: 只要你坚持学习，就一定能学好。 | Chỉ cần bạn kiên trì học thì nhất định học tốt được.
+E: 只有努力学习，才能得到好成绩。 | Chỉ có học hành chăm chỉ mới đạt được điểm tốt.
+E: 我只有一个妹妹。 | Mình chỉ có một em gái.
+E: 我只喝了一杯水。 | Mình chỉ uống một cốc nước.
+E: 他只学了一年汉语。 | Anh ấy mới chỉ học tiếng Trung một năm.
+E: 我只能在周末休息。 | Mình chỉ có thể nghỉ vào cuối tuần.
+E: 太晚了，我们只能坐出租车了。 | Muộn quá rồi, chúng mình chỉ có thể đi taxi thôi.
+E: 我只是想问一下。 | Mình chỉ muốn hỏi một chút thôi.
+E: 他不是不想来，只是没有 时间。 | Không phải anh ấy không muốn đến, chỉ là không có thời gian.
+E: 我不但学习了中文，而且认识了很多新朋友。 | Mình không những học tiếng Trung mà còn quen được nhiều bạn mới.
+E: 我哥哥不但会打篮球，而且打得很好。 | Anh mình không những biết chơi bóng rổ mà còn chơi rất giỏi.
+E: 这家饭店的菜很好吃，而且不贵。 | Món ăn ở nhà hàng này rất ngon, hơn nữa không đắt.
+E: 我们可以打车或者坐地铁去。 | Chúng mình có thể đi taxi hoặc đi tàu điện ngầm.
+E: 每个周末，我们或者踢足球，或者打篮球。 | Mỗi cuối tuần, chúng mình hoặc đá bóng, hoặc chơi bóng rổ.
+E: 我喝茶或咖啡都可以。 | Mình uống trà hay cà phê đều được.
+E: 你明天或后天来都行。 | Bạn đến ngày mai hay ngày kia đều được.
+E: 我很想去，可是没有 时间。 | Mình rất muốn đi, nhưng không có thời gian.
+E: 房间虽然不大，可是很干净。 | Phòng tuy không to nhưng rất sạch sẽ.
+E: 这个电影可好看了！ | Bộ phim này hay cực kỳ!
+E: 她很想来，可她太忙了。 | Cô ấy rất muốn đến, nhưng cô ấy bận quá.
+E: 他才到家，还没吃饭呢。 | Anh ấy mới về đến nhà, còn chưa ăn cơm.
+E: 他十点才起床。 | Mười giờ anh ấy mới dậy.
+E: 那个电影太有意思了，我昨天又看了一遍。 | Bộ phim đó hay quá, hôm qua mình lại xem thêm một lần.
+E: 你怎么又迟到了？ | Sao bạn lại đến muộn nữa thế?
+E: 他总说没 时间。 | Anh ấy cứ nói là không có thời gian.
+E: 他总不来上课。 | Cậu ấy cứ không đến lớp.
+E: 他总是笑着说话。 | Anh ấy lúc nào cũng vừa cười vừa nói.
+E: 上学的时候，我总是让爸爸开车送我。 | Hồi đi học, mình luôn nhờ bố lái xe đưa đi.
+E: 我常去那家饭店吃饭。 | Mình hay đến nhà hàng đó ăn cơm.
+E: 他常来我家玩。 | Cậu ấy hay đến nhà mình chơi.
+E: 下课以后，我常常去体育馆打篮球。 | Sau giờ học, mình thường đến nhà thi đấu chơi bóng rổ.
+E: 我们常常一起吃饭。 | Chúng mình thường cùng nhau ăn cơm.
+E: 感冒是常见的病。 | Cảm cúm là bệnh thường gặp.
+E: 这个问题很常见。 | Vấn đề này rất thường gặp.
+E: 为了考上大学，她每天努力学习。 | Để đỗ đại học, ngày nào cô ấy cũng học hành chăm chỉ.
+E: 为了身体健康，他每天锻炼。 | Vì sức khỏe, ngày nào anh ấy cũng rèn luyện.
+E: 我为你高兴。 | Mình mừng cho bạn.
+E: 大家为这次比赛做了很多准备。 | Mọi người đã chuẩn bị rất nhiều cho cuộc thi này.
+E: 关于这件事，我们明天再说。 | Về chuyện này, ngày mai chúng ta nói tiếp.
+E: 这是一本关于中国历史的书。 | Đây là một cuốn sách về lịch sử Trung Quốc.
+E: 大家可以根据兴趣选择自己喜欢的运动。 | Mọi người có thể dựa theo sở thích chọn môn thể thao mình thích.
+E: 根据天气，我们决定明天出发。 | Dựa vào thời tiết, chúng mình quyết định ngày mai xuất phát.
+E: 这件事跟他有关。 | Chuyện này có liên quan đến anh ấy.
+E: 我想看有关中国文化的书。 | Mình muốn đọc sách liên quan đến văn hóa Trung Quốc.
+
+@19 Giúp đỡ và nhờ vả | Mượn, trả, đón, mang; câu chữ 把 và 被
+W: 帮助 借 还 带 接 把 被 怎么办 怎样 不行 行 不用 必须 hsk3-dei hsk3-de 得到 受到 最好 大概 看来 选 选择 起 关 照
+G: 155 175 213 217 218 219
+D: Mất từ điển | Từ điển của Tiểu Minh bị người khác mượn mất.
+Minh: 阿兰，我的词典被谁借走了，怎么办？ | A Lan, từ điển của mình bị ai đó mượn mất rồi, làm sao bây giờ?
+Lan: 别着急，大概是同学借去了。你最好问问大家。 | Đừng lo, có lẽ là bạn cùng lớp mượn đi. Bạn tốt nhất nên hỏi mọi người.
+Minh: 明天考试，我必须复习，没有词典不行。 | Mai thi rồi, mình phải ôn bài, không có từ điển không được.
+Lan: 不用担心，你先用我的吧。用完了再还给我。 | Không cần lo, bạn dùng của mình trước đi. Dùng xong thì trả lại mình.
+Minh: 太好了，谢谢你的帮助！ | Tuyệt quá, cảm ơn sự giúp đỡ của bạn!
+Lan: 不客气。明天我带过来，把词典放在你桌子上。 | Không có gì. Ngày mai mình mang đến, để từ điển lên bàn bạn.
+Q: Từ điển của Tiểu Minh thế nào rồi? | Bị mượn mất / Bị hỏng / Để quên ở nhà | 1
+Q: A Lan giúp Tiểu Minh thế nào? | Cho mượn từ điển / Mua từ điển mới / Ôn bài cùng | 1
+E: 谢谢你的帮助。 | Cảm ơn sự giúp đỡ của bạn.
+E: 同学们常常帮助我。 | Các bạn cùng lớp thường giúp đỡ mình.
+E: 我可以借一下你的笔吗？ | Mình mượn bút của bạn một chút được không?
+E: 他把那本书借给我了。 | Anh ấy đã cho mình mượn cuốn sách đó.
+E: 这本书我明天还你。 | Cuốn sách này ngày mai mình trả bạn.
+E: 你借的钱还了吗？ | Tiền bạn mượn đã trả chưa?
+E: 下雨了，别忘了带伞。 | Trời mưa rồi, đừng quên mang ô.
+E: 你带护照了吗？ | Bạn mang hộ chiếu chưa?
+E: 明天我去车站接你。 | Ngày mai mình ra ga đón bạn.
+E: 他没接电话。 | Anh ấy không nghe điện thoại.
+E: 你把箱子放在这儿吧。 | Bạn để cái thùng ở đây đi.
+E: 我已经把晚饭准备好了。 | Mình đã chuẩn bị xong bữa tối.
+E: 妈妈把衣服洗得很干净。 | Mẹ giặt quần áo rất sạch.
+E: 咱们把这些桌子搬进去吧。 | Chúng ta chuyển mấy cái bàn này vào trong đi.
+E: 我的词典被朋友借走了。 | Từ điển của mình bị bạn mượn mất rồi.
+E: 冰箱里的水果被谁吃了？ | Trái cây trong tủ lạnh bị ai ăn rồi?
+E: 桌子上的作业被拿走了。 | Bài tập trên bàn bị lấy đi rồi.
+E: 我的手机丢了，怎么办？ | Điện thoại của mình mất rồi, làm sao đây?
+E: 明天下雨怎么办？ | Ngày mai mưa thì làm sao?
+E: 怎样才能学好中文呢？ | Làm thế nào mới học giỏi tiếng Trung được?
+E: 他是怎样一个人？ | Anh ấy là người như thế nào?
+E: 不行，今天我没有 时间。 | Không được, hôm nay mình không có thời gian.
+E: 这样做不行。 | Làm như vậy không được.
+E: 行，没问题。 | Được, không vấn đề gì.
+E: 你明天来行吗？ | Ngày mai bạn đến được không?
+E: 你不用来了。 | Bạn không cần đến nữa.
+E: 你不用担心。 | Bạn không cần lo lắng.
+E: 我必须做完才能下班。 | Mình phải làm xong mới được tan làm.
+E: 老师要求我们必须每天复习。 | Thầy yêu cầu chúng mình bắt buộc phải ôn bài mỗi ngày.
+E: 我得走了。 | Mình phải đi rồi.
+E: 太晚了，我得回家了。 | Muộn quá rồi, mình phải về nhà rồi.
+E: 他跑得很快。 | Anh ấy chạy rất nhanh.
+E: 这次考试他得到了好成绩。 | Kỳ thi này cậu ấy đạt được điểm tốt.
+E: 我得到了一个好机会。 | Mình có được một cơ hội tốt.
+E: 他受到了大家的欢迎。 | Anh ấy được mọi người hoan nghênh.
+E: 我受到了很多帮助。 | Mình đã nhận được nhiều sự giúp đỡ.
+E: 你最好早一点儿来。 | Bạn tốt nhất nên đến sớm một chút.
+E: 天冷了，你最好多穿一点儿。 | Trời lạnh rồi, bạn tốt nhất nên mặc nhiều một chút.
+E: 你大概多长时间能到？ | Bạn khoảng bao lâu nữa thì đến?
+E: 这些水果大概五十块钱。 | Chỗ trái cây này khoảng năm mươi tệ.
+E: 看来你已经习惯这里的生活了。 | Xem ra bạn đã quen cuộc sống ở đây rồi.
+E: 他没来上课，看来是生病了。 | Cậu ấy không đi học, xem ra là bị ốm rồi.
+E: 你选哪个？ | Bạn chọn cái nào?
+E: 我选了一本汉语书。 | Mình chọn một cuốn sách tiếng Trung.
+E: 这是我自己的选择。 | Đây là lựa chọn của chính mình.
+E: 你可以选择你喜欢的工作。 | Bạn có thể chọn công việc mình thích.
+E: 从今天起，我每天跑步。 | Từ hôm nay trở đi, mình chạy bộ mỗi ngày.
+E: 从现在起，我一定要努力学习。 | Từ bây giờ, mình nhất định phải học hành chăm chỉ.
+E: 下班的时候，别忘了关上电脑。 | Lúc tan làm, đừng quên tắt máy tính.
+E: 你把门关上吧。 | Bạn đóng cửa lại đi.
+E: 请照我说的做。 | Hãy làm theo lời mình nói.
+E: 你照着书读一遍。 | Bạn đọc theo sách một lần.
+
+@20 Ngày xưa và bây giờ | Kể chuyện quá khứ, kỷ niệm, thay đổi trong cuộc sống
+W: 参加 出生 初中 发生 放学 分开 干 过去 旧 离开 米 名单 男生 女生 市 受 听说 图书馆 养 员 咱们 种 子 最近 一直
+G: 193 198 212
+D: Gặp lại bạn cũ | A Lan gặp lại bạn học cấp hai qua mạng.
+Lan: 小明，你看，这是我初中的照片。 | Tiểu Minh, bạn xem, đây là ảnh hồi cấp hai của mình.
+Minh: 你出生在河内吗？ | Bạn sinh ra ở Hà Nội à?
+Lan: 对。那时候，每天放学以后，我们都去图书馆看书。 | Đúng vậy. Hồi đó, ngày nào tan học chúng mình cũng đến thư viện đọc sách.
+Minh: 照片上的男生是谁？ | Bạn nam trong ảnh là ai?
+Lan: 是我的好朋友。离开河内以后，我们就分开了。已经过去五年了。 | Là bạn thân của mình. Sau khi rời Hà Nội, chúng mình đã xa nhau. Đã năm năm trôi qua rồi.
+Minh: 最近你们还常聊天儿吗？ | Dạo này các bạn còn hay trò chuyện không?
+Lan: 一直在网上聊天儿。听说他下个月来北京，咱们一起去见他吧！ | Vẫn luôn trò chuyện trên mạng. Nghe nói tháng sau cậu ấy đến Bắc Kinh, chúng mình cùng đi gặp cậu ấy nhé!
+Q: Hồi cấp hai, A Lan thường làm gì sau giờ học? | Đến thư viện / Chơi bóng / Đi bơi | 1
+Q: Tháng sau ai đến Bắc Kinh? | Mẹ A Lan / Bạn cũ của A Lan / Cô giáo | 2
+E: 你参加明天的比赛吗？ | Bạn có tham gia cuộc thi ngày mai không?
+E: 这次比赛谁都可以参加。 | Cuộc thi lần này ai cũng có thể tham gia.
+E: 我出生在河内。 | Mình sinh ra ở Hà Nội.
+E: 你是哪年出生的？ | Bạn sinh năm nào?
+E: 我妹妹上初中了。 | Em gái mình học cấp hai rồi.
+E: 我们是初中同学。 | Chúng mình là bạn học cấp hai.
+E: 发生了什么事？ | Đã xảy ra chuyện gì?
+E: 这件事是昨天发生的。 | Chuyện này xảy ra hôm qua.
+E: 放学后，我要参加篮球比赛。 | Sau giờ tan học, mình phải tham gia thi đấu bóng rổ.
+E: 孩子们放学了。 | Bọn trẻ tan học rồi.
+E: 我们分开已经三年了。 | Chúng mình xa nhau đã ba năm rồi.
+E: 我的中文越来越好，跟老师的帮助是分不开的。 | Tiếng Trung của mình ngày càng tốt, không tách rời khỏi sự giúp đỡ của thầy.
+E: 你在干什么？ | Bạn đang làm gì thế?
+E: 这件事我来干。 | Việc này để mình làm.
+E: 过去我住在河内，现在住在北京。 | Trước đây mình sống ở Hà Nội, bây giờ sống ở Bắc Kinh.
+E: 这件事已经过去五年了。 | Chuyện này đã qua năm năm rồi.
+E: 开学已经两个星期了。 | Khai giảng đã được hai tuần rồi.
+E: 我的手机太旧了，想买个新的。 | Điện thoại của mình cũ quá, muốn mua cái mới.
+E: 这些旧衣服我不要了。 | Những bộ quần áo cũ này mình không cần nữa.
+E: 他已经离开中国了。 | Anh ấy đã rời Trung Quốc rồi.
+E: 在离开中国以前，我一定要去上海看看。 | Trước khi rời Trung Quốc, mình nhất định phải đi Thượng Hải xem thử.
+E: 他身高一米八。 | Anh ấy cao một mét tám.
+E: 从我家到学校只有五百米。 | Từ nhà mình đến trường chỉ có năm trăm mét.
+E: 参加比赛的名单在这儿。 | Danh sách tham gia thi ở đây.
+E: 名单上有你的名字吗？ | Trong danh sách có tên bạn không?
+E: 我们班男生比女生多。 | Lớp mình nam nhiều hơn nữ.
+E: 那个男生是我同学。 | Bạn nam kia là bạn cùng lớp mình.
+E: 女生们在唱歌。 | Các bạn nữ đang hát.
+E: 我住在河内市。 | Mình sống ở thành phố Hà Nội.
+E: 北京市有很多大学。 | Thành phố Bắc Kinh có rất nhiều trường đại học.
+E: 这个歌很受年轻人欢迎。 | Bài hát này rất được người trẻ yêu thích.
+E: 他受了老师的影响，也喜欢历史。 | Cậu ấy chịu ảnh hưởng của thầy, cũng thích lịch sử.
+E: 听说你要回国了？ | Nghe nói bạn sắp về nước à?
+E: 你听说过这件事吗？ | Bạn đã nghe nói chuyện này chưa?
+E: 我打算下了课就去图书馆。 | Mình định tan học xong là đi thư viện.
+E: 学校的图书馆很大。 | Thư viện của trường rất lớn.
+E: 我养了一只猫。 | Mình nuôi một con mèo.
+E: 奶奶在家养了很多鸡。 | Bà ở nhà nuôi rất nhiều gà.
+E: 这个班有二十个学员。 | Lớp này có hai mươi học viên.
+E: 新来的学员都很年轻。 | Các học viên mới đến đều rất trẻ.
+E: 要迟到了，咱们快走吧。 | Sắp muộn rồi, chúng ta đi nhanh thôi.
+E: 咱们明天一起去动物园，怎么样？ | Ngày mai chúng ta cùng đi vườn thú, thế nào?
+E: 这里有多少种水果？ | Ở đây có bao nhiêu loại trái cây?
+E: 我喜欢这种音乐。 | Mình thích loại nhạc này.
+E: 我在网上买了一双鞋子。 | Mình mua một đôi giày trên mạng.
+E: 这辆车子是新的。 | Chiếc xe này là xe mới.
+E: 你最近怎么样？ | Dạo này bạn thế nào?
+E: 我最近很忙。 | Dạo này mình rất bận.
+E: 我一直在中国学习。 | Mình vẫn luôn học ở Trung Quốc.
+E: 雨一直下了一天。 | Mưa liên tục cả ngày.
+E: 来到北京以后，我一直很开心。 | Từ khi đến Bắc Kinh, mình luôn rất vui.

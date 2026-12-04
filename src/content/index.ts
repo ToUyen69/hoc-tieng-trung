@@ -1,15 +1,15 @@
 import type { Lesson, LessonMeta } from './types'
-import hsk1Meta from './hsk1/meta.json'
 
 // Giai đoạn Nhập môn nhỏ nên nạp sẵn. Bài HSK (do scripts/build-lessons.ts tạo) khá nặng nên chỉ
 // tải khi mở bài; lộ trình dùng meta.json. Service worker vẫn cache sẵn mọi file để học offline.
 const introModules = import.meta.glob<{ default: Lesson }>('./intro/*.json', { eager: true })
 const intro: Lesson[] = Object.values(introModules).map((m) => m.default)
+const hskMetas = import.meta.glob<{ default: LessonMeta[] }>('./hsk*/meta.json', { eager: true })
 const hskLoaders = import.meta.glob<{ default: Lesson }>('./hsk*/lessons/*.json')
 
 const metas: LessonMeta[] = [
   ...intro.map(({ id, stage, order, title, desc, minutes }) => ({ id, stage, order, title, desc, minutes })),
-  ...(hsk1Meta as LessonMeta[]),
+  ...Object.values(hskMetas).flatMap((m) => m.default),
 ].sort((a, b) => a.stage - b.stage || a.order - b.order)
 
 export function getLessonMeta(id: string): LessonMeta | undefined {
