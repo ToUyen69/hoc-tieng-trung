@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { WordListPage } from './features/words/WordListPage'
 import { WordDetailPage } from './features/words/WordDetailPage'
 import { CharDetailPage } from './features/words/CharDetailPage'
+import { PinyinChartPage } from './features/pinyin/PinyinChartPage'
 import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { AppLayout } from './features/layout/AppLayout'
 import { HomePage } from './features/dashboard/HomePage'
@@ -14,7 +15,7 @@ import { ProgressPage } from './features/progress/ProgressPage'
 import { ComingSoon } from './features/common/ComingSoon'
 import { vi } from './i18n/vi'
 import { getPosition, lessonPath } from './db/progress'
-import { FIRST_LESSON_ID } from './content'
+import { FIRST_LESSON_ID, getLesson } from './content'
 
 // GitHub Pages không hỗ trợ điều hướng SPA, nên dùng HashRouter (/#/duong-dan)
 export default function App() {
@@ -31,6 +32,7 @@ export default function App() {
           <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
           <Route path="ngu-phap" element={<ComingSoon title={vi.nav.grammar} desc={vi.placeholder.grammar} milestone={4} />} />
           <Route path="tu-vung" element={<WordListPage />} />
+          <Route path="bang-pinyin" element={<PinyinChartPage />} />
           <Route path="tu/:id" element={<WordDetailPage />} />
           <Route path="chu/:char" element={<CharDetailPage />} />
           <Route path="so-tay" element={<ComingSoon title={vi.nav.notebook} desc={vi.placeholder.notebook} milestone={5} />} />
@@ -58,7 +60,7 @@ function ShortcutRedirect() {
     void (async () => {
       if (go === 'hoc-tiep') {
         const p = await getPosition()
-        navigate(p ? lessonPath(p.lessonId, p.stepIndex, p.itemIndex) : lessonPath(FIRST_LESSON_ID), { replace: true })
+        navigate(p && getLesson(p.lessonId) ? lessonPath(p.lessonId, p.stepIndex, p.itemIndex) : lessonPath(FIRST_LESSON_ID), { replace: true })
       } else if (go === 'on-tap') navigate('/on-tap', { replace: true })
       else if (go === 'luyen-viet') navigate('/luyen/viet', { replace: true })
     })()

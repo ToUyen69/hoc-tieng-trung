@@ -1,0 +1,160 @@
+{
+  "id": "nhap-mon-8",
+  "stage": 0,
+  "order": 8,
+  "title": "Bài 8: 50 bộ thủ thường gặp",
+  "desc": "Nhìn bộ thủ là đoán được nghĩa — chìa khóa để nhớ chữ Hán nhanh.",
+  "minutes": 30,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Bộ thủ là gì?",
+      "items": [
+        {
+          "kind": "info",
+          "title": "Bộ thủ — \"họ\" của chữ Hán 🧩",
+          "vi": "Bộ thủ là thành phần gợi ý nghĩa của chữ. Nhiều chữ cùng bộ thường có nghĩa liên quan. Người Việt đã quen tên các bộ qua âm Hán Việt: bộ Nhân, bộ Thủy, bộ Mộc…",
+          "bullets": [
+            "妈 (mẹ) = 女 (nữ, phụ nữ) + 马 (mã — gợi âm \"ma\").",
+            "河 (sông) = 氵 (thủy, nước) + 可 (khả — gợi âm \"hé\").",
+            "Khoảng 80% chữ Hán là chữ \"hình thanh\": một phần chỉ nghĩa, một phần chỉ âm."
+          ],
+          "note": "Một số bộ đổi hình khi đứng bên cạnh: 人 → 亻, 水 → 氵, 手 → 扌, 心 → 忄, 言 → 讠."
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm 1: Con người và cơ thể",
+          "vi": "Các bộ chỉ người và bộ phận cơ thể.",
+          "table": {
+            "head": ["Bộ", "Tên Hán Việt", "Nghĩa", "Ví dụ"],
+            "rows": [
+              ["人 亻", "Nhân", "người", "你 他 们 住"],
+              ["女", "Nữ", "phụ nữ", "妈 姐 好 她"],
+              ["子", "Tử", "con, trẻ em", "字 学 孩"],
+              ["口", "Khẩu", "miệng", "吃 喝 叫 吗"],
+              ["目", "Mục", "mắt", "看 眼 睛 睡"],
+              ["耳", "Nhĩ", "tai", "聊 职 取"],
+              ["手 扌", "Thủ", "tay", "打 找 拿 把"],
+              ["足 ⻊", "Túc", "chân", "跑 跳 路 踢"],
+              ["心 忄", "Tâm", "tim, tình cảm", "想 忙 快 慢"],
+              ["月", "Nguyệt / Nhục", "trăng; thịt (cơ thể)", "朋 脸 脚 胖"]
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm 2: Thiên nhiên",
+          "vi": "Trời, đất, nước, lửa, cây cỏ.",
+          "table": {
+            "head": ["Bộ", "Tên Hán Việt", "Nghĩa", "Ví dụ"],
+            "rows": [
+              ["水 氵", "Thủy", "nước", "河 海 洗 汉"],
+              ["火 灬", "Hỏa", "lửa", "灯 热 点 照"],
+              ["木", "Mộc", "cây, gỗ", "树 林 椅 桌"],
+              ["日", "Nhật", "mặt trời, ngày", "明 早 晚 时"],
+              ["土", "Thổ", "đất", "地 在 坐 场"],
+              ["金 钅", "Kim", "kim loại", "钱 铅 银 错"],
+              ["雨", "Vũ", "mưa", "雪 零 雷 需"],
+              ["山", "Sơn", "núi", "岁 岛 峰"],
+              ["石", "Thạch", "đá", "码 研 碗"],
+              ["冫", "Băng", "băng, lạnh", "冷 冰 次 准"]
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm 3: Ăn, mặc, ở",
+          "vi": "Đồ ăn, quần áo, nhà cửa.",
+          "table": {
+            "head": ["Bộ", "Tên Hán Việt", "Nghĩa", "Ví dụ"],
+            "rows": [
+              ["食 饣", "Thực", "ăn", "饭 饿 饱 馆"],
+              ["米", "Mễ", "gạo", "糖 粉 精"],
+              ["禾", "Hòa", "lúa", "种 秋 科 租"],
+              ["艹", "Thảo", "cỏ", "花 茶 菜 草"],
+              ["竹 ⺮", "Trúc", "tre", "笔 笑 等 第"],
+              ["衣 衤", "Y", "áo", "衬 裤 被"],
+              ["纟", "Mịch", "tơ, sợi", "红 给 纸 绿"],
+              ["宀", "Miên", "mái nhà", "家 字 室 安"],
+              ["广", "Nghiễm", "mái hiên, nhà rộng", "店 床 座 应"],
+              ["门", "Môn", "cửa", "问 间 闻 闭"]
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm 4: Hoạt động và đi lại",
+          "vi": "Nói, đi, làm, dùng sức.",
+          "table": {
+            "head": ["Bộ", "Tên Hán Việt", "Nghĩa", "Ví dụ"],
+            "rows": [
+              ["言 讠", "Ngôn", "lời nói", "说 话 语 请 谢"],
+              ["辶", "Sước", "đi, bước", "这 进 远 近 道"],
+              ["走", "Tẩu", "chạy, đi", "起 越 赶"],
+              ["彳", "Xích", "bước chân", "很 得 往 行"],
+              ["车", "Xa", "xe", "辆 轻 较"],
+              ["力", "Lực", "sức lực", "男 动 加 办"],
+              ["刀 刂", "Đao", "dao", "到 别 刚 刻"],
+              ["攵", "Phộc", "đánh, tác động", "教 放 数 收"],
+              ["欠", "Khiếm", "há miệng, thiếu", "欢 歌 次"],
+              ["寸", "Thốn", "tấc, đo lường", "对 时 封"]
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm 5: Động vật, đồ vật và khác",
+          "vi": "Những bộ còn lại rất hay gặp trong HSK 1–3.",
+          "table": {
+            "head": ["Bộ", "Tên Hán Việt", "Nghĩa", "Ví dụ"],
+            "rows": [
+              ["马", "Mã", "ngựa", "骑 妈 吗"],
+              ["鸟", "Điểu", "chim", "鸡 鸭"],
+              ["鱼", "Ngư", "cá", "鲜"],
+              ["犭", "Khuyển", "chó, thú", "狗 猫"],
+              ["贝", "Bối", "vỏ sò, tiền bạc", "贵 货 费 购"],
+              ["王 (玉)", "Ngọc", "ngọc", "玩 球 现 班"],
+              ["疒", "Nạch", "bệnh tật", "病 疼 瘦"],
+              ["页", "Hiệt", "đầu", "题 颜 顾"],
+              ["田", "Điền", "ruộng", "男 留 画"],
+              ["大", "Đại", "to, lớn", "天 太 夫"]
+            ]
+          },
+          "note": "Không cần học thuộc một lần! Mỗi khi gặp chữ mới, app sẽ nhắc lại bộ thủ của chữ đó."
+        },
+        { "kind": "stroke", "char": "你", "pinyin": "nǐ", "vi": "你 (bạn) = 亻 bộ Nhân đứng + 尔. Bộ Nhân cho biết chữ liên quan đến người." },
+        { "kind": "stroke", "char": "河", "pinyin": "hé", "vi": "河 (sông) = 氵 bộ Thủy (ba chấm thủy) + 可. Ba chấm thủy = có liên quan đến nước." },
+        { "kind": "stroke", "char": "说", "pinyin": "shuō", "vi": "说 (nói) = 讠 bộ Ngôn + 兑. Bộ Ngôn = liên quan đến lời nói." }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Đoán nghĩa qua bộ thủ",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "reading", "prompt": "Chữ 海 có bộ 氵. Nghĩa của chữ này liên quan đến…", "zh": "海", "options": ["nước", "lửa", "cây", "người"], "answer": 0, "explain": "氵 là bộ Thủy (nước). 海 = biển." },
+        { "kind": "choice", "id": "p2", "skill": "reading", "prompt": "Chữ 吃 (ăn) có bộ nào?", "zh": "吃", "options": ["口 Khẩu", "手 Thủ", "目 Mục", "心 Tâm"], "answer": 0, "explain": "Ăn bằng miệng → bộ 口." },
+        { "kind": "choice", "id": "p3", "skill": "reading", "prompt": "Chữ 树 (cây) có bộ nào?", "zh": "树", "options": ["木 Mộc", "水 Thủy", "火 Hỏa", "土 Thổ"], "answer": 0, "explain": "木 = cây, gỗ." },
+        { "kind": "choice", "id": "p4", "skill": "reading", "prompt": "Bộ 讠 (Ngôn) gợi ý nghĩa gì?", "options": ["ăn uống", "lời nói", "đi lại", "tiền bạc"], "answer": 1, "explain": "讠 = 言 lời nói: 说 nói, 话 lời, 请 mời." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "Chữ 跑 (chạy) có bộ nào?", "zh": "跑", "options": ["⻊ Túc (chân)", "扌 Thủ (tay)", "口 Khẩu", "女 Nữ"], "answer": 0, "explain": "Chạy bằng chân → bộ Túc." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Chữ 饭 (cơm) có bộ 饣. Bộ này nghĩa là…", "zh": "饭", "options": ["ăn", "nước", "lúa", "cỏ"], "answer": 0, "explain": "饣 = 食 bộ Thực, liên quan đến ăn." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "reading", "prompt": "Chữ 妈 (mẹ) có bộ nào?", "zh": "妈", "options": ["女 Nữ", "子 Tử", "马 Mã", "人 Nhân"], "answer": 0, "explain": "Bộ 女 chỉ nghĩa (phụ nữ), 马 chỉ âm (ma)." },
+        { "kind": "choice", "id": "t2", "skill": "reading", "prompt": "Chữ 热 (nóng) có 灬 ở dưới. Đó là bộ…", "zh": "热", "options": ["Thủy (nước)", "Hỏa (lửa)", "Mễ (gạo)", "Tâm (tim)"], "answer": 1, "explain": "灬 (bốn chấm hỏa) = 火 lửa." },
+        { "kind": "choice", "id": "t3", "skill": "reading", "prompt": "Chữ 想 (nghĩ, nhớ) có bộ 心. Bộ này nghĩa là…", "zh": "想", "options": ["tim, tình cảm", "mắt", "tay", "đất"], "answer": 0, "explain": "心 = tim, liên quan suy nghĩ và tình cảm." },
+        { "kind": "choice", "id": "t4", "skill": "reading", "prompt": "Chữ nào có bộ 扌 (tay)?", "options": ["打", "河", "花", "说"], "answer": 0, "explain": "打 (đánh) dùng tay → bộ 扌." },
+        { "kind": "choice", "id": "t5", "skill": "reading", "prompt": "Chữ 花 (hoa) có bộ 艹. Bộ này nghĩa là…", "zh": "花", "options": ["tre", "cỏ", "lúa", "cây"], "answer": 1, "explain": "艹 = bộ Thảo (cỏ)." },
+        { "kind": "choice", "id": "t6", "skill": "reading", "prompt": "Bộ 宀 (Miên — mái nhà) có trong chữ nào?", "options": ["家", "国", "门", "店"], "answer": 0, "explain": "家 (nhà) có mái 宀 ở trên." },
+        { "kind": "choice", "id": "t7", "skill": "reading", "prompt": "Chữ 贵 (đắt) có bộ 贝 (vỏ sò). Vì sao?", "zh": "贵", "options": ["Ngày xưa vỏ sò dùng làm tiền", "Vì sò là món ăn đắt", "Ngẫu nhiên"], "answer": 0, "explain": "Vỏ sò từng là tiền, nên các chữ liên quan tiền bạc hay có bộ 贝." },
+        { "kind": "choice", "id": "t8", "skill": "reading", "prompt": "Chữ 病 (bệnh) có bộ nào?", "zh": "病", "options": ["疒 Nạch", "广 Nghiễm", "宀 Miên", "门 Môn"], "answer": 0, "explain": "疒 = bệnh tật: 病 bệnh, 疼 đau." },
+        { "kind": "choice", "id": "t9", "skill": "reading", "prompt": "Chữ 这 (này) có bộ 辶. Bộ này nghĩa là…", "zh": "这", "options": ["đi, bước", "nói", "xe", "nước"], "answer": 0, "explain": "辶 = bộ Sước (đi): 进 vào, 远 xa, 近 gần." },
+        { "kind": "choice", "id": "t10", "skill": "reading", "prompt": "Chữ 狗 (chó) có bộ 犭. Bộ này thường gặp trong chữ chỉ…", "zh": "狗", "options": ["con vật", "cây cối", "đồ ăn", "màu sắc"], "answer": 0, "explain": "犭 = bộ Khuyển: 狗 chó, 猫 mèo." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

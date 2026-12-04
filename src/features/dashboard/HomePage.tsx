@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowRight, Flame, RefreshCw, Target, TriangleAlert } from 'lucide-react'
 import { db, getMeta } from '../../db/db'
 import { lessonPath } from '../../db/progress'
-import { FIRST_LESSON_ID } from '../../content'
+import { FIRST_LESSON_ID, getLesson } from '../../content'
 import { vi } from '../../i18n/vi'
 import { useHabitStats } from '../../lib/stats'
 import { useSettings } from '../../lib/settings'
@@ -17,7 +17,9 @@ import { useUi } from '../../store/ui'
 
 export function HomePage() {
   const navigate = useNavigate()
-  const position = useLiveQuery(() => db.position.get('current'), [])
+  const savedPosition = useLiveQuery(() => db.position.get('current'), [])
+  // Bài đã bị xóa/đổi tên (vd bài mẫu cũ) thì quay về bài đầu tiên
+  const position = savedPosition && getLesson(savedPosition.lessonId) ? savedPosition : undefined
   const dueCount = useLiveQuery(() => db.srsCards.where('due').belowOrEqual(Date.now()).count(), []) ?? 0
   const stats = useHabitStats()
   const settings = useSettings()

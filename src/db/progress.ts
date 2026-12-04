@@ -57,12 +57,12 @@ export async function recordAnswer(
 
 export const MASTERY_THRESHOLD = 0.8
 
-export async function completeLesson(lessonId: string, score: number, now = Date.now()): Promise<LessonProgress> {
+export async function completeLesson(lessonId: string, score: number, threshold = MASTERY_THRESHOLD, now = Date.now()): Promise<LessonProgress> {
   return db.transaction('rw', db.lessonProgress, async () => {
     const lp = (await db.lessonProgress.get(lessonId)) ?? emptyProgress(lessonId, now)
     lp.status = 'done'
     lp.bestScore = Math.max(lp.bestScore ?? 0, score)
-    lp.mastered = lp.mastered || score >= MASTERY_THRESHOLD
+    lp.mastered = lp.mastered || score >= threshold
     lp.updatedAt = now
     await db.lessonProgress.put(lp)
     return lp

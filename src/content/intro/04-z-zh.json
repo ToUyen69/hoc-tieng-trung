@@ -1,0 +1,139 @@
+{
+  "id": "nhap-mon-4",
+  "stage": 0,
+  "order": 4,
+  "title": "Bài 4: z c s và zh ch sh r",
+  "desc": "Đầu lưỡi thẳng hay cong — phân biệt sì (四) với shí (十).",
+  "minutes": 30,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Lưỡi thẳng và lưỡi cong",
+      "items": [
+        {
+          "kind": "info",
+          "title": "z · c · s — đầu lưỡi thẳng, chạm sau răng",
+          "vi": "Đầu lưỡi đặt thẳng, chạm mặt sau răng cửa dưới/trên.",
+          "table": {
+            "head": ["Âm", "Cách đọc", "Ví dụ"],
+            "rows": [
+              ["z", "Như \"ch\" nhưng đầu lưỡi đặt sau răng, nghe gần \"tz\"", "zì 字, zǎo 早"],
+              ["c", "Như z nhưng bật hơi mạnh, nghe gần \"ts\"", "cì 次, cài 菜"],
+              ["s", "Giống \"x\" tiếng Việt", "sì 四, sān 三"]
+            ]
+          },
+          "chips": [
+            { "label": "zì", "sub": "字 chữ", "audio": "zi4" },
+            { "label": "cì", "sub": "次 lần", "audio": "ci4" },
+            { "label": "sì", "sub": "四 số 4", "audio": "si4" },
+            { "label": "zǎo", "sub": "早 sớm", "audio": "zao3" },
+            { "label": "cài", "sub": "菜 món ăn", "audio": "cai4" },
+            { "label": "sān", "sub": "三 số 3", "audio": "san1" }
+          ],
+          "note": "c KHÔNG đọc như \"c/k\" tiếng Việt! cì đọc gần \"tsư\"."
+        },
+        {
+          "kind": "info",
+          "title": "zh · ch · sh · r — cong đầu lưỡi lên vòm",
+          "vi": "Cong đầu lưỡi lên chạm (hoặc gần chạm) vòm miệng phía trên. Người miền Trung, miền Nam đọc \"tr\", \"s\" uốn lưỡi sẽ thấy rất quen!",
+          "table": {
+            "head": ["Âm", "Gần giống tiếng Việt", "Ví dụ"],
+            "rows": [
+              ["zh", "\"tr\" uốn lưỡi, không bật hơi", "zhī 知, zhǎo 找"],
+              ["ch", "\"tr\" uốn lưỡi, bật hơi", "chī 吃, chū 出"],
+              ["sh", "\"s\" uốn lưỡi", "shì 是, shān 山"],
+              ["r", "\"r\" nhẹ, uốn lưỡi, gần \"gi\" kéo dài", "rì 日, rè 热"]
+            ]
+          },
+          "chips": [
+            { "label": "zhī", "sub": "知 biết", "audio": "zhi1" },
+            { "label": "chī", "sub": "吃 ăn", "audio": "chi1" },
+            { "label": "shì", "sub": "是 là", "audio": "shi4" },
+            { "label": "rì", "sub": "日 ngày", "audio": "ri4" },
+            { "label": "rè", "sub": "热 nóng", "audio": "re4" },
+            { "label": "ròu", "sub": "肉 thịt", "audio": "rou4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Chữ i sau z c s zh ch sh r không đọc là \"i\"!",
+          "vi": "Trong zi, ci, si, zhi, chi, shi, ri, chữ i chỉ để \"kéo dài\" phụ âm, đọc gần \"ư\".",
+          "bullets": ["zi ≈ \"tzư\", ci ≈ \"tsư\", si ≈ \"xư\"", "zhi ≈ \"trư\", chi ≈ \"trư\" bật hơi, shi ≈ \"sư\" uốn lưỡi, ri ≈ \"rư\""],
+          "chips": [
+            { "label": "zì", "sub": "字", "audio": "zi4" },
+            { "label": "sì", "sub": "四", "audio": "si4" },
+            { "label": "zhī", "sub": "知", "audio": "zhi1" },
+            { "label": "shì", "sub": "是", "audio": "shi4" },
+            { "label": "rì", "sub": "日", "audio": "ri4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Nghe từng cặp lưỡi thẳng — lưỡi cong",
+          "vi": "Đây là phần khó nhất của phát âm tiếng Trung. Nghe nhiều lần, rồi nói chậm cho đúng vị trí lưỡi.",
+          "chips": [
+            { "label": "sān", "sub": "三 ba", "audio": "san1" },
+            { "label": "shān", "sub": "山 núi", "audio": "shan1" },
+            { "label": "zǎo", "sub": "早 sớm", "audio": "zao3" },
+            { "label": "zhǎo", "sub": "找 tìm", "audio": "zhao3" },
+            { "label": "sì", "sub": "四 bốn", "audio": "si4" },
+            { "label": "shì", "sub": "是 là", "audio": "shi4" },
+            { "label": "cù", "sub": "醋 giấm", "audio": "cu4" },
+            { "label": "chū", "sub": "出 ra", "audio": "chu1" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Người Việt hay sai: 四 sì và 十 shí",
+          "zh": "四是四，十是十",
+          "pinyin": "Sì shì sì, shí shì shí",
+          "audio": "四是四，十是十",
+          "vi": "\"Bốn là bốn, mười là mười\" — câu luyện miệng kinh điển.",
+          "note": "sì: lưỡi thẳng, thanh 4. shí: lưỡi cong, thanh 2. Nói sai là mua 4 cái thành 10 cái đó!"
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "pinyin": "zì  cì  sì", "audio": "zi4 ci4 si4", "tones": [4, 4, 4], "tip": "Đầu lưỡi thẳng, chạm sau răng." },
+        { "kind": "speak", "id": "s2", "pinyin": "zhī  chī  shī  rì", "audio": "zhi1 chi1 shi1 ri4", "tones": [1, 1, 1, 4], "tip": "Cong đầu lưỡi lên vòm." },
+        { "kind": "speak", "id": "s3", "pinyin": "sān  shān", "audio": "san1 shan1", "tones": [1, 1], "vi": "ba — núi" },
+        { "kind": "speak", "id": "s4", "zh": "吃饭", "pinyin": "chī fàn", "audio": "吃饭", "vi": "ăn cơm" },
+        { "kind": "speak", "id": "s5", "zh": "四是四，十是十", "pinyin": "sì shì sì, shí shì shí", "audio": "四是四，十是十", "tones": [4, 4, 4, 2, 4, 2], "vi": "Bốn là bốn, mười là mười", "tip": "Nói chậm trước, nhanh dần sau." },
+        { "kind": "speak", "id": "s6", "zh": "日", "pinyin": "rì", "audio": "ri4", "vi": "ngày, mặt trời", "tip": "r uốn lưỡi nhẹ, không rung." }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tai",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "shan1", "options": ["sān", "shān"], "answer": 1, "explain": "Lưỡi cong → shān (山 núi)." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "zao3", "options": ["zǎo", "zhǎo"], "answer": 0, "explain": "Lưỡi thẳng → zǎo (早 sớm)." },
+        { "kind": "choice", "id": "p3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "chi1", "options": ["cī", "chī", "qī"], "answer": 1, "explain": "Lưỡi cong, bật hơi → chī (吃 ăn)." },
+        { "kind": "choice", "id": "p4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "ci4", "options": ["cì", "chì", "qì"], "answer": 0, "explain": "Lưỡi thẳng, bật hơi → cì (次 lần)." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "Chữ i trong \"shi\" đọc gần âm nào?", "options": ["i", "ư", "ơ", "ê"], "answer": 1, "explain": "Sau z c s zh ch sh r, i đọc gần \"ư\"." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Âm nào cần cong đầu lưỡi?", "options": ["z", "s", "zh", "c"], "answer": 2, "explain": "zh, ch, sh, r là nhóm uốn lưỡi." },
+        { "kind": "input", "id": "p7", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "re4", "answers": ["re4"], "explain": "rè (热 nóng)." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "si4", "options": ["sì", "shì"], "answer": 0, "explain": "sì (四 bốn) — lưỡi thẳng." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "shi2", "options": ["sí", "shí"], "answer": 1, "explain": "shí (十/时) — lưỡi cong." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "zhao3", "options": ["zǎo", "zhǎo"], "answer": 1, "explain": "zhǎo (找 tìm)." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "san1", "options": ["sān", "shān"], "answer": 0, "explain": "sān (三 ba)." },
+        { "kind": "choice", "id": "t5", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "cai4", "options": ["cài", "chài", "zài"], "answer": 0, "explain": "cài (菜) — lưỡi thẳng, bật hơi." },
+        { "kind": "choice", "id": "t6", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "zhu4", "options": ["zù", "zhù", "chù"], "answer": 1, "explain": "zhù (住 ở) — lưỡi cong, không bật hơi." },
+        { "kind": "choice", "id": "t7", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "ri4", "options": ["lì", "rì", "yì"], "answer": 1, "explain": "rì (日) — r uốn lưỡi." },
+        { "kind": "choice", "id": "t8", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "chu1", "options": ["cū", "chū"], "answer": 1, "explain": "chū (出 ra) — lưỡi cong, bật hơi." },
+        { "kind": "choice", "id": "t9", "skill": "reading", "prompt": "Pinyin \"c\" (như trong cì 次) đọc gần âm nào?", "options": ["\"c/k\" tiếng Việt", "\"ts\" bật hơi", "\"ch\" uốn lưỡi", "\"x\""], "answer": 1, "explain": "c là âm đầu lưỡi thẳng, bật hơi, gần \"ts\"." },
+        { "kind": "input", "id": "t10", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "zi4", "answers": ["zi4"], "explain": "zì (字 chữ)." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

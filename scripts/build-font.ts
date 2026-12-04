@@ -22,7 +22,12 @@ async function walk(dir: string, exts: string[]): Promise<string[]> {
 
 const files = [...(await walk('src', ['.ts', '.tsx', '.json'])), ...(await walk('public/data', ['.json']))]
 const chars = new Set<string>()
-for (const f of files) for (const m of (await readFile(f, 'utf8')).matchAll(CJK)) chars.add(m[0])
+for (const f of files) {
+  const text = await readFile(f, 'utf8')
+  for (const m of text.matchAll(CJK)) chars.add(m[0])
+  // Ký hiệu nét chữ CJK Strokes (U+31C0–U+31EF), dùng trong bài nét cơ bản
+  for (const ch of text) if (ch >= '㇀' && ch <= '㇯') chars.add(ch)
+}
 // Dấu câu thường dùng trong hội thoại / truyện, phòng khi nội dung về sau cần
 for (const c of '，。！？、：；“”‘’（）《》…—·「」') chars.add(c)
 

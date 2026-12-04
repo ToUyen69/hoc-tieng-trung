@@ -4,9 +4,9 @@ import { RotateCcw } from 'lucide-react'
 import { Mochi } from '../common/Mochi'
 import type { Lesson } from '../../content/types'
 import type { LessonProgress } from '../../db/types'
-import { completeLesson, lessonPath, MASTERY_THRESHOLD, restartLesson } from '../../db/progress'
+import { completeLesson, lessonPath, restartLesson } from '../../db/progress'
 import { vi } from '../../i18n/vi'
-import { testScore, XP_PER_CORRECT } from './score'
+import { passScore, testScore, XP_PER_CORRECT } from './score'
 
 export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: LessonProgress | undefined }) {
   const navigate = useNavigate()
@@ -21,10 +21,10 @@ export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: Le
   useEffect(() => {
     if (!progress || done.current) return
     done.current = true
-    void completeLesson(lesson.id, score)
-  }, [progress, lesson.id, score])
+    void completeLesson(lesson.id, score, passScore(lesson))
+  }, [progress, lesson, score])
 
-  const mastered = score >= MASTERY_THRESHOLD
+  const mastered = score >= passScore(lesson)
   return (
     <div className="card text-center">
       <Mochi size={110} mood={mastered ? 'cheer' : 'think'} className="animate-float mx-auto" />
@@ -33,12 +33,14 @@ export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: Le
         {vi.lesson.summaryScore(correct, total)}
       </p>
       <p className={`mt-2 ${mastered ? 'text-brand-700 dark:text-brand-300' : 'text-lilac-700 dark:text-lilac-200'}`}>
-        {mastered ? vi.lesson.summaryMastered : vi.lesson.summaryReview}
+        {mastered ? vi.lesson.summaryMastered : vi.lesson.summaryReview(Math.round(passScore(lesson) * 100))}
       </p>
-      <div className="mt-6 grid grid-cols-3 gap-3 text-sm">
-        <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
-          <div className="text-2xl font-bold">{newWords}</div>từ mới
-        </div>
+      <div className={`mt-6 grid gap-3 text-sm ${newWords ? 'grid-cols-3' : 'grid-cols-2'}`}>
+        {newWords > 0 && (
+          <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
+            <div className="text-2xl font-bold">{newWords}</div>từ mới
+          </div>
+        )}
         <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
           <div className="text-2xl font-bold">{vi.lesson.summaryXp(xp)}</div>điểm XP
         </div>

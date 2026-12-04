@@ -26,6 +26,10 @@ npm run data:build   # tạo public/data/*.json, file nét chữ, báo cáo data
 
 Phần do AI soạn tay nằm ở `data/curated/`: âm Hán Việt theo từng cách đọc (`hanviet.tsv`), nghĩa tiếng Việt + đánh dấu "Hán Việt quen thuộc" / "bẫy Hán Việt" (`meanings-hsk*.tsv`), và ghi đè nghĩa tiếng Anh (`english-overrides.tsv`). Script dừng với lỗi nếu thiếu số lượng hoặc thiếu pinyin / nghĩa / Hán Việt.
 
+## Nội dung bài học
+
+Mỗi bài là một file JSON trong `src/content/<giai đoạn>/` (kiểu dữ liệu ở `src/content/types.ts`). Giai đoạn Nhập môn có 9 bài trong `src/content/intro/`. Âm thanh được đọc bằng giọng tiếng Trung của trình duyệt; âm tiết pinyin như `ma3` được đọc qua một chữ có âm mặc định đúng như vậy (`public/data/syllables.json`, ghi đè ở `data/curated/syllable-overrides.tsv`). Sửa bài xong chạy `npm test` để kiểm tra đáp án, âm thanh và dữ liệu nét.
+
 ## Kiểm thử
 
 ```powershell

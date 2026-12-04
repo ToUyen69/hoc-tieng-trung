@@ -3,20 +3,22 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowLeft, ArrowRight, Save, X } from 'lucide-react'
 import { getLesson } from '../../content'
-import type { ChoiceItem, Lesson } from '../../content/types'
+import { isGraded, type Lesson, type LessonItem } from '../../content/types'
 import { db } from '../../db/db'
 import { addMistake, answerKey, lessonPath, recordAnswer, savePosition } from '../../db/progress'
 import { vi } from '../../i18n/vi'
 import { sessionTracker } from '../../lib/session'
 import { requestPersistOnce } from '../../lib/persist'
 import { playFeedback } from '../../lib/sound'
-import { speak } from '../../lib/tts'
+import { playSound } from '../../lib/audio'
 import { anyModalOpen, isTypingTarget } from '../layout/useGlobalShortcuts'
 import { InfoView } from './InfoView'
 import { ChoiceView } from './ChoiceView'
+import { InputView, checkInput } from './InputView'
+import { StrokeView } from './StrokeView'
+import { SpeakView } from './SpeakView'
 import { SummaryView } from './SummaryView'
 import { XP_PER_CORRECT } from './score'
-
 
 export function LessonPage() {
   const { lessonId = '', step, item } = useParams()
@@ -29,12 +31,21 @@ export function LessonPage() {
   return <LessonRunner lesson={lesson} stepIndex={s} itemIndex={i} />
 }
 
+/** Âm thanh phát khi bấm Space */
+function soundOf(it: LessonItem | undefined): string | undefined {
+  if (!it) return undefined
+  if (it.kind === 'stroke') return it.char
+  if (it.kind === 'speak') return it.audio
+  return it.audio ?? it.zh
+}
+
 function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIndex: number; itemIndex: number }) {
   const navigate = useNavigate()
   const step = lesson.steps[stepIndex]
   const current = step.items[itemIndex]
   const progress = useLiveQuery(() => db.lessonProgress.get(lesson.id), [lesson.id])
   const answer = progress?.answers[answerKey(stepIndex, itemIndex)]
+  const itemKey = `${stepIndex}:${itemIndex}`
 
   // Lưu vị trí mỗi lần chuyển câu / chuyển bước
   useEffect(() => {
@@ -52,7 +63,7 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
   const isLastItem = itemIndex >= step.items.length - 1
   const isLastStep = stepIndex >= lesson.steps.length - 1
   const atEnd = isLastStep && isLastItem
-  const canGoNext = !atEnd && (current?.kind !== 'choice' || !!answer)
+  const canGoNext = !atEnd && (!isGraded(current) || !!answer)
 
   const goNext = useCallback(() => {
     if (!canGoNext) return
@@ -68,10 +79,15 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
     }
   }, [itemIndex, stepIndex, navigate, lesson])
 
-  const choose = useCallback(
-    async (choice: number) => {
-      if (!current || current.kind !== 'choice' || answer) return
-      const correct = choice === current.answer
+  /** Chấm một câu: số thứ tự đáp án (câu chọn) hoặc chuỗi gõ vào (câu gõ) */
+  const grade = useCallback(
+    async (choice: number | string) => {
+      if (!isGraded(current) || answer) return
+      let correct: boolean
+      if (current.kind === 'choice') {
+        if (typeof choice !== 'number' || choice >= current.options.length) return
+        correct = choice === current.answer
+      } else correct = checkInput(current, String(choice))
       void requestPersistOnce() // lần lưu quan trọng đầu tiên, trong thao tác của người dùng
       void playFeedback(correct)
       await recordAnswer(lesson.id, stepIndex, itemIndex, { choice, correct }, current.skill)
@@ -82,29 +98,31 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
   )
 
   const speakCurrent = useCallback(() => {
-    if (!current) return
-    const text = current.kind === 'choice' ? (current.audio ?? current.zh) : current.zh
-    if (text) void speak(text.replace(/^[A-Z]：/, ''))
+    const sound = soundOf(current)
+    if (sound) void playSound(sound.replace(/^[A-Z]：/, ''))
   }, [current])
 
   // Phím tắt trong bài
-  const handlers = useRef({ goNext, choose, speakCurrent })
-  handlers.current = { goNext, choose, speakCurrent }
+  const handlers = useRef({ goNext, grade, speakCurrent, current })
+  handlers.current = { goNext, grade, speakCurrent, current }
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (anyModalOpen() || isTypingTarget(e.target) || e.ctrlKey || e.metaKey || e.altKey) return
+      const h = handlers.current
       if (e.key === 'Escape') navigate('/lo-trinh')
       else if (e.key === 'Enter') {
         e.preventDefault()
-        handlers.current.goNext()
+        h.goNext()
       } else if (e.key === ' ') {
         e.preventDefault()
-        handlers.current.speakCurrent()
-      } else if (/^[1-4]$/.test(e.key)) handlers.current.choose(Number(e.key) - 1)
+        h.speakCurrent()
+      } else if (/^[1-4]$/.test(e.key) && h.current?.kind === 'choice') void h.grade(Number(e.key) - 1)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [navigate])
+
+  const contentId = current && 'id' in current ? `${lesson.id}:${current.id}` : `${lesson.id}:${itemKey}`
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-4 py-4 sm:px-6">
@@ -136,9 +154,15 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
         {step.kind === 'summary' ? (
           <SummaryView lesson={lesson} progress={progress} />
         ) : current?.kind === 'info' ? (
-          <InfoView item={current} onSpeak={speakCurrent} contentId={`${lesson.id}:${stepIndex}:${itemIndex}`} />
+          <InfoView key={itemKey} item={current} onSpeak={speakCurrent} contentId={contentId} />
         ) : current?.kind === 'choice' ? (
-          <ChoiceView item={current as ChoiceItem} answer={answer} onChoose={choose} onSpeak={speakCurrent} contentId={`${lesson.id}:${current.id}`} />
+          <ChoiceView item={current} answer={answer} onChoose={(i) => void grade(i)} onSpeak={speakCurrent} contentId={contentId} />
+        ) : current?.kind === 'input' ? (
+          <InputView item={current} answer={answer} onSubmit={(v) => void grade(v)} onSpeak={speakCurrent} contentId={contentId} />
+        ) : current?.kind === 'stroke' ? (
+          <StrokeView key={itemKey} item={current} contentId={contentId} />
+        ) : current?.kind === 'speak' ? (
+          <SpeakView key={itemKey} item={current} contentId={contentId} />
         ) : null}
       </section>
 
@@ -147,7 +171,7 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
           <ArrowLeft size={18} aria-hidden /> {vi.common.prev}
         </button>
         <span className="hidden text-xs text-stone-400 md:block">{vi.lesson.keysHint}</span>
-        {!(isLastStep && isLastItem) && (
+        {!atEnd && (
           <button type="button" className="btn-primary" onClick={goNext} disabled={!canGoNext} data-testid="next-button">
             {isLastItem ? vi.lesson.nextStep : vi.lesson.nextItem} <ArrowRight size={18} aria-hidden />
           </button>

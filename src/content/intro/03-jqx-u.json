@@ -1,0 +1,142 @@
+{
+  "id": "nhap-mon-3",
+  "stage": 0,
+  "order": 3,
+  "title": "Bài 3: j q x và nguyên âm ü",
+  "desc": "Nhóm mặt lưỡi và âm \"ü\" chu môi — đặc sản của tiếng Trung.",
+  "minutes": 25,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Nhóm mặt lưỡi",
+      "items": [
+        {
+          "kind": "info",
+          "title": "j · q · x — mặt lưỡi áp vòm miệng",
+          "vi": "Ba âm này phát ra khi mặt lưỡi áp lên vòm miệng, miệng hơi cười mỉm.",
+          "table": {
+            "head": ["Âm", "Gần giống tiếng Việt", "Ví dụ"],
+            "rows": [
+              ["j", "\"ch\" (giọng Bắc), không bật hơi", "jī 机, jiā 家"],
+              ["q", "\"ch\" nhưng bật hơi mạnh", "qī 七, qù 去"],
+              ["x", "\"x\" tiếng Việt, miệng cười mỉm", "xī 西, xiè 谢"]
+            ]
+          },
+          "note": "q KHÔNG đọc là \"qu\" như tiếng Việt nhé! qī đọc gần \"chi\" bật hơi."
+        },
+        {
+          "kind": "info",
+          "title": "Nghe j · q · x",
+          "vi": "j và q là một cặp \"không bật hơi — bật hơi\", giống b/p, d/t, g/k ở bài trước.",
+          "chips": [
+            { "label": "jī", "sub": "机 máy", "audio": "ji1" },
+            { "label": "qī", "sub": "期 kỳ", "audio": "qi1" },
+            { "label": "xī", "sub": "西 tây", "audio": "xi1" },
+            { "label": "jiā", "sub": "家 nhà", "audio": "jia1" },
+            { "label": "qǐng", "sub": "请 mời", "audio": "qing3" },
+            { "label": "xiè", "sub": "谢 cảm ơn", "audio": "xie4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Nguyên âm ü — \"i\" mà chu môi 😗",
+          "vi": "Đặt lưỡi như khi nói \"i\", giữ nguyên lưỡi rồi chu tròn môi như nói \"u\". Âm này gần \"uy\" đọc liền một hơi.",
+          "chips": [
+            { "label": "nǚ", "sub": "女 nữ", "audio": "nv3" },
+            { "label": "lǜ", "sub": "绿 xanh lá", "audio": "lv4" },
+            { "label": "yú", "sub": "鱼 cá", "audio": "yu2" },
+            { "label": "yuè", "sub": "月 tháng", "audio": "yue4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "So sánh u và ü",
+          "vi": "u: môi tròn, lưỡi rụt về sau. ü: môi tròn, lưỡi đẩy về trước như \"i\". Nghe từng cặp:",
+          "chips": [
+            { "label": "lù", "sub": "路 đường", "audio": "lu4" },
+            { "label": "lǜ", "sub": "绿 xanh lá", "audio": "lv4" },
+            { "label": "nǔ", "sub": "努 cố gắng", "audio": "nu3" },
+            { "label": "nǚ", "sub": "女 nữ", "audio": "nv3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Quy tắc viết: j q x y + ü → bỏ hai chấm",
+          "vi": "Sau j, q, x và y, chữ u luôn là ü, nên người ta bỏ hai chấm cho gọn.",
+          "table": {
+            "head": ["Viết", "Thật ra đọc", "Chữ"],
+            "rows": [
+              ["jú", "jǘ", "局"],
+              ["qù", "qǜ", "去"],
+              ["xū", "xǖ", "须"],
+              ["yú", "ǘ", "鱼"]
+            ]
+          },
+          "bullets": [
+            "Chỉ sau n và l mới phải viết hai chấm: nǚ, lǜ (vì có cả nǔ, lù).",
+            "Khi gõ máy tính: gõ v thay cho ü, ví dụ nv3 = nǚ, lv4 = lǜ."
+          ],
+          "chips": [
+            { "label": "jú", "sub": "局", "audio": "ju2" },
+            { "label": "qù", "sub": "去 đi", "audio": "qu4" },
+            { "label": "xū", "sub": "须 cần", "audio": "xu1" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "j q x chỉ đi với i và ü",
+          "vi": "Sau j q x không bao giờ có u thật hay a, o, e đứng ngay. Vì vậy thấy \"ju, qu, xu\" là biết ngay đó là ü.",
+          "chips": [
+            { "label": "jiǔ", "sub": "酒 rượu", "audio": "jiu3" },
+            { "label": "qiú", "sub": "球 bóng", "audio": "qiu2" },
+            { "label": "xiū", "sub": "休 nghỉ", "audio": "xiu1" },
+            { "label": "jīn", "sub": "今 nay", "audio": "jin1" },
+            { "label": "qīn", "sub": "亲 thân", "audio": "qin1" },
+            { "label": "xīn", "sub": "心 tim", "audio": "xin1" }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "pinyin": "jī  qī  xī", "audio": "ji1 qi1 xi1", "tones": [1, 1, 1], "tip": "Miệng cười mỉm, mặt lưỡi áp vòm miệng." },
+        { "kind": "speak", "id": "s2", "pinyin": "qù", "audio": "qu4", "vi": "đi (去)", "tip": "q bật hơi + ü chu môi, thanh 4 rơi xuống." },
+        { "kind": "speak", "id": "s3", "pinyin": "nǚ", "audio": "nv3", "vi": "nữ (女)", "tip": "Lưỡi như \"i\", môi như \"u\"." },
+        { "kind": "speak", "id": "s4", "pinyin": "lù  lǜ", "audio": "lu4 lv4", "tones": [4, 4], "vi": "đường — xanh lá" },
+        { "kind": "speak", "id": "s5", "pinyin": "yú", "audio": "yu2", "vi": "cá (鱼)" },
+        { "kind": "speak", "id": "s6", "zh": "谢谢", "pinyin": "xièxie", "audio": "谢谢", "vi": "cảm ơn" }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tập",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "qi1", "options": ["jī", "qī", "xī"], "answer": 1, "explain": "Bật hơi mạnh → q: qī." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "xi1", "options": ["jī", "qī", "xī"], "answer": 2, "explain": "Âm sát như \"x\" → xī (西 tây)." },
+        { "kind": "choice", "id": "p3", "skill": "listening", "prompt": "Nghe: \"đường\" hay \"xanh lá\"?", "audio": "lv4", "options": ["lù — đường", "lǜ — xanh lá"], "answer": 1, "explain": "Môi chu, lưỡi trước → ü: lǜ (绿)." },
+        { "kind": "choice", "id": "p4", "skill": "reading", "prompt": "Trong \"qù\" (去), chữ u thật ra là âm gì?", "options": ["u", "ü", "o", "i"], "answer": 1, "explain": "Sau j q x y, u luôn là ü — chỉ bỏ hai chấm cho gọn." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "Pinyin \"q\" đọc gần âm nào?", "options": ["\"qu\" như tiếng Việt", "\"ch\" bật hơi", "\"k\"", "\"x\""], "answer": 1, "explain": "q là âm mặt lưỡi bật hơi, gần \"ch\" kèm hơi mạnh." },
+        { "kind": "input", "id": "p6", "skill": "writing", "mode": "pinyin", "prompt": "Gõ pinyin của 女 (nữ, thanh 3). Nhớ: gõ v thay cho ü", "zh": "女", "answers": ["nv3"], "hint": "Ví dụ: lv4 = lǜ", "explain": "nǚ — gõ nv3." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "ji1", "options": ["jī", "qī", "xī"], "answer": 0, "explain": "Không bật hơi → jī." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "qu4", "options": ["jù", "qù", "xù"], "answer": 1, "explain": "qù (去 đi)." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "xie4", "options": ["jiè", "qiè", "xiè"], "answer": 2, "explain": "xiè (谢 cảm ơn)." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "nv3", "options": ["nǔ", "nǚ"], "answer": 1, "explain": "nǚ (女) — có ü chu môi." },
+        { "kind": "choice", "id": "t5", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "lu4", "options": ["lù", "lǜ"], "answer": 0, "explain": "lù (路 đường) — u thường." },
+        { "kind": "choice", "id": "t6", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "jia1", "options": ["jiā", "qiā", "xiā"], "answer": 0, "explain": "jiā (家 nhà)." },
+        { "kind": "choice", "id": "t7", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "qiu2", "options": ["jiú", "qiú", "xiú"], "answer": 1, "explain": "qiú (球 bóng)." },
+        { "kind": "choice", "id": "t8", "skill": "reading", "prompt": "Cách viết nào đúng?", "options": ["qǜ", "qù", "chù", "kù"], "answer": 1, "explain": "Sau q, ü viết thành u: qù." },
+        { "kind": "choice", "id": "t9", "skill": "reading", "prompt": "Sau phụ âm nào vẫn phải viết hai chấm ü?", "options": ["j và q", "x và y", "n và l", "b và p"], "answer": 2, "explain": "n, l đi được với cả u và ü, nên phải viết rõ: nǔ/nǚ, lù/lǜ." },
+        { "kind": "input", "id": "t10", "skill": "writing", "mode": "pinyin", "prompt": "Gõ pinyin của 绿 (xanh lá) bằng số thanh", "zh": "绿", "answers": ["lv4"], "explain": "lǜ — gõ lv4." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

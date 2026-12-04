@@ -1,0 +1,150 @@
+{
+  "id": "nhap-mon-2",
+  "stage": 0,
+  "order": 2,
+  "title": "Bài 2: Thanh mẫu dễ — b p m f d t n l g k h",
+  "desc": "11 phụ âm đầu gần với tiếng Việt và bí quyết \"bật hơi\".",
+  "minutes": 25,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Phụ âm đầu",
+      "items": [
+        {
+          "kind": "info",
+          "title": "Âm tiết = thanh mẫu + vận mẫu + thanh điệu",
+          "vi": "Mỗi âm tiết pinyin gồm phụ âm đầu (thanh mẫu), phần vần (vận mẫu) và thanh điệu.",
+          "table": {
+            "head": ["Âm tiết", "Thanh mẫu", "Vận mẫu", "Thanh"],
+            "rows": [
+              ["hǎo 好", "h", "ao", "3"],
+              ["mā 妈", "m", "a", "1"],
+              ["dà 大", "d", "a", "4"]
+            ]
+          },
+          "note": "Tiếng Trung có 21 thanh mẫu. Bài này học 11 âm dễ nhất với người Việt."
+        },
+        {
+          "kind": "info",
+          "title": "Bí quyết: bật hơi và không bật hơi 💨",
+          "vi": "Tiếng Trung phân biệt cặp \"không bật hơi\" và \"bật hơi\". Đặt tờ giấy trước miệng: âm bật hơi làm tờ giấy bay phập phồng.",
+          "table": {
+            "head": ["Không bật hơi", "Bật hơi", "Mẹo cho người Việt"],
+            "rows": [
+              ["b", "p", "b đọc gần \"p\" nhẹ nhàng (không rung như b Việt); p thì phụt mạnh hơi"],
+              ["d", "t", "d đọc như \"t\" tiếng Việt; t đọc như \"th\" tiếng Việt"],
+              ["g", "k", "g đọc như \"c/k\" tiếng Việt; k là \"c\" kèm luồng hơi mạnh"]
+            ]
+          },
+          "note": "Lỗi hay gặp: đọc d của pinyin thành \"d/gi\" tiếng Việt. Nhớ: d pinyin = \"t\" Việt!"
+        },
+        {
+          "kind": "info",
+          "title": "b · p · m · f — nhóm môi",
+          "vi": "Bốn âm phát ra bằng môi. m giống hệt tiếng Việt, f đọc như \"ph\".",
+          "chips": [
+            { "label": "bā", "sub": "八 số 8", "audio": "ba1" },
+            { "label": "pá", "sub": "爬 leo", "audio": "pa2" },
+            { "label": "mā", "sub": "妈 mẹ", "audio": "ma1" },
+            { "label": "fā", "sub": "发 phát", "audio": "fa1" },
+            { "label": "bǎo", "sub": "饱 no", "audio": "bao3" },
+            { "label": "pǎo", "sub": "跑 chạy", "audio": "pao3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "d · t · n · l — nhóm đầu lưỡi",
+          "vi": "Đầu lưỡi chạm lợi trên. n và l giống tiếng Việt — các bạn miền Bắc chú ý đừng lẫn n/l nhé!",
+          "chips": [
+            { "label": "dà", "sub": "大 to", "audio": "da4" },
+            { "label": "tā", "sub": "他 anh ấy", "audio": "ta1" },
+            { "label": "nà", "sub": "那 kia", "audio": "na4" },
+            { "label": "lā", "sub": "拉 kéo", "audio": "la1" },
+            { "label": "dào", "sub": "道 đường", "audio": "dao4" },
+            { "label": "tǎo", "sub": "讨 thảo", "audio": "tao3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "g · k · h — nhóm cuống lưỡi",
+          "vi": "Phát ra ở sâu trong miệng. h đọc gần \"kh\" tiếng Việt chứ không phải \"h\" nhẹ!",
+          "chips": [
+            { "label": "gē", "sub": "哥 anh trai", "audio": "ge1" },
+            { "label": "kě", "sub": "可 có thể", "audio": "ke3" },
+            { "label": "hē", "sub": "喝 uống", "audio": "he1" },
+            { "label": "gāo", "sub": "高 cao", "audio": "gao1" },
+            { "label": "kǎo", "sub": "考 thi", "audio": "kao3" },
+            { "label": "hǎo", "sub": "好 tốt", "audio": "hao3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Nghe so sánh từng cặp",
+          "vi": "Nghe kỹ sự khác nhau giữa âm không bật hơi và bật hơi:",
+          "chips": [
+            { "label": "bǎo", "sub": "饱", "audio": "bao3" },
+            { "label": "pǎo", "sub": "跑", "audio": "pao3" },
+            { "label": "dú", "sub": "读 đọc", "audio": "du2" },
+            { "label": "tú", "sub": "图 hình", "audio": "tu2" },
+            { "label": "gǔ", "sub": "古 cổ", "audio": "gu3" },
+            { "label": "kǔ", "sub": "苦 đắng", "audio": "ku3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Chữ e trong pinyin",
+          "vi": "Khi học thanh mẫu nhóm d t n l g k h, sách thường đọc kèm vần e: dē tē nē lē gē kē hē. Chữ e của pinyin đọc gần \"ơ\" kéo về \"ưa\" — không phải \"e\" tiếng Việt.",
+          "chips": [
+            { "label": "gē", "sub": "哥", "audio": "ge1" },
+            { "label": "hē", "sub": "喝", "audio": "he1" },
+            { "label": "dé", "sub": "得", "audio": "de2" },
+            { "label": "è", "sub": "饿 đói", "audio": "e4" }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "pinyin": "bǎo  pǎo", "audio": "bao3 pao3", "tones": [3, 3], "vi": "no — chạy", "tip": "Đặt tay trước miệng: pǎo phải thấy hơi phụt ra." },
+        { "kind": "speak", "id": "s2", "pinyin": "dà  tā", "audio": "da4 ta1", "tones": [4, 1], "vi": "to — anh ấy", "tip": "d = \"t\" Việt, t = \"th\" Việt." },
+        { "kind": "speak", "id": "s3", "pinyin": "gāo  kǎo", "audio": "gao1 kao3", "tones": [1, 3], "vi": "cao — thi" },
+        { "kind": "speak", "id": "s4", "pinyin": "hē", "audio": "he1", "vi": "uống (喝)", "tip": "h đọc như \"kh\", e đọc gần \"ơ\"." },
+        { "kind": "speak", "id": "s5", "pinyin": "fā", "audio": "fa1", "vi": "phát (发)", "tip": "f = \"ph\" tiếng Việt." },
+        { "kind": "speak", "id": "s6", "pinyin": "nà  lā", "audio": "na4 la1", "tones": [4, 1], "vi": "kia — kéo" }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tai",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "pao3", "options": ["bǎo", "pǎo"], "answer": 1, "explain": "Có luồng hơi mạnh → p: pǎo (跑 chạy)." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "da4", "options": ["dà", "tà"], "answer": 0, "explain": "Không bật hơi → d: dà (大 to)." },
+        { "kind": "choice", "id": "p3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "kao3", "options": ["gǎo", "kǎo", "hǎo"], "answer": 1, "explain": "Bật hơi → k: kǎo (考 thi)." },
+        { "kind": "choice", "id": "p4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "he1", "options": ["gē", "kē", "hē"], "answer": 2, "explain": "Âm sát như \"kh\" → h: hē (喝 uống)." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "Pinyin \"t\" đọc gần âm nào của tiếng Việt?", "options": ["t", "th", "đ", "tr"], "answer": 1, "explain": "t bật hơi → gần \"th\" tiếng Việt. Còn d pinyin mới gần \"t\" Việt." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Pinyin \"h\" đọc gần âm nào?", "options": ["h nhẹ", "kh", "g", "ng"], "answer": 1, "explain": "h tiếng Trung phát ra ở cuống lưỡi, gần \"kh\" tiếng Việt." },
+        { "kind": "input", "id": "p7", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "fa1", "answers": ["fa1"], "explain": "fā (发) — f đọc như \"ph\"." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "bao3", "options": ["bǎo", "pǎo"], "answer": 0, "explain": "Không bật hơi → bǎo (饱 no)." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "ta1", "options": ["dā", "tā"], "answer": 1, "explain": "Bật hơi → tā (他)." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "gao1", "options": ["gāo", "kāo", "hāo"], "answer": 0, "explain": "Không bật hơi → gāo (高 cao)." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "ku3", "options": ["gǔ", "kǔ", "hǔ"], "answer": 1, "explain": "Bật hơi → kǔ (苦 đắng)." },
+        { "kind": "choice", "id": "t5", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "na4", "options": ["nà", "là"], "answer": 0, "explain": "nà (那 kia) — âm mũi n." },
+        { "kind": "choice", "id": "t6", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "la1", "options": ["nā", "lā"], "answer": 1, "explain": "lā (拉 kéo)." },
+        { "kind": "choice", "id": "t7", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "pa2", "options": ["bá", "pá", "má", "fá"], "answer": 1, "explain": "pá (爬 leo) — bật hơi." },
+        { "kind": "choice", "id": "t8", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "tu3", "options": ["dǔ", "tǔ"], "answer": 1, "explain": "tǔ (土 đất) — t bật hơi." },
+        { "kind": "choice", "id": "t9", "skill": "reading", "prompt": "Cặp nào là \"không bật hơi — bật hơi\"?", "options": ["m — f", "g — k", "n — l", "h — f"], "answer": 1, "explain": "g không bật hơi, k bật hơi. Tương tự b—p, d—t." },
+        { "kind": "choice", "id": "t10", "skill": "reading", "prompt": "Pinyin \"d\" đọc gần âm nào của tiếng Việt?", "options": ["d (như \"da\")", "đ", "t", "gi"], "answer": 2, "explain": "d pinyin là âm không bật hơi, gần \"t\" tiếng Việt." },
+        { "kind": "input", "id": "t11", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "hao3", "answers": ["hao3"], "explain": "hǎo (好 tốt)." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

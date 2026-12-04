@@ -1,0 +1,138 @@
+{
+  "id": "nhap-mon-6",
+  "stage": 0,
+  "order": 6,
+  "title": "Bài 6: Biến điệu — thanh 3, 一 và 不",
+  "desc": "Vì sao 你好 đọc là \"ní hǎo\"? Ba quy tắc đổi thanh hay gặp nhất.",
+  "minutes": 25,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Ba quy tắc biến điệu",
+      "items": [
+        {
+          "kind": "info",
+          "title": "Biến điệu là gì?",
+          "vi": "Khi nói liền nhiều âm tiết, một số thanh tự đổi đi cho dễ nói. Pinyin trong sách thường vẫn ghi thanh gốc, nên bạn cần nhớ quy tắc để đọc cho đúng.",
+          "bullets": ["Quy tắc 1: hai thanh 3 đứng liền nhau.", "Quy tắc 2: chữ 一 (yī).", "Quy tắc 3: chữ 不 (bù)."]
+        },
+        {
+          "kind": "info",
+          "title": "Quy tắc 1: thanh 3 + thanh 3 → thanh 2 + thanh 3",
+          "zh": "你好",
+          "pinyin": "nǐ hǎo → đọc: ní hǎo",
+          "vi": "Hai thanh 3 đứng liền nhau thì thanh 3 đầu đọc thành thanh 2.",
+          "chips": [
+            { "label": "nǐ hǎo", "sub": "你好 → ní hǎo", "audio": "你好" },
+            { "label": "hěn hǎo", "sub": "很好 → hén hǎo", "audio": "很好" },
+            { "label": "kěyǐ", "sub": "可以 → kéyǐ", "audio": "可以" },
+            { "label": "shuǐguǒ", "sub": "水果 → shuíguǒ", "audio": "水果" }
+          ],
+          "note": "Pinyin vẫn viết nǐ hǎo — chỉ khi đọc mới đổi."
+        },
+        {
+          "kind": "info",
+          "title": "Thanh 3 đứng trước thanh khác: chỉ đọc nửa đầu",
+          "vi": "Trước thanh 1, 2, 4 hoặc thanh nhẹ, thanh 3 chỉ trầm xuống chứ không lên lại (gọi là \"nửa thanh 3\").",
+          "chips": [
+            { "label": "lǎoshī", "sub": "老师 thầy cô", "audio": "老师" },
+            { "label": "Měiguó", "sub": "美国 nước Mỹ", "audio": "美国" },
+            { "label": "kǎoshì", "sub": "考试 thi", "audio": "考试" },
+            { "label": "wǎnshang", "sub": "晚上 buổi tối", "audio": "晚上" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Quy tắc 2: chữ 一",
+          "vi": "一 có 3 cách đọc tùy vị trí:",
+          "table": {
+            "head": ["Vị trí", "Đọc", "Ví dụ"],
+            "rows": [
+              ["Đứng một mình, đếm số, số thứ tự, cuối từ", "yī", "一, 第一 dì yī, 十一 shíyī"],
+              ["Trước thanh 4 (và thanh nhẹ từ thanh 4)", "yí", "一个 yí ge, 一样 yíyàng"],
+              ["Trước thanh 1, 2, 3", "yì", "一天 yì tiān, 一年 yì nián, 一起 yìqǐ"]
+            ]
+          },
+          "chips": [
+            { "label": "yī", "sub": "一", "audio": "yi1" },
+            { "label": "yí ge", "sub": "一个 một cái", "audio": "一个" },
+            { "label": "yì tiān", "sub": "一天 một ngày", "audio": "一天" },
+            { "label": "yì nián", "sub": "一年 một năm", "audio": "一年" },
+            { "label": "yìqǐ", "sub": "一起 cùng nhau", "audio": "一起" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Quy tắc 3: chữ 不",
+          "vi": "不 bình thường đọc bù (thanh 4). Nhưng trước một thanh 4 khác thì đọc thành bú (thanh 2).",
+          "table": {
+            "head": ["Trước", "Đọc", "Ví dụ"],
+            "rows": [
+              ["Thanh 1, 2, 3", "bù", "不吃 bù chī, 不来 bù lái, 不好 bù hǎo"],
+              ["Thanh 4", "bú", "不是 bú shì, 不对 bú duì, 不去 bú qù"]
+            ]
+          },
+          "chips": [
+            { "label": "bù hǎo", "sub": "不好 không tốt", "audio": "不好" },
+            { "label": "bù chī", "sub": "不吃 không ăn", "audio": "不吃" },
+            { "label": "bú shì", "sub": "不是 không phải", "audio": "不是" },
+            { "label": "bú duì", "sub": "不对 không đúng", "audio": "不对" }
+          ],
+          "note": "Mẹo: hai thanh 4 liền nhau nghe \"gắt\" quá, nên âm đầu được làm mềm thành thanh 2 — giống quy tắc của 一."
+        },
+        {
+          "kind": "info",
+          "title": "一 và 不 ở giữa: đọc nhẹ",
+          "vi": "Khi kẹp giữa hai từ lặp hoặc trong câu hỏi \"A không A\", 一 và 不 đọc thành thanh nhẹ.",
+          "chips": [
+            { "label": "kàn yi kàn", "sub": "看一看 xem thử", "audio": "看一看" },
+            { "label": "hǎo bu hǎo", "sub": "好不好 có được không", "audio": "好不好" },
+            { "label": "shì bu shì", "sub": "是不是 có phải không", "audio": "是不是" }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "zh": "你好", "pinyin": "nǐ hǎo", "audio": "你好", "tones": [2, 3], "vi": "xin chào", "tip": "Đọc \"ní hǎo\" — nhìn đồ thị: âm đầu đi lên." },
+        { "kind": "speak", "id": "s2", "zh": "很好", "pinyin": "hěn hǎo", "audio": "很好", "tones": [2, 3], "vi": "rất tốt" },
+        { "kind": "speak", "id": "s3", "zh": "老师", "pinyin": "lǎoshī", "audio": "老师", "vi": "thầy cô giáo", "tip": "lǎo chỉ trầm xuống, rồi shī giữ cao." },
+        { "kind": "speak", "id": "s4", "zh": "一个", "pinyin": "yí ge", "audio": "一个", "tones": [2, 5], "vi": "một cái" },
+        { "kind": "speak", "id": "s5", "zh": "一起", "pinyin": "yìqǐ", "audio": "一起", "tones": [4, 3], "vi": "cùng nhau" },
+        { "kind": "speak", "id": "s6", "zh": "不是", "pinyin": "bú shì", "audio": "不是", "tones": [2, 4], "vi": "không phải" },
+        { "kind": "speak", "id": "s7", "zh": "好不好", "pinyin": "hǎo bu hǎo", "audio": "好不好", "tones": [3, 5, 3], "vi": "có được không?" }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tập",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "reading", "prompt": "你好 (nǐ hǎo) thực tế đọc là:", "zh": "你好", "options": ["nǐ hǎo", "ní hǎo", "nǐ háo", "nì hǎo"], "answer": 1, "explain": "Hai thanh 3 liền nhau → thanh 3 đầu đọc thành thanh 2: ní hǎo." },
+        { "kind": "choice", "id": "p2", "skill": "reading", "prompt": "一 trong 一样 (yíyàng) đọc thanh mấy?", "zh": "一样", "options": ["yī", "yí", "yì"], "answer": 1, "explain": "样 là thanh 4 → 一 đọc yí." },
+        { "kind": "choice", "id": "p3", "skill": "reading", "prompt": "一 trong 一天 đọc thanh mấy?", "zh": "一天", "options": ["yī", "yí", "yì"], "answer": 2, "explain": "天 là thanh 1 → 一 đọc yì." },
+        { "kind": "choice", "id": "p4", "skill": "reading", "prompt": "不 trong 不去 (đi + thanh 4) đọc là:", "zh": "不去", "options": ["bù qù", "bú qù", "bū qù"], "answer": 1, "explain": "Trước thanh 4 → bú." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "不 trong 不来 đọc là:", "zh": "不来", "options": ["bù lái", "bú lái"], "answer": 0, "explain": "来 là thanh 2 → 不 giữ nguyên bù." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Số 11 (十一) đọc là:", "zh": "十一", "options": ["shíyí", "shíyì", "shíyī"], "answer": 2, "explain": "一 ở cuối hoặc khi đếm số → giữ yī." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "reading", "prompt": "很好 (hěn hǎo) thực tế đọc là:", "zh": "很好", "options": ["hěn hǎo", "hén hǎo", "hěn háo"], "answer": 1, "explain": "3 + 3 → 2 + 3: hén hǎo." },
+        { "kind": "choice", "id": "t2", "skill": "reading", "prompt": "一 trong 一个 đọc là:", "zh": "一个", "options": ["yī", "yí", "yì"], "answer": 1, "explain": "个 gốc là thanh 4 → yí." },
+        { "kind": "choice", "id": "t3", "skill": "reading", "prompt": "一 trong 一年 đọc là:", "zh": "一年", "options": ["yī", "yí", "yì"], "answer": 2, "explain": "年 thanh 2 → yì." },
+        { "kind": "choice", "id": "t4", "skill": "reading", "prompt": "不 trong 不对 đọc là:", "zh": "不对", "options": ["bù", "bú"], "answer": 1, "explain": "对 thanh 4 → bú." },
+        { "kind": "choice", "id": "t5", "skill": "reading", "prompt": "不 trong 不好 đọc là:", "zh": "不好", "options": ["bù", "bú"], "answer": 0, "explain": "好 thanh 3 → giữ bù." },
+        { "kind": "choice", "id": "t6", "skill": "reading", "prompt": "第一 (thứ nhất) đọc là:", "zh": "第一", "options": ["dì yī", "dì yí", "dì yì"], "answer": 0, "explain": "Số thứ tự → giữ yī." },
+        { "kind": "choice", "id": "t7", "skill": "reading", "prompt": "可以 (kěyǐ) thực tế đọc là:", "zh": "可以", "options": ["kěyǐ", "kéyǐ", "kěyí"], "answer": 1, "explain": "3 + 3 → kéyǐ." },
+        { "kind": "choice", "id": "t8", "skill": "reading", "prompt": "Trong 好不好, chữ 不 đọc thế nào?", "zh": "好不好", "options": ["bù", "bú", "bu (thanh nhẹ)"], "answer": 2, "explain": "Kẹp giữa câu hỏi \"A không A\" → thanh nhẹ." },
+        { "kind": "choice", "id": "t9", "skill": "listening", "prompt": "Nghe rồi chọn cách đọc đúng", "audio": "一起", "options": ["yīqǐ", "yíqǐ", "yìqǐ"], "answer": 2, "explain": "起 thanh 3 → yìqǐ (cùng nhau)." },
+        { "kind": "choice", "id": "t10", "skill": "listening", "prompt": "Nghe rồi chọn cách đọc đúng", "audio": "不是", "options": ["bù shì", "bú shì"], "answer": 1, "explain": "是 thanh 4 → bú shì." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

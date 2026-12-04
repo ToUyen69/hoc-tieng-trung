@@ -1,0 +1,178 @@
+{
+  "id": "nhap-mon-1",
+  "stage": 0,
+  "order": 1,
+  "title": "Bài 1: Bốn thanh điệu và thanh nhẹ",
+  "desc": "Nghe và nói đúng 4 thanh — nền móng của mọi âm tiếng Trung.",
+  "minutes": 25,
+  "passScore": 0.85,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Làm quen thanh điệu",
+      "items": [
+        {
+          "kind": "info",
+          "title": "Tiếng Trung cũng có thanh, giống tiếng Việt! 🎶",
+          "vi": "Mỗi âm tiết tiếng Trung có một thanh điệu. Cùng một âm \"ma\" mà đổi thanh là đổi nghĩa — y như \"ma, má, mả, mạ\" trong tiếng Việt.",
+          "bullets": [
+            "Tiếng Trung phổ thông có 4 thanh chính và 1 thanh nhẹ.",
+            "Thanh được ghi bằng dấu trên nguyên âm: ā á ǎ à.",
+            "Người Việt có lợi thế lớn vì đã quen nghe thanh điệu từ nhỏ 💪"
+          ],
+          "chips": [
+            { "label": "mā", "sub": "妈 mẹ", "audio": "ma1" },
+            { "label": "má", "sub": "麻 cây gai", "audio": "ma2" },
+            { "label": "mǎ", "sub": "马 ngựa", "audio": "ma3" },
+            { "label": "mà", "sub": "骂 mắng", "audio": "ma4" }
+          ],
+          "note": "Bấm vào từng nút để nghe. Nghe đi nghe lại nhiều lần cũng được nha."
+        },
+        {
+          "kind": "info",
+          "title": "Bảng so sánh với dấu tiếng Việt",
+          "vi": "So sánh này chỉ là gần đúng để dễ nhớ — tai bạn mới là thầy giáo chính.",
+          "table": {
+            "head": ["Thanh", "Dấu", "Cao độ", "Gần giống tiếng Việt"],
+            "rows": [
+              ["Thanh 1", "ā", "Cao và đều (55)", "Thanh ngang, nhưng giữ cao hơn và kéo đều"],
+              ["Thanh 2", "á", "Đi lên (35)", "Thanh sắc, đi lên tự nhiên"],
+              ["Thanh 3", "ǎ", "Xuống thấp rồi lên (214)", "Gần thanh hỏi, nhưng phần thấp kéo dài hơn"],
+              ["Thanh 4", "à", "Rơi mạnh từ cao xuống (51)", "Như khi dứt khoát hô \"Đi!\" — KHÔNG phải thanh huyền"],
+              ["Thanh nhẹ", "a", "Ngắn, nhẹ", "Đọc lướt, nhẹ như không có dấu"]
+            ]
+          },
+          "note": "Số trong ngoặc là thang cao độ 1 (thấp) – 5 (cao). Ví dụ 214 = bắt đầu ở bậc 2, xuống bậc 1, rồi lên bậc 4."
+        },
+        {
+          "kind": "info",
+          "title": "Thanh 1 — cao và đều ˉ",
+          "vi": "Giữ giọng ở mức cao, phẳng, như đang ngân một nốt nhạc. Hay gặp lỗi: đọc thấp quá thành thanh ngang tiếng Việt.",
+          "chips": [
+            { "label": "mā", "sub": "妈", "audio": "ma1" },
+            { "label": "bā", "sub": "八 số 8", "audio": "ba1" },
+            { "label": "tā", "sub": "他 anh ấy", "audio": "ta1" },
+            { "label": "shū", "sub": "书 sách", "audio": "shu1" },
+            { "label": "gāo", "sub": "高 cao", "audio": "gao1" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Thanh 2 — đi lên ˊ",
+          "vi": "Bắt đầu ở giữa rồi vút lên, như khi hỏi lại ngạc nhiên \"Hả?\". Rất gần dấu sắc tiếng Việt.",
+          "chips": [
+            { "label": "má", "sub": "麻", "audio": "ma2" },
+            { "label": "xué", "sub": "学 học", "audio": "xue2" },
+            { "label": "táng", "sub": "糖 đường", "audio": "tang2" },
+            { "label": "rén", "sub": "人 người", "audio": "ren2" },
+            { "label": "lái", "sub": "来 đến", "audio": "lai2" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Thanh 3 — xuống thấp rồi lên ˇ",
+          "vi": "Hạ giọng xuống thật thấp, hơi trầm, rồi mới nhích lên. Phần thấp mới là phần quan trọng nhất.",
+          "bullets": [
+            "Khi đứng một mình hoặc cuối câu: đọc đủ \"xuống – lên\".",
+            "Khi đứng trước âm tiết khác: thường chỉ đọc nửa đầu (xuống thấp, không lên) — bài 6 sẽ học kỹ."
+          ],
+          "chips": [
+            { "label": "mǎ", "sub": "马", "audio": "ma3" },
+            { "label": "hǎo", "sub": "好 tốt", "audio": "hao3" },
+            { "label": "mǎi", "sub": "买 mua", "audio": "mai3" },
+            { "label": "wǒ", "sub": "我 tôi", "audio": "wo3" },
+            { "label": "shuǐ", "sub": "水 nước", "audio": "shui3" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Thanh 4 — rơi xuống mạnh ˋ",
+          "vi": "Bắt đầu cao rồi rơi nhanh, dứt khoát xuống thấp. Người Việt hay đọc nhầm thành thanh huyền (thấp và nhẹ) — nhớ bắt đầu từ CAO nhé!",
+          "chips": [
+            { "label": "mà", "sub": "骂", "audio": "ma4" },
+            { "label": "mài", "sub": "卖 bán", "audio": "mai4" },
+            { "label": "dà", "sub": "大 to", "audio": "da4" },
+            { "label": "qù", "sub": "去 đi", "audio": "qu4" },
+            { "label": "sì", "sub": "四 số 4", "audio": "si4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Cặp dễ nhầm: mǎi 买 (mua) và mài 卖 (bán)",
+          "vi": "Chỉ khác thanh mà nghĩa ngược nhau! Thanh 3 trầm xuống, thanh 4 rơi từ cao.",
+          "chips": [
+            { "label": "mǎi", "sub": "买 mua", "audio": "mai3" },
+            { "label": "mài", "sub": "卖 bán", "audio": "mai4" }
+          ],
+          "note": "Mẹo nhớ: 卖 (bán) có thêm phần 十 ở trên — \"bán thì phải có thêm hàng\"."
+        },
+        {
+          "kind": "info",
+          "title": "Thanh nhẹ — ngắn và nhẹ",
+          "vi": "Một số âm tiết đọc rất nhẹ, ngắn, không có dấu. Thường là âm thứ hai trong từ lặp hoặc trợ từ.",
+          "chips": [
+            { "label": "māma", "sub": "妈妈 mẹ", "audio": "妈妈" },
+            { "label": "bàba", "sub": "爸爸 bố", "audio": "爸爸" },
+            { "label": "xièxie", "sub": "谢谢 cảm ơn", "audio": "谢谢" },
+            { "label": "nǐ hǎo ma", "sub": "你好吗 — ma đọc nhẹ", "audio": "你好吗" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Dấu thanh đặt ở đâu?",
+          "vi": "Khi viết pinyin, dấu thanh đặt trên nguyên âm theo thứ tự ưu tiên:",
+          "bullets": ["Có a hoặc e → đặt trên a/e: hǎo, xiè.", "Có ou → đặt trên o: gǒu, zǒu.", "Còn lại → đặt trên nguyên âm cuối: guì, liù, duō."],
+          "note": "Khi gõ máy hoặc khi không gõ được dấu, người ta viết số thanh ở cuối: hao3 = hǎo, ma5 hoặc ma = thanh nhẹ."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "pinyin": "mā", "audio": "ma1", "vi": "mẹ (妈)", "tip": "Giữ giọng cao và thẳng như ngân nốt nhạc." },
+        { "kind": "speak", "id": "s2", "pinyin": "má", "audio": "ma2", "tip": "Vút lên như khi hỏi lại \"Hả?\"." },
+        { "kind": "speak", "id": "s3", "pinyin": "mǎ", "audio": "ma3", "vi": "ngựa (马)", "tip": "Hạ xuống thật trầm rồi mới lên." },
+        { "kind": "speak", "id": "s4", "pinyin": "mà", "audio": "ma4", "tip": "Bắt đầu cao, rơi xuống dứt khoát." },
+        { "kind": "speak", "id": "s5", "pinyin": "mā má mǎ mà", "audio": "ma1 ma2 ma3 ma4", "tones": [1, 2, 3, 4], "tip": "Đọc liền 4 thanh. Nhìn đồ thị: ngang cao — đi lên — trũng xuống — rơi xuống." },
+        { "kind": "speak", "id": "s6", "pinyin": "mǎi  mài", "audio": "mai3 mai4", "tones": [3, 4], "vi": "mua — bán" },
+        { "kind": "speak", "id": "s7", "zh": "妈妈", "pinyin": "māma", "audio": "妈妈", "vi": "mẹ", "tip": "Âm thứ hai đọc nhẹ và ngắn." }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tai",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ma3", "options": ["mā", "má", "mǎ", "mà"], "answer": 2, "explain": "Giọng trũng xuống thấp rồi lên → thanh 3: mǎ (马 ngựa)." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ba4", "options": ["bā", "bá", "bǎ", "bà"], "answer": 3, "explain": "Rơi mạnh từ cao xuống → thanh 4: bà (爸)." },
+        { "kind": "choice", "id": "p3", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "xue2", "options": ["xuē", "xué", "xuě", "xuè"], "answer": 1, "explain": "Đi lên → thanh 2: xué (学 học)." },
+        { "kind": "choice", "id": "p4", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "shu1", "options": ["shū", "shú", "shǔ", "shù"], "answer": 0, "explain": "Cao và đều → thanh 1: shū (书 sách)." },
+        { "kind": "choice", "id": "p5", "skill": "listening", "prompt": "Bạn nghe thấy \"mua\" hay \"bán\"?", "audio": "mai4", "options": ["mǎi — mua", "mài — bán"], "answer": 1, "explain": "Thanh 4 rơi từ cao xuống: mài 卖 = bán." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Thanh nào gần với dấu sắc tiếng Việt nhất?", "options": ["Thanh 1 (ā)", "Thanh 2 (á)", "Thanh 3 (ǎ)", "Thanh 4 (à)"], "answer": 1, "explain": "Thanh 2 đi lên giống dấu sắc. Cẩn thận: thanh 4 viết giống dấu huyền nhưng đọc là rơi từ cao xuống!" },
+        { "kind": "choice", "id": "p7", "skill": "reading", "prompt": "Trong \"hao\", dấu thanh 3 đặt đúng ở đâu?", "options": ["hǎo", "haǒ", "hǎǒ", "hāo"], "answer": 0, "explain": "Có a thì dấu đặt trên a: hǎo." },
+        { "kind": "input", "id": "p8", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh (ví dụ ma3)", "audio": "da4", "answers": ["da4"], "explain": "dà (大 to) — thanh 4." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ma1", "options": ["mā", "má", "mǎ", "mà"], "answer": 0, "explain": "Cao và đều → mā (妈 mẹ)." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ma2", "options": ["mā", "má", "mǎ", "mà"], "answer": 1, "explain": "Đi lên → má." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "hao3", "options": ["hāo", "háo", "hǎo", "hào"], "answer": 2, "explain": "Trũng xuống → hǎo (好 tốt)." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "qu4", "options": ["qū", "qú", "qǔ", "qù"], "answer": 3, "explain": "Rơi xuống → qù (去 đi)." },
+        { "kind": "choice", "id": "t5", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ren2", "options": ["rēn", "rén", "rěn", "rèn"], "answer": 1, "explain": "Đi lên → rén (人 người)." },
+        { "kind": "choice", "id": "t6", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "shui3", "options": ["shuī", "shuí", "shuǐ", "shuì"], "answer": 2, "explain": "Trũng xuống → shuǐ (水 nước)." },
+        { "kind": "choice", "id": "t7", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "gao1", "options": ["gāo", "gáo", "gǎo", "gào"], "answer": 0, "explain": "Cao và đều → gāo (高 cao)." },
+        { "kind": "choice", "id": "t8", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "si4", "options": ["sī", "sí", "sǐ", "sì"], "answer": 3, "explain": "Rơi xuống → sì (四 số 4)." },
+        { "kind": "choice", "id": "t9", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "lai2", "options": ["lāi", "lái", "lǎi", "lài"], "answer": 1, "explain": "Đi lên → lái (来 đến)." },
+        { "kind": "choice", "id": "t10", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "mai3", "options": ["māi", "mái", "mǎi", "mài"], "answer": 2, "explain": "Trũng xuống → mǎi (买 mua)." },
+        { "kind": "choice", "id": "t11", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "ba1", "options": ["bā", "bá", "bǎ", "bà"], "answer": 0, "explain": "Cao và đều → bā (八 số 8)." },
+        { "kind": "choice", "id": "t12", "skill": "listening", "prompt": "Nghe rồi chọn thanh đúng", "audio": "tang2", "options": ["tāng", "táng", "tǎng", "tàng"], "answer": 1, "explain": "Đi lên → táng (糖 đường, kẹo)." },
+        { "kind": "choice", "id": "t13", "skill": "reading", "prompt": "Thanh 4 (à) đọc thế nào?", "options": ["Thấp và nhẹ như dấu huyền", "Bắt đầu cao rồi rơi mạnh xuống", "Cao và đều", "Xuống rồi lên"], "answer": 1, "explain": "Thanh 4 rơi từ cao xuống thấp, dứt khoát — khác hẳn dấu huyền tiếng Việt." },
+        { "kind": "input", "id": "t14", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "wo3", "answers": ["wo3"], "explain": "wǒ (我 tôi) — thanh 3." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

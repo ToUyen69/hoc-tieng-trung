@@ -1,0 +1,165 @@
+{
+  "id": "nhap-mon-9",
+  "stage": 0,
+  "order": 9,
+  "title": "Bài 9: Gõ pinyin, số đếm và chào hỏi",
+  "desc": "Cài bộ gõ tiếng Trung, đếm từ 0 đến 100 và những câu chào đầu tiên.",
+  "minutes": 30,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Bộ gõ tiếng Trung",
+      "items": [
+        {
+          "kind": "info",
+          "title": "Cài bộ gõ trên Windows 💻",
+          "vi": "Windows có sẵn bộ gõ Microsoft Pinyin, chỉ cần bật lên:",
+          "bullets": [
+            "Mở Cài đặt (Windows + I) → Thời gian và ngôn ngữ → Ngôn ngữ và vùng.",
+            "Bấm \"Thêm ngôn ngữ\" → tìm \"中文(中华人民共和国)\" hoặc \"Chinese (Simplified, China)\" → Cài đặt.",
+            "Đổi qua lại giữa bộ gõ tiếng Việt và tiếng Trung bằng phím Windows + Space.",
+            "Khi đang ở bộ gõ tiếng Trung, nhấn Shift để tạm chuyển sang gõ chữ cái Latin."
+          ],
+          "note": "Trên Mac: Cài đặt hệ thống → Bàn phím → Nguồn đầu vào → thêm \"Pinyin – Simplified\". Trên điện thoại: thêm ngôn ngữ \"Tiếng Trung (Giản thể) – Pinyin\" trong Gboard hoặc bàn phím iPhone."
+        },
+        {
+          "kind": "info",
+          "title": "Cách gõ",
+          "vi": "Gõ pinyin không dấu, bộ gõ sẽ gợi ý chữ. Chọn chữ bằng phím số hoặc Space (chọn chữ đầu tiên).",
+          "table": {
+            "head": ["Muốn gõ", "Gõ phím", "Rồi"],
+            "rows": [
+              ["你好", "nihao", "Space"],
+              ["谢谢", "xiexie", "Space"],
+              ["女", "nv", "chọn số đúng chữ"],
+              ["绿", "lv", "chọn số đúng chữ"]
+            ]
+          },
+          "bullets": ["Gõ v thay cho ü.", "Gõ cả cụm từ (nihao) cho bộ gõ đoán chính xác hơn gõ từng chữ.", "Có thể gõ tắt chữ cái đầu: nh → 你好 (khi bộ gõ đã quen)."]
+        },
+        {
+          "kind": "info",
+          "title": "Số đếm 0 – 10",
+          "vi": "Bấm để nghe từng số. Đếm số là phần dùng hằng ngày nhiều nhất!",
+          "chips": [
+            { "label": "零", "sub": "líng · 0", "audio": "零" },
+            { "label": "一", "sub": "yī · 1", "audio": "一" },
+            { "label": "二", "sub": "èr · 2", "audio": "二" },
+            { "label": "三", "sub": "sān · 3", "audio": "三" },
+            { "label": "四", "sub": "sì · 4", "audio": "四" },
+            { "label": "五", "sub": "wǔ · 5", "audio": "五" },
+            { "label": "六", "sub": "liù · 6", "audio": "六" },
+            { "label": "七", "sub": "qī · 7", "audio": "七" },
+            { "label": "八", "sub": "bā · 8", "audio": "八" },
+            { "label": "九", "sub": "jiǔ · 9", "audio": "九" },
+            { "label": "十", "sub": "shí · 10", "audio": "十" }
+          ],
+          "note": "Hán Việt: nhất, nhị, tam, tứ, ngũ, lục, thất, bát, cửu, thập — bạn đã biết sẵn rồi đó!"
+        },
+        {
+          "kind": "info",
+          "title": "Đếm đến 100",
+          "vi": "Ghép số y như cách nói \"mười một\", \"hai mươi\" của tiếng Việt:",
+          "table": {
+            "head": ["Số", "Chữ", "Pinyin", "Ghép"],
+            "rows": [
+              ["11", "十一", "shíyī", "mười + một"],
+              ["20", "二十", "èrshí", "hai + mười"],
+              ["25", "二十五", "èrshíwǔ", "hai mươi lăm"],
+              ["99", "九十九", "jiǔshíjiǔ", "chín mươi chín"],
+              ["100", "一百", "yìbǎi", "một trăm"]
+            ]
+          },
+          "chips": [
+            { "label": "十一", "sub": "11", "audio": "十一" },
+            { "label": "二十", "sub": "20", "audio": "二十" },
+            { "label": "二十五", "sub": "25", "audio": "二十五" },
+            { "label": "九十九", "sub": "99", "audio": "九十九" },
+            { "label": "一百", "sub": "100", "audio": "一百" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "二 èr và 两 liǎng — đều là \"hai\"",
+          "vi": "Đếm số dùng 二. Nói \"hai cái gì đó\" (trước lượng từ) dùng 两.",
+          "chips": [
+            { "label": "二", "sub": "số 2", "audio": "二" },
+            { "label": "两个人", "sub": "liǎng ge rén · hai người", "audio": "两个人" },
+            { "label": "十二", "sub": "shí'èr · 12", "audio": "十二" }
+          ],
+          "note": "Không nói \"二个人\" — phải là 两个人."
+        },
+        {
+          "kind": "info",
+          "title": "Chào hỏi cơ bản",
+          "vi": "Những câu bạn sẽ dùng ngay từ hôm nay:",
+          "table": {
+            "head": ["Câu", "Pinyin", "Nghĩa"],
+            "rows": [
+              ["你好！", "Nǐ hǎo!", "Xin chào!"],
+              ["您好！", "Nín hǎo!", "Xin chào! (lịch sự)"],
+              ["谢谢！", "Xièxie!", "Cảm ơn!"],
+              ["不客气。", "Bú kèqi.", "Không có gì."],
+              ["对不起。", "Duìbuqǐ.", "Xin lỗi."],
+              ["没关系。", "Méi guānxi.", "Không sao."],
+              ["再见！", "Zàijiàn!", "Tạm biệt!"]
+            ]
+          },
+          "chips": [
+            { "label": "你好", "audio": "你好" },
+            { "label": "您好", "audio": "您好" },
+            { "label": "谢谢", "audio": "谢谢" },
+            { "label": "不客气", "audio": "不客气" },
+            { "label": "对不起", "audio": "对不起" },
+            { "label": "没关系", "audio": "没关系" },
+            { "label": "再见", "audio": "再见" }
+          ],
+          "note": "再见 Hán Việt là \"tái kiến\" (gặp lại) — y như \"hẹn gặp lại\" của tiếng Việt."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "zh": "你好", "pinyin": "nǐ hǎo", "audio": "你好", "tones": [2, 3], "vi": "Xin chào", "tip": "Nhớ quy tắc 3 + 3: ní hǎo." },
+        { "kind": "speak", "id": "s2", "zh": "谢谢", "pinyin": "xièxie", "audio": "谢谢", "vi": "Cảm ơn" },
+        { "kind": "speak", "id": "s3", "zh": "不客气", "pinyin": "bú kèqi", "audio": "不客气", "tones": [2, 4, 5], "vi": "Không có gì" },
+        { "kind": "speak", "id": "s4", "zh": "对不起", "pinyin": "duìbuqǐ", "audio": "对不起", "vi": "Xin lỗi" },
+        { "kind": "speak", "id": "s5", "zh": "再见", "pinyin": "zàijiàn", "audio": "再见", "vi": "Tạm biệt" },
+        { "kind": "speak", "id": "s6", "zh": "一二三四五", "pinyin": "yī èr sān sì wǔ", "audio": "一二三四五", "vi": "1 2 3 4 5" },
+        { "kind": "speak", "id": "s7", "zh": "六七八九十", "pinyin": "liù qī bā jiǔ shí", "audio": "六七八九十", "vi": "6 7 8 9 10" }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tập",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn số đúng", "audio": "七", "options": ["1", "4", "7", "10"], "answer": 2, "explain": "七 qī = 7." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn số đúng", "audio": "四十", "options": ["4", "14", "40", "44"], "answer": 2, "explain": "四十 sìshí = 40 (bốn mươi)." },
+        { "kind": "choice", "id": "p3", "skill": "reading", "prompt": "Ai đó nói 谢谢. Bạn đáp lại thế nào?", "zh": "谢谢！", "options": ["再见", "不客气", "对不起", "你好"], "answer": 1, "explain": "谢谢 → 不客气 (không có gì)." },
+        { "kind": "choice", "id": "p4", "skill": "reading", "prompt": "\"Hai người\" nói thế nào cho đúng?", "options": ["二个人", "两个人", "二人个"], "answer": 1, "explain": "Trước lượng từ dùng 两: 两个人." },
+        { "kind": "input", "id": "p5", "skill": "writing", "mode": "hanzi", "prompt": "Dùng bộ gõ tiếng Trung, gõ chữ \"xin chào\"", "hint": "Gõ nihao rồi nhấn Space", "answers": ["你好"], "explain": "你好 nǐ hǎo." },
+        { "kind": "input", "id": "p6", "skill": "writing", "mode": "hanzi", "prompt": "Gõ chữ \"cảm ơn\"", "hint": "Gõ xiexie rồi nhấn Space", "answers": ["谢谢"], "explain": "谢谢 xièxie." },
+        { "kind": "input", "id": "p7", "skill": "writing", "mode": "pinyin", "prompt": "Gõ pinyin (kèm số thanh) của số 9", "zh": "九", "answers": ["jiu3"], "explain": "九 jiǔ." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn số đúng", "audio": "八", "options": ["1", "6", "8", "9"], "answer": 2, "explain": "八 bā = 8." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn số đúng", "audio": "十六", "options": ["16", "60", "66", "6"], "answer": 0, "explain": "十六 shíliù = 16." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn số đúng", "audio": "九十", "options": ["19", "9", "90", "99"], "answer": 2, "explain": "九十 jiǔshí = 90." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn nghĩa đúng", "audio": "对不起", "options": ["Cảm ơn", "Xin lỗi", "Tạm biệt", "Không sao"], "answer": 1, "explain": "对不起 duìbuqǐ = xin lỗi." },
+        { "kind": "choice", "id": "t5", "skill": "reading", "prompt": "Ai đó nói 对不起. Bạn đáp lại thế nào?", "zh": "对不起！", "options": ["没关系", "不客气", "你好", "谢谢"], "answer": 0, "explain": "对不起 → 没关系 (không sao)." },
+        { "kind": "choice", "id": "t6", "skill": "reading", "prompt": "Chào người lớn tuổi, lịch sự hơn nên nói:", "options": ["你好", "您好", "再见"], "answer": 1, "explain": "您 nín là \"ngài/bác\" — cách xưng lịch sự." },
+        { "kind": "choice", "id": "t7", "skill": "reading", "prompt": "Khi gõ pinyin, chữ ü gõ bằng phím nào?", "options": ["u", "v", "w", "y"], "answer": 1, "explain": "Gõ v thay cho ü: nv → 女." },
+        { "kind": "choice", "id": "t8", "skill": "reading", "prompt": "Số 100 là:", "options": ["十十", "一百", "百一", "一千"], "answer": 1, "explain": "一百 yìbǎi = 100." },
+        { "kind": "input", "id": "t9", "skill": "writing", "mode": "hanzi", "prompt": "Gõ chữ \"tạm biệt\"", "hint": "Gõ zaijian rồi nhấn Space", "answers": ["再见"], "explain": "再见 zàijiàn." },
+        { "kind": "input", "id": "t10", "skill": "writing", "mode": "pinyin", "prompt": "Gõ pinyin (kèm số thanh) của số 3", "zh": "三", "answers": ["san1"], "explain": "三 sān." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

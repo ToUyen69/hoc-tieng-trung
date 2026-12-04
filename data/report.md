@@ -1,6 +1,6 @@
 # Báo cáo dữ liệu (tạo bởi scripts/build-data.ts)
 
-Thời điểm: 2026-12-04T14:25:30.775Z · Chuẩn: đề cương HSK 2025
+Thời điểm: 2026-12-04T14:47:53.480Z · Chuẩn: đề cương HSK 2025
 
 ## Số lượng
 
@@ -12,7 +12,8 @@ Thời điểm: 2026-12-04T14:25:30.775Z · Chuẩn: đề cương HSK 2025
 
 - Chữ nhận biết: 655 / 655
 - Chữ phải viết tay: 250 / 250 (HSK 2: 100, HSK 3: 150)
-- Dữ liệu nét chữ: 655 / 655
+- Dữ liệu nét chữ: 655 / 655 (thêm 78 chữ dùng trong bài học)
+- Âm tiết pinyin có chữ để phát âm: 1099
 
 ## Độ phủ (1000 từ)
 

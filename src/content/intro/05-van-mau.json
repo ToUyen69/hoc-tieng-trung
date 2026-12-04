@@ -1,0 +1,208 @@
+{
+  "id": "nhap-mon-5",
+  "stage": 0,
+  "order": 5,
+  "title": "Bài 5: Vận mẫu — đơn, kép, -n và -ng",
+  "desc": "Phần vần: a o e i u ü, các vần ghép, và phân biệt -n với -ng.",
+  "minutes": 30,
+  "steps": [
+    {
+      "kind": "learn",
+      "title": "Phần vần",
+      "items": [
+        {
+          "kind": "info",
+          "title": "6 nguyên âm đơn",
+          "vi": "Hầu hết giống tiếng Việt, chỉ cần chú ý e và ü.",
+          "table": {
+            "head": ["Vần", "Đọc gần", "Ví dụ"],
+            "rows": [
+              ["a", "a", "dà 大"],
+              ["o", "ô (môi tròn)", "wǒ 我"],
+              ["e", "ơ kéo về ưa — KHÔNG phải \"e\"", "è 饿"],
+              ["i", "i", "yī 一"],
+              ["u", "u", "wǔ 五"],
+              ["ü", "i chu môi (bài 3)", "yú 鱼"]
+            ]
+          },
+          "chips": [
+            { "label": "è", "sub": "饿 đói", "audio": "e4" },
+            { "label": "wǒ", "sub": "我 tôi", "audio": "wo3" },
+            { "label": "yī", "sub": "一 một", "audio": "yi1" },
+            { "label": "wǔ", "sub": "五 năm", "audio": "wu3" },
+            { "label": "yú", "sub": "鱼 cá", "audio": "yu2" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Vần kép: ai · ei · ao · ou",
+          "vi": "Đọc lướt từ nguyên âm đầu sang nguyên âm sau.",
+          "table": {
+            "head": ["Vần", "Đọc gần", "Ví dụ"],
+            "rows": [
+              ["ai", "ai", "ài 爱"],
+              ["ei", "ây", "běi 北, gěi 给"],
+              ["ao", "ao", "hǎo 好"],
+              ["ou", "âu", "zǒu 走, lóu 楼"]
+            ]
+          },
+          "chips": [
+            { "label": "ài", "sub": "爱 yêu", "audio": "ai4" },
+            { "label": "běi", "sub": "北 bắc", "audio": "bei3" },
+            { "label": "hǎo", "sub": "好 tốt", "audio": "hao3" },
+            { "label": "zǒu", "sub": "走 đi", "audio": "zou3" }
+          ],
+          "note": "Lỗi hay gặp: đọc ei thành \"ê-i\". Hãy đọc như \"ây\" trong \"cây\"."
+        },
+        {
+          "kind": "info",
+          "title": "-n và -ng: đuôi mũi",
+          "vi": "-n: đầu lưỡi chạm lợi trên, kết thúc gọn. -ng: lưỡi rút về sau, âm vang trong mũi. Đây là lỗi rất phổ biến của người Việt!",
+          "table": {
+            "head": ["Vần", "Đọc gần", "Ví dụ"],
+            "rows": [
+              ["an", "an", "ān 安, fàn 饭"],
+              ["ang", "ang (miệng mở to)", "fàng 放, zhāng 张"],
+              ["en", "ân", "mén 门, ēn 恩"],
+              ["eng", "âng", "lěng 冷, mèng 梦"],
+              ["ong", "ung (tròn môi, sâu)", "dōng 东, hóng 红"]
+            ]
+          },
+          "chips": [
+            { "label": "fàn", "sub": "饭 cơm", "audio": "fan4" },
+            { "label": "fàng", "sub": "放 đặt", "audio": "fang4" },
+            { "label": "mén", "sub": "门 cửa", "audio": "men2" },
+            { "label": "mèng", "sub": "梦 mơ", "audio": "meng4" },
+            { "label": "dōng", "sub": "东 đông", "audio": "dong1" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm i-: ia ie iao iu ian in iang ing iong",
+          "vi": "Bắt đầu bằng âm \"i\" lướt nhẹ.",
+          "table": {
+            "head": ["Vần", "Đọc gần", "Ví dụ"],
+            "rows": [
+              ["ia", "ia (a rõ)", "jiā 家"],
+              ["ie", "iê", "xiè 谢"],
+              ["iao", "iao", "yào 药"],
+              ["iu (= iou)", "iêu → \"iu\" có o nhẹ", "liù 六, jiǔ 酒"],
+              ["ian", "iên — KHÔNG đọc \"ian\"!", "tiān 天, jiàn 见"],
+              ["in", "in", "xīn 心"],
+              ["iang", "iang", "yáng 阳"],
+              ["ing", "inh", "xīng 星, qǐng 请"],
+              ["iong", "i-ung", "xióng 熊"]
+            ]
+          },
+          "chips": [
+            { "label": "tiān", "sub": "天 trời", "audio": "tian1" },
+            { "label": "jiàn", "sub": "见 gặp", "audio": "jian4" },
+            { "label": "liù", "sub": "六 sáu", "audio": "liu4" },
+            { "label": "xīn", "sub": "心 tim", "audio": "xin1" },
+            { "label": "xīng", "sub": "星 sao", "audio": "xing1" },
+            { "label": "xióng", "sub": "熊 gấu", "audio": "xiong2" }
+          ],
+          "note": "ian đọc như \"iên\" — tiān nghe gần \"thiên\". Rất dễ nhớ vì 天 Hán Việt cũng là \"thiên\"!"
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm u-: ua uo uai ui uan un uang",
+          "vi": "Bắt đầu bằng âm \"u\" lướt nhẹ, môi tròn.",
+          "table": {
+            "head": ["Vần", "Đọc gần", "Ví dụ"],
+            "rows": [
+              ["ua", "oa", "huā 花"],
+              ["uo", "ua / uô", "guó 国, duō 多"],
+              ["uai", "oai", "kuài 快"],
+              ["ui (= uei)", "uây", "guì 贵, duì 对"],
+              ["uan", "oan", "huàn 换"],
+              ["un (= uen)", "uân", "lún 轮"],
+              ["uang", "oang", "chuáng 床"]
+            ]
+          },
+          "chips": [
+            { "label": "huā", "sub": "花 hoa", "audio": "hua1" },
+            { "label": "guó", "sub": "国 nước", "audio": "guo2" },
+            { "label": "kuài", "sub": "快 nhanh", "audio": "kuai4" },
+            { "label": "guì", "sub": "贵 đắt", "audio": "gui4" },
+            { "label": "huàn", "sub": "换 đổi", "audio": "huan4" },
+            { "label": "chuáng", "sub": "床 giường", "audio": "chuang2" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Nhóm ü-: üe üan ün — và vần er",
+          "vi": "Sau j q x y viết là ue, uan, un nhưng vẫn đọc ü. Vần er đọc \"ơ\" rồi cong lưỡi lên.",
+          "chips": [
+            { "label": "xué", "sub": "学 học", "audio": "xue2" },
+            { "label": "yuè", "sub": "月 tháng", "audio": "yue4" },
+            { "label": "yuǎn", "sub": "远 xa", "audio": "yuan3" },
+            { "label": "qún", "sub": "裙 váy", "audio": "qun2" },
+            { "label": "ér", "sub": "儿 con", "audio": "er2" },
+            { "label": "èr", "sub": "二 hai", "audio": "er4" }
+          ]
+        },
+        {
+          "kind": "info",
+          "title": "Quy tắc viết y và w",
+          "vi": "Khi không có phụ âm đầu, vần bắt đầu bằng i, u, ü được viết lại với y hoặc w:",
+          "table": {
+            "head": ["Vần", "Viết thành", "Ví dụ"],
+            "rows": [
+              ["i, in, ing", "yi, yin, ying", "yī 一, yīn 音"],
+              ["ia, ie, iao, iou", "ya, ye, yao, you", "yě 也, yǒu 有"],
+              ["u", "wu", "wǔ 五"],
+              ["ua, uo, uai, uei, uan, uen", "wa, wo, wai, wei, wan, wen", "wǒ 我, wèn 问"],
+              ["ü, üe, üan, ün", "yu, yue, yuan, yun", "yú 鱼, yún 云"]
+            ]
+          },
+          "note": "Viết gọn: iou → iu (liù), uei → ui (guì), uen → un (lún) khi có phụ âm đầu."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Nghe và nói theo",
+      "items": [
+        { "kind": "speak", "id": "s1", "pinyin": "è", "audio": "e4", "vi": "đói (饿)", "tip": "e đọc gần \"ơ\", không phải \"e\"." },
+        { "kind": "speak", "id": "s2", "pinyin": "běi  gěi", "audio": "bei3 gei3", "tones": [2, 3], "vi": "bắc — cho", "tip": "ei = \"ây\". Hai thanh 3 liền nhau thì âm đầu đọc thành thanh 2 (bài 6)." },
+        { "kind": "speak", "id": "s3", "pinyin": "fàn  fàng", "audio": "fan4 fang4", "tones": [4, 4], "vi": "cơm — đặt", "tip": "-n gọn, -ng vang mũi." },
+        { "kind": "speak", "id": "s4", "pinyin": "xīn  xīng", "audio": "xin1 xing1", "tones": [1, 1], "vi": "tim — sao" },
+        { "kind": "speak", "id": "s5", "pinyin": "tiān", "audio": "tian1", "vi": "trời (天)", "tip": "ian đọc như \"iên\"." },
+        { "kind": "speak", "id": "s6", "pinyin": "guó", "audio": "guo2", "vi": "nước (国)" },
+        { "kind": "speak", "id": "s7", "pinyin": "èr", "audio": "er4", "vi": "hai (二)", "tip": "\"ơ\" rồi cong lưỡi." }
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "Luyện tai",
+      "items": [
+        { "kind": "choice", "id": "p1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "fang4", "options": ["fàn", "fàng"], "answer": 1, "explain": "Đuôi -ng vang mũi → fàng (放)." },
+        { "kind": "choice", "id": "p2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "men2", "options": ["mén", "méng"], "answer": 0, "explain": "Đuôi -n gọn → mén (门 cửa)." },
+        { "kind": "choice", "id": "p3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "xing1", "options": ["xīn", "xīng"], "answer": 1, "explain": "xīng (星 sao) — đuôi -ng." },
+        { "kind": "choice", "id": "p4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "bei3", "options": ["bǎi", "běi", "bǎo"], "answer": 1, "explain": "běi (北) — ei đọc \"ây\"." },
+        { "kind": "choice", "id": "p5", "skill": "reading", "prompt": "\"ian\" trong tiān (天) đọc gần vần nào của tiếng Việt?", "options": ["an", "ian", "iên", "en"], "answer": 2, "explain": "ian đọc như \"iên\": tiān ≈ \"thiên\"." },
+        { "kind": "choice", "id": "p6", "skill": "reading", "prompt": "Cách viết đúng của \"u + an\" khi không có phụ âm đầu?", "options": ["uan", "wan", "yuan", "wuan"], "answer": 1, "explain": "u ở đầu viết thành w: wan (晚 wǎn)." },
+        { "kind": "input", "id": "p7", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "dong1", "answers": ["dong1"], "explain": "dōng (东 đông)." }
+      ]
+    },
+    {
+      "kind": "test",
+      "title": "Kiểm tra cuối bài",
+      "items": [
+        { "kind": "choice", "id": "t1", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "fan4", "options": ["fàn", "fàng"], "answer": 0, "explain": "fàn (饭 cơm) — đuôi -n." },
+        { "kind": "choice", "id": "t2", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "xin1", "options": ["xīn", "xīng"], "answer": 0, "explain": "xīn (心 tim) — đuôi -n." },
+        { "kind": "choice", "id": "t3", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "leng3", "options": ["lěn", "lěng"], "answer": 1, "explain": "lěng (冷 lạnh) — đuôi -ng." },
+        { "kind": "choice", "id": "t4", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "zou3", "options": ["zǎo", "zǒu"], "answer": 1, "explain": "zǒu (走 đi) — ou đọc \"âu\"." },
+        { "kind": "choice", "id": "t5", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "jian4", "options": ["jiàn", "jiàng", "juàn"], "answer": 0, "explain": "jiàn (见 gặp) — ian đọc \"iên\"." },
+        { "kind": "choice", "id": "t6", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "hua1", "options": ["hā", "huā", "huō"], "answer": 1, "explain": "huā (花 hoa) — ua đọc \"oa\"." },
+        { "kind": "choice", "id": "t7", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "gui4", "options": ["guì", "gèi", "guò"], "answer": 0, "explain": "guì (贵 đắt) — ui = uei." },
+        { "kind": "choice", "id": "t8", "skill": "listening", "prompt": "Nghe rồi chọn âm đúng", "audio": "er4", "options": ["è", "èr", "ài"], "answer": 1, "explain": "èr (二 hai) — có cong lưỡi." },
+        { "kind": "choice", "id": "t9", "skill": "reading", "prompt": "\"liù\" (六) là cách viết gọn của vần nào?", "options": ["l + iu", "l + iou", "l + ü", "l + io"], "answer": 1, "explain": "iou có phụ âm đầu thì viết gọn thành iu: liù." },
+        { "kind": "choice", "id": "t10", "skill": "reading", "prompt": "Chữ e trong pinyin (như è 饿) đọc gần âm nào?", "options": ["e", "ê", "ơ", "a"], "answer": 2, "explain": "e đọc gần \"ơ\" kéo về \"ưa\"." },
+        { "kind": "input", "id": "t11", "skill": "listening", "mode": "pinyin", "prompt": "Nghe rồi gõ pinyin kèm số thanh", "audio": "tian1", "answers": ["tian1"], "explain": "tiān (天 trời)." }
+      ]
+    },
+    { "kind": "summary", "title": "Tổng kết", "items": [] }
+  ]
+}

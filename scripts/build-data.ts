@@ -1,7 +1,8 @@
 // Tạo dữ liệu từ vựng, chữ Hán, nét chữ cho app.
 // Chạy: node scripts/fetch-data.ts (lần đầu) rồi node scripts/build-data.ts
 // Kết quả: public/data/*.json, public/data/strokes/*.json và báo cáo data/report.md
-import { readFile, writeFile, mkdir, rm, copyFile, access } from 'node:fs/promises'
+import { readFile, writeFile, mkdir, rm, copyFile, access, readdir } from 'node:fs/promises'
+import { pinyin as pinyinPro } from 'pinyin-pro'
 import path from 'node:path'
 import type { Char, DataIndex, HskLevel, Word } from '../src/data/types.ts'
 
@@ -308,6 +309,71 @@ await mkdir(OUT, { recursive: true })
 for (const lv of [1, 2, 3] as HskLevel[])
   await writeFile(`${OUT}/words-hsk${lv}.json`, JSON.stringify(words.filter((w) => w.level === lv)))
 await writeFile(`${OUT}/chars.json`, JSON.stringify(chars))
+
+// ---------- Âm tiết pinyin → chữ để phát âm bằng TTS (bài Nhập môn, bảng pinyin) ----------
+// Mỗi âm tiết có thanh (vd "ma3") chọn một chữ mà cách đọc mặc định đúng âm đó, ưu tiên chữ HSK và chữ thông dụng.
+const hskCharSet = new Set(recogChars.map((r) => r[0]))
+const freq = new Map<string, number>()
+for (const [simp] of cedict) if ([...simp].length > 1) for (const ch of new Set(simp)) freq.set(ch, (freq.get(ch) ?? 0) + 1)
+const normPy = (py: string) => py.toLowerCase().replace(/u:/g, 'v')
+const sylCands = new Map<string, Set<string>>()
+for (const [simp, list] of cedict) {
+  if ([...simp].length !== 1 || !/[一-鿿]/.test(simp)) continue
+  for (const e of list) {
+    if (/^[A-Z]/.test(e.py)) continue
+    const key = normPy(e.py)
+    if (!/^[a-z]+[1-4]$/.test(key)) continue
+    ;(sylCands.get(key) ?? sylCands.set(key, new Set()).get(key)!).add(simp)
+  }
+}
+const SYL_OVERRIDES = Object.fromEntries(
+  (await readFile(path.join(CURATED, 'syllable-overrides.tsv'), 'utf8'))
+    .split(/\r?\n/)
+    .filter((l) => l.trim() && !l.startsWith('#'))
+    .map((l) => l.split('\t').slice(0, 2)),
+) as Record<string, string>
+const syllables: Record<string, string> = {}
+for (const [key, set] of [...sylCands].sort()) {
+  if (SYL_OVERRIDES[key]) {
+    syllables[key] = SYL_OVERRIDES[key]
+    continue
+  }
+  let best: string | null = null
+  let bestScore = -1
+  for (const ch of set) {
+    const def = normPy(toNumbered(pinyinPro(ch, { toneType: 'symbol' }).trim()))
+    if (def !== key) continue // TTS đọc chữ đứng một mình theo âm mặc định
+    const score = (hskCharSet.has(ch) ? 1e6 : 0) + (freq.get(ch) ?? 0)
+    if (score > bestScore) [best, bestScore] = [ch, score]
+  }
+  if (best && bestScore >= 5) syllables[key] = best
+}
+await writeFile(`${OUT}/syllables.json`, JSON.stringify(syllables))
+
+// Nét chữ cho các chữ ngoài HSK dùng trong bài học (vd chữ minh họa nét cơ bản, bộ thủ)
+const contentChars = new Set<string>()
+for (const f of await readdirRec('src/content')) if (f.endsWith('.json')) for (const m of (await readFile(f, 'utf8')).matchAll(/[⺀-⿟一-鿿]/gu)) contentChars.add(m[0])
+let extraStrokes = 0
+for (const ch of contentChars) {
+  if (hskCharSet.has(ch)) continue
+  try {
+    await copyFile(path.join(STROKES_SRC, `${ch}.json`), `${OUT}/strokes/${ch.codePointAt(0)!.toString(16)}.json`)
+    extraStrokes++
+  } catch {
+    /* không có dữ liệu nét: chữ chỉ để hiển thị */
+  }
+}
+
+async function readdirRec(dir: string): Promise<string[]> {
+  const out: string[] = []
+  for (const ent of await readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, ent.name)
+    if (ent.isDirectory()) out.push(...(await readdirRec(p)))
+    else out.push(p)
+  }
+  return out
+}
+
 const index: DataIndex = {
   builtAt: new Date().toISOString(),
   standard: 'hsk-syllabus-2025',
@@ -327,7 +393,8 @@ ${([1, 2, 3] as HskLevel[]).map((lv) => `| HSK ${lv} | ${counts[lv]} | ${cumulat
 
 - Chữ nhận biết: ${chars.length} / ${EXPECTED_CHARS}
 - Chữ phải viết tay: ${writeCount} / ${EXPECTED_WRITE} (HSK 2: ${chars.filter((c) => c.writeLevel === 2).length}, HSK 3: ${chars.filter((c) => c.writeLevel === 3).length})
-- Dữ liệu nét chữ: ${chars.filter((c) => c.strokeCount > 0).length} / ${chars.length}
+- Dữ liệu nét chữ: ${chars.filter((c) => c.strokeCount > 0).length} / ${chars.length} (thêm ${extraStrokes} chữ dùng trong bài học)
+- Âm tiết pinyin có chữ để phát âm: ${Object.keys(syllables).length}
 
 ## Độ phủ (${total} từ)
 

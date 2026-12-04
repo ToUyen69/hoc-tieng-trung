@@ -2,7 +2,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 
-const LESSON = 'demo-chao-hoi'
+const LESSON = 'nhap-mon-1'
 
 async function clearAppData(page: Page) {
   await page.evaluate(
@@ -16,8 +16,8 @@ async function clearAppData(page: Page) {
 
 test('đang làm câu 5 của bước 3, đóng app, mở lại: "Học tiếp" đưa về đúng câu 5', async ({ page }) => {
   await page.goto(`./#/bai/${LESSON}/3/5`)
-  await expect(page.getByTestId('step-title')).toContainText('Bước 3/7')
-  await expect(page.getByTestId('item-counter')).toHaveText('Câu 5/7')
+  await expect(page.getByTestId('step-title')).toContainText('Bước 3/5')
+  await expect(page.getByTestId('item-counter')).toHaveText('Câu 5/8')
   await page.keyboard.press('2') // chọn đáp án bằng phím
   await expect(page.getByTestId('feedback')).toBeVisible()
 
@@ -25,8 +25,8 @@ test('đang làm câu 5 của bước 3, đóng app, mở lại: "Học tiếp" 
   await page.goto('about:blank')
   await page.goto('./')
   const card = page.getByTestId('continue-card')
-  await expect(card).toContainText('Bước 3/7 — Ngữ pháp')
-  await expect(card).toContainText('Câu 5/7')
+  await expect(card).toContainText('Bước 3/5 — Luyện tai')
+  await expect(card).toContainText('Câu 5/8')
 
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(new RegExp(`#/bai/${LESSON}/3/5$`))
@@ -58,7 +58,7 @@ test('xuất sao lưu, xóa dữ liệu, nhập lại: tiến độ trở lại 
   await expect(page.getByText('Đã khôi phục tiến độ.')).toBeVisible()
 
   await page.goto('./')
-  await expect(page.getByTestId('continue-card')).toContainText('Câu 2/7')
+  await expect(page.getByTestId('continue-card')).toContainText('Câu 2/8')
   await page.getByTestId('continue-card').click()
   await expect(page.getByTestId('feedback')).toBeVisible()
 })
@@ -74,7 +74,7 @@ test('tắt mạng rồi mở app: vẫn vào được bài học', async ({ pag
   await page.reload()
   await expect(page.getByTestId('continue-card')).toBeVisible()
   await page.goto(`./#/bai/${LESSON}/2/1`)
-  await expect(page.getByTestId('step-title')).toContainText('Từ mới')
+  await expect(page.getByTestId('step-title')).toContainText('Nghe và nói theo')
   await page.goto('./#/cai-dat')
   await expect(page.getByRole('heading', { name: 'Cài đặt' })).toBeVisible()
   await context.setOffline(false)
