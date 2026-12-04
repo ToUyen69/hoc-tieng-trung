@@ -10,8 +10,8 @@ export function Toasts() {
           key={t.id}
           type="button"
           onClick={() => dismiss(t.id)}
-          className={`pointer-events-auto rounded-xl px-4 py-2.5 text-sm font-medium shadow-lg ${
-            t.tone === 'error' ? 'bg-red-600 text-white' : t.tone === 'success' ? 'bg-emerald-600 text-white' : 'bg-stone-800 text-white'
+          className={`pointer-events-auto rounded-full px-5 py-2.5 text-sm font-semibold shadow-lg ${
+            t.tone === 'error' ? 'bg-rose-600 text-white' : t.tone === 'success' ? 'bg-gradient-to-r from-brand-500 to-lilac-500 text-white' : 'bg-stone-800 text-white'
           }`}
         >
           {t.text}

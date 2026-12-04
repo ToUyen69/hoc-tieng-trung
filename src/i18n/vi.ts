@@ -40,7 +40,7 @@ export const vi = {
     comingSoon: (milestone: number) => `Phần này sẽ có ở Mốc ${milestone}.`,
     reportError: 'Báo lỗi',
     reportPrompt: 'Bạn thấy lỗi gì ở mục này? Mô tả ngắn giúp mình nhé:',
-    reportThanks: 'Cảm ơn bạn! Báo lỗi đã được lưu lại để sửa sau.',
+    reportThanks: 'Cảm ơn bạn nhiều nha! Báo lỗi đã được lưu lại 💌',
   },
 
   install: {
@@ -55,11 +55,17 @@ export const vi = {
     reload: 'Tải lại',
     later: 'Để sau',
     note: 'Tiến độ học của bạn được giữ nguyên.',
-    offlineReady: 'App đã sẵn sàng dùng offline.',
+    offlineReady: 'App sẵn sàng học cả khi không có mạng rồi nha ✨',
   },
 
   home: {
-    greeting: (h: number) => (h < 11 ? 'Chào buổi sáng!' : h < 18 ? 'Chào buổi chiều!' : 'Chào buổi tối!'),
+    greeting: (h: number) => (h < 11 ? 'Chào buổi sáng nha 🌸' : h < 18 ? 'Chào buổi chiều nha 🌷' : 'Chào buổi tối nha 🌙'),
+    mochi: (streak: number, started: boolean) =>
+      !started
+        ? 'Mình là Mochi nè! Cùng học tiếng Trung từ chữ đầu tiên nha~'
+        : streak >= 3
+          ? `Giỏi quá! ${streak} ngày liên tiếp rồi đó 💖`
+          : 'Hôm nay học một chút thôi cũng được nè, Mochi đợi bạn 🐾',
     continueTitle: 'Học tiếp',
     continueLine: (lesson: string, step: number, total: number, stepTitle: string) =>
       `${lesson} · Bước ${step}/${total} — ${stepTitle}`,
@@ -74,7 +80,7 @@ export const vi = {
     streakValue: (n: number) => `${n} ngày`,
     goalTitle: 'Mục tiêu hôm nay',
     goalValue: (done: number, goal: number) => `${done}/${goal} phút`,
-    goalDone: 'Đã đạt mục tiêu hôm nay 🎉',
+    goalDone: 'Xong mục tiêu hôm nay rồi, yêu ghê 💕',
     backupReminder: 'Đã hơn 7 ngày bạn chưa sao lưu tiến độ.',
     backupNow: 'Sao lưu ngay',
     lastUpdated: (when: string) => `Lần cuối: ${when}`,
@@ -99,8 +105,8 @@ export const vi = {
     itemOf: (n: number, total: number) => `Câu ${n}/${total}`,
     exit: 'Thoát bài',
     check: 'Kiểm tra',
-    correct: 'Chính xác!',
-    wrong: 'Chưa đúng.',
+    correct: 'Đúng rồi nè! 🎀',
+    wrong: 'Hơi tiếc xíu~ thử nhớ lại nha',
     answerIs: 'Đáp án đúng:',
     nextItem: 'Câu tiếp',
     nextStep: 'Sang bước tiếp',
@@ -109,7 +115,7 @@ export const vi = {
     notFound: 'Không tìm thấy bài học này.',
     summaryTitle: 'Tổng kết bài học',
     summaryScore: (c: number, t: number) => `Kiểm tra cuối bài: ${c}/${t} câu đúng`,
-    summaryMastered: 'Bạn đã thành thạo bài này!',
+    summaryMastered: 'Bạn thành thạo bài này rồi, Mochi tự hào lắm! 💖',
     summaryReview: 'Chưa đạt 80% — bài được đưa vào danh sách cần ôn. Bạn vẫn học tiếp được.',
     summaryXp: (xp: number) => `+${xp} XP`,
     summaryWrong: (n: number) => `${n} câu sai đã được ghi lại để ôn.`,

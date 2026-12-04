@@ -142,7 +142,7 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
         ) : null}
       </section>
 
-      <footer className="sticky bottom-0 mt-6 flex items-center justify-between gap-3 border-t border-stone-200 bg-[var(--color-paper)] py-4 dark:border-stone-800 dark:bg-[#171412]">
+      <footer className="sticky bottom-0 mt-6 flex items-center justify-between gap-3 border-t-2 border-brand-100 bg-[var(--color-paper)] py-4 dark:border-stone-800 dark:bg-[#1e141b]">
         <button type="button" className="btn-secondary" onClick={goPrev} disabled={stepIndex === 0 && itemIndex === 0}>
           <ArrowLeft size={18} aria-hidden /> {vi.common.prev}
         </button>
@@ -159,12 +159,12 @@ function LessonRunner({ lesson, stepIndex, itemIndex }: { lesson: Lesson; stepIn
 
 function StepBar({ lesson, stepIndex }: { lesson: Lesson; stepIndex: number }) {
   return (
-    <div className="mt-1 flex gap-1" aria-hidden>
+    <div className="mt-1.5 flex gap-1.5" aria-hidden>
       {lesson.steps.map((st, idx) => (
         <div
           key={idx}
           title={st.title}
-          className={`h-1.5 flex-1 rounded-full ${idx < stepIndex ? 'bg-brand-700' : idx === stepIndex ? 'bg-brand-500' : 'bg-stone-200 dark:bg-stone-700'}`}
+          className={`h-2 flex-1 rounded-full ${idx < stepIndex ? 'bg-brand-400' : idx === stepIndex ? 'bg-gradient-to-r from-brand-400 to-lilac-400' : 'bg-brand-100 dark:bg-stone-700'}`}
         />
       ))}
     </div>

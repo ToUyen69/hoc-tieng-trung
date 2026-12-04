@@ -25,8 +25,8 @@ export default defineConfig({
         scope: './',
         display: 'standalone',
         orientation: 'any',
-        theme_color: '#b91c1c',
-        background_color: '#fffaf5',
+        theme_color: '#f978ad',
+        background_color: '#fff6fa',
         categories: ['education'],
         icons: [
           { src: 'pwa-64x64.png', sizes: '64x64', type: 'image/png' },

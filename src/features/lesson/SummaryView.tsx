@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Award, RotateCcw } from 'lucide-react'
+import { RotateCcw } from 'lucide-react'
+import { Mochi } from '../common/Mochi'
 import type { Lesson } from '../../content/types'
 import type { LessonProgress } from '../../db/types'
 import { completeLesson, lessonPath, MASTERY_THRESHOLD, restartLesson } from '../../db/progress'
@@ -26,22 +27,22 @@ export function SummaryView({ lesson, progress }: { lesson: Lesson; progress: Le
   const mastered = score >= MASTERY_THRESHOLD
   return (
     <div className="card text-center">
-      <Award className={`mx-auto ${mastered ? 'text-amber-500' : 'text-stone-400'}`} size={56} aria-hidden />
+      <Mochi size={110} mood={mastered ? 'cheer' : 'think'} className="animate-float mx-auto" />
       <h2 className="mt-3 text-2xl font-bold">{vi.lesson.summaryTitle}</h2>
       <p className="mt-4 text-lg" data-testid="summary-score">
         {vi.lesson.summaryScore(correct, total)}
       </p>
-      <p className={`mt-2 ${mastered ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}>
+      <p className={`mt-2 ${mastered ? 'text-brand-700 dark:text-brand-300' : 'text-lilac-700 dark:text-lilac-200'}`}>
         {mastered ? vi.lesson.summaryMastered : vi.lesson.summaryReview}
       </p>
       <div className="mt-6 grid grid-cols-3 gap-3 text-sm">
-        <div className="rounded-xl bg-stone-100 p-3 dark:bg-stone-800">
+        <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
           <div className="text-2xl font-bold">{newWords}</div>từ mới
         </div>
-        <div className="rounded-xl bg-stone-100 p-3 dark:bg-stone-800">
+        <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
           <div className="text-2xl font-bold">{vi.lesson.summaryXp(xp)}</div>điểm XP
         </div>
-        <div className="rounded-xl bg-stone-100 p-3 dark:bg-stone-800">
+        <div className="rounded-2xl bg-brand-50 p-3 dark:bg-stone-800">
           <div className="text-2xl font-bold">{wrong}</div>câu sai
         </div>
       </div>

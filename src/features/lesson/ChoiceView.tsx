@@ -51,13 +51,13 @@ export function ChoiceView({
               disabled={!!answer}
               onClick={() => onChoose(idx)}
               data-testid={`option-${idx + 1}`}
-              className={`flex items-center gap-3 rounded-xl border-2 px-4 py-3 text-left transition-colors ${
+              className={`flex items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-all active:scale-[0.98] ${
                 state === 'idle'
-                  ? 'border-stone-200 hover:border-brand-500 hover:bg-brand-50 dark:border-stone-700 dark:hover:bg-stone-800'
+                  ? 'border-brand-100 bg-white hover:border-brand-300 hover:bg-brand-50 dark:border-stone-700 dark:bg-stone-900 dark:hover:bg-stone-800'
                   : state === 'right'
-                    ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40'
+                    ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-950/40'
                     : state === 'wrong'
-                      ? 'border-red-500 bg-red-50 dark:bg-red-950/40'
+                      ? 'border-rose-400 bg-rose-50 dark:bg-rose-950/40'
                       : 'border-stone-200 opacity-60 dark:border-stone-700'
               }`}
             >
@@ -70,12 +70,12 @@ export function ChoiceView({
 
       {answer && (
         <div
-          className={`mt-5 flex gap-3 rounded-xl p-4 ${answer.correct ? 'bg-emerald-50 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200' : 'bg-red-50 text-red-900 dark:bg-red-950/40 dark:text-red-200'}`}
+          className={`mt-5 flex gap-3 rounded-2xl p-4 ${answer.correct ? 'bg-emerald-50 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200' : 'bg-rose-50 text-rose-900 dark:bg-rose-950/40 dark:text-rose-200'}`}
           data-testid="feedback"
         >
           {answer.correct ? <CheckCircle2 aria-hidden /> : <XCircle aria-hidden />}
           <div>
-            <div className="font-semibold">{answer.correct ? vi.lesson.correct : vi.lesson.wrong}</div>
+            <div className="font-display text-base font-bold">{answer.correct ? vi.lesson.correct : vi.lesson.wrong}</div>
             {!answer.correct && (
               <div className="mt-1">
                 {vi.lesson.answerIs} <span className="font-han">{item.options[item.answer]}</span>

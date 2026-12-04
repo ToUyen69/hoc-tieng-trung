@@ -8,7 +8,7 @@ export function useApplyTheme() {
     const apply = () => {
       const dark = theme === 'dark' || (theme === 'system' && mq.matches)
       document.documentElement.classList.toggle('dark', dark)
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#171412' : '#b91c1c')
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1e141b' : '#f978ad')
     }
     apply()
     mq.addEventListener('change', apply)

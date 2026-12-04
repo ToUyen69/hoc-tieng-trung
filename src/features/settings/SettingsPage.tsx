@@ -141,14 +141,14 @@ function Toggle({ label, checked, onChange }: { label: string; checked: boolean;
     <label className="flex cursor-pointer items-center justify-between gap-3">
       <span className="text-sm font-medium">{label}</span>
       <input type="checkbox" className="peer sr-only" checked={checked} onChange={(e) => onChange(e.target.checked)} />
-      <span className="relative h-6 w-11 rounded-full bg-stone-300 transition-colors peer-checked:bg-brand-700 peer-focus-visible:outline-3 peer-focus-visible:outline-brand-500 after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-transform peer-checked:after:translate-x-5 dark:bg-stone-600" />
+      <span className="relative h-6 w-11 rounded-full bg-stone-300 transition-colors peer-checked:bg-brand-500 peer-focus-visible:outline-3 peer-focus-visible:outline-brand-500 after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-transform peer-checked:after:translate-x-5 dark:bg-stone-600" />
     </label>
   )
 }
 
 function Segmented<T extends string>({ value, options, onChange }: { value: T; options: [T, string][]; onChange: (v: T) => void }) {
   return (
-    <div className="inline-flex rounded-xl border border-stone-300 p-0.5 dark:border-stone-600" role="radiogroup">
+    <div className="inline-flex rounded-full border-2 border-brand-100 p-0.5 dark:border-stone-600" role="radiogroup">
       {options.map(([k, label]) => (
         <button
           key={k}
@@ -156,7 +156,7 @@ function Segmented<T extends string>({ value, options, onChange }: { value: T; o
           role="radio"
           aria-checked={value === k}
           onClick={() => onChange(k)}
-          className={`rounded-lg px-3 py-1 text-sm ${value === k ? 'bg-brand-700 text-white' : 'text-stone-600 dark:text-stone-300'}`}
+          className={`rounded-full px-3 py-1 text-sm ${value === k ? 'bg-brand-500 font-semibold text-white' : 'text-stone-600 dark:text-stone-300'}`}
         >
           {label}
         </button>

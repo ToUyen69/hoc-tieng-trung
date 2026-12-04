@@ -29,10 +29,10 @@ export function RoadmapPage() {
                     const Icon = status === 'mastered' ? Star : status === 'done' ? CheckCircle2 : status === 'inProgress' ? CircleDot : Circle
                     return (
                       <li key={l.id} className="flex items-center gap-3 py-3">
-                        <Icon size={20} className={status === 'notStarted' ? 'text-stone-300' : 'text-brand-700'} aria-hidden />
+                        <Icon size={20} className={status === 'notStarted' ? 'text-brand-200' : 'text-brand-500'} aria-hidden />
                         <div className="flex-1">
                           <div className="font-medium">
-                            {l.title} {l.demo && <span className="ml-1 rounded-md bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800">{vi.roadmap.demoTag}</span>}
+                            {l.title} {l.demo && <span className="ml-1 rounded-full bg-lilac-100 px-2 py-0.5 text-xs font-semibold text-lilac-700">{vi.roadmap.demoTag}</span>}
                           </div>
                           <div className="text-xs text-stone-500">
                             {vi.roadmap.status[status]}

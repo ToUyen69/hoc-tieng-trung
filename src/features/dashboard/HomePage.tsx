@@ -11,6 +11,7 @@ import { useSettings } from '../../lib/settings'
 import { DAY, formatDateTimeVi } from '../../lib/date'
 import { downloadBackup } from '../../lib/backupActions'
 import { InstallButton } from '../install/InstallButton'
+import { MochiSays } from '../common/Mochi'
 import { anyModalOpen, isTypingTarget } from '../layout/useGlobalShortcuts'
 import { useUi } from '../../store/ui'
 
@@ -44,7 +45,9 @@ export function HomePage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold sm:text-3xl">{vi.home.greeting(new Date().getHours())}</h1>
-          <p className="mt-1 text-stone-600 dark:text-stone-400">{vi.app.tagline}</p>
+          <div className="mt-3">
+            <MochiSays mood={stats?.streak.studiedToday ? 'cheer' : 'happy'}>{vi.home.mochi(stats?.streak.current ?? 0, !!position)}</MochiSays>
+          </div>
         </div>
         <InstallButton />
       </div>
@@ -55,29 +58,32 @@ export function HomePage() {
         <Link
           to={target}
           data-testid="continue-card"
-          className="group card relative overflow-hidden border-brand-200 bg-gradient-to-br from-brand-700 to-brand-800 text-white lg:col-span-2 dark:border-brand-800 dark:from-brand-800 dark:to-stone-900"
+          className="group card relative overflow-hidden border-transparent bg-gradient-to-br from-brand-500 via-brand-500 to-lilac-500 text-white transition-transform hover:-translate-y-0.5 lg:col-span-2 dark:from-brand-700 dark:to-lilac-700"
         >
-          <div className="text-sm font-medium text-brand-100">{position ? vi.home.continueTitle : vi.home.startTitle}</div>
+          <div className="text-sm font-semibold text-white/90">{position ? vi.home.continueTitle : vi.home.startTitle}</div>
           <div className="mt-2 text-xl font-bold sm:text-2xl">
             {position
               ? vi.home.continueLine(position.lessonTitle, position.stepIndex + 1, position.stepCount, position.stepTitle)
               : vi.home.startLine}
           </div>
           {position && position.itemCount > 0 && (
-            <div className="mt-1 text-brand-100">{vi.home.continueItem(position.itemIndex + 1, position.itemCount)}</div>
+            <div className="mt-1 font-medium text-white/90">{vi.home.continueItem(position.itemIndex + 1, position.itemCount)}</div>
           )}
-          <div className="mt-6 flex items-center justify-between text-sm text-brand-100">
+          <div className="mt-6 flex items-center justify-between text-sm text-white/90">
             <span className="hidden sm:inline">
               <span className="kbd border-white/30 bg-white/10 text-white">Enter</span> {vi.home.continueHintKey}
             </span>
             <ArrowRight className="ml-auto transition-transform group-hover:translate-x-1" aria-hidden />
           </div>
-          <span className="font-han pointer-events-none absolute -right-4 -top-6 select-none text-[120px] leading-none text-white/10" aria-hidden>
+          <span className="font-han pointer-events-none absolute -right-3 -top-5 select-none text-[120px] leading-none text-white/15" aria-hidden>
             学
+          </span>
+          <span className="pointer-events-none absolute bottom-3 right-14 select-none text-2xl opacity-80" aria-hidden>
+            ✿
           </span>
         </Link>
 
-        <Link to="/on-tap" className="card hover:border-brand-200">
+        <Link to="/on-tap" className="card transition-transform hover:-translate-y-0.5 hover:border-brand-200">
           <div className="flex items-center gap-2 text-sm font-medium text-stone-500">
             <RefreshCw size={16} aria-hidden /> {vi.home.reviewTitle}
           </div>
@@ -89,7 +95,7 @@ export function HomePage() {
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="card">
           <div className="flex items-center gap-2 text-sm font-medium text-stone-500">
-            <Flame size={16} className="text-orange-500" aria-hidden /> {vi.home.streakTitle}
+            <Flame size={16} className="text-brand-500" aria-hidden /> {vi.home.streakTitle}
           </div>
           <div className="mt-2 text-2xl font-bold" data-testid="streak">
             {vi.home.streakValue(stats?.streak.current ?? 0)}
@@ -97,13 +103,13 @@ export function HomePage() {
         </div>
         <div className="card">
           <div className="flex items-center gap-2 text-sm font-medium text-stone-500">
-            <Target size={16} className="text-emerald-600" aria-hidden /> {vi.home.goalTitle}
+            <Target size={16} className="text-lilac-500" aria-hidden /> {vi.home.goalTitle}
           </div>
           <div className="mt-2 text-2xl font-bold">{vi.home.goalValue(todayMin, goal)}</div>
-          <div className="mt-3 h-2 overflow-hidden rounded-full bg-stone-200 dark:bg-stone-700" role="progressbar" aria-valuenow={goalPct} aria-valuemin={0} aria-valuemax={100}>
-            <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${goalPct}%` }} />
+          <div className="mt-3 h-3 overflow-hidden rounded-full bg-brand-100 dark:bg-stone-700" role="progressbar" aria-valuenow={goalPct} aria-valuemin={0} aria-valuemax={100}>
+            <div className="h-full rounded-full bg-gradient-to-r from-brand-400 to-lilac-400 transition-all" style={{ width: `${goalPct}%` }} />
           </div>
-          {goalPct >= 100 && <div className="mt-2 text-sm text-emerald-700 dark:text-emerald-400">{vi.home.goalDone}</div>}
+          {goalPct >= 100 && <div className="mt-2 text-sm font-medium text-brand-700 dark:text-brand-300">{vi.home.goalDone}</div>}
         </div>
       </div>
 
