@@ -10,6 +10,8 @@ import { SearchModal } from './SearchModal'
 import { Toasts } from './Toasts'
 import { useGlobalShortcuts } from './useGlobalShortcuts'
 import { useApplyTheme } from './useApplyTheme'
+import { useBadgeWatcher } from '../../lib/badges'
+import { useReminder } from '../../lib/reminder'
 
 const linkBase = 'flex items-center gap-3 rounded-full px-4 py-2 text-sm font-medium transition-colors'
 const linkClass = ({ isActive }: { isActive: boolean }) =>
@@ -22,6 +24,8 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
 export function AppLayout() {
   useGlobalShortcuts()
   useApplyTheme()
+  useBadgeWatcher()
+  useReminder()
   const location = useLocation()
   const inLesson = location.pathname.startsWith('/bai/')
 

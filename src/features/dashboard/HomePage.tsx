@@ -15,6 +15,7 @@ import { InstallButton } from '../install/InstallButton'
 import { MochiSays } from '../common/Mochi'
 import { anyModalOpen, isTypingTarget } from '../layout/useGlobalShortcuts'
 import { useUi } from '../../store/ui'
+import { earnedBadges, useBadgeContext } from '../../lib/badges'
 
 export function HomePage() {
   const navigate = useNavigate()
@@ -106,6 +107,12 @@ export function HomePage() {
           <div className="mt-2 text-2xl font-bold" data-testid="streak">
             {vi.home.streakValue(stats?.streak.current ?? 0)}
           </div>
+          {stats && (
+            <Link to="/tien-do" className="mt-2 block text-xs text-stone-500 hover:underline">
+              {stats.streak.freezePending ? vi.progress.freezePending : stats.streak.freezeAvailable ? vi.progress.freezeAvailable : vi.progress.freezeUsed}
+            </Link>
+          )}
+          <HomeBadges />
         </div>
         <div className="card">
           <div className="flex items-center gap-2 text-sm font-medium text-stone-500">
@@ -121,6 +128,22 @@ export function HomePage() {
 
       {position && <p className="text-xs text-stone-400">{vi.home.lastUpdated(formatDateTimeVi(position.updatedAt))}</p>}
     </div>
+  )
+}
+
+function HomeBadges() {
+  const ctx = useBadgeContext()
+  if (!ctx) return null
+  const earned = earnedBadges(ctx)
+  if (!earned.length) return null
+  return (
+    <Link to="/tien-do" className="mt-2 flex flex-wrap items-center gap-1 text-lg" title={vi.progress.badgesTitle} data-testid="home-badges">
+      {earned.map((b) => (
+        <span key={b.id} title={b.title}>
+          {b.icon}
+        </span>
+      ))}
+    </Link>
   )
 }
 

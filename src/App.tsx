@@ -23,8 +23,8 @@ import { SettingsPage } from './features/settings/SettingsPage'
 import { InstallGuidePage } from './features/install/InstallGuidePage'
 import { AboutPage } from './features/about/AboutPage'
 import { ProgressPage } from './features/progress/ProgressPage'
-import { ComingSoon } from './features/common/ComingSoon'
-import { vi } from './i18n/vi'
+import { ExamListPage } from './features/exam/ExamListPage'
+import { ExamPage } from './features/exam/ExamPage'
 import { getPosition, lessonPath } from './db/progress'
 import { FIRST_LESSON_ID, getLessonMeta } from './content'
 
@@ -53,7 +53,8 @@ export default function App() {
           <Route path="tu/:id" element={<WordDetailPage />} />
           <Route path="chu/:char" element={<CharDetailPage />} />
           <Route path="so-tay" element={<NotebookPage />} />
-          <Route path="thi-thu" element={<ComingSoon title={vi.nav.mockTest} desc={vi.placeholder.mockTest} milestone={9} />} />
+          <Route path="thi-thu" element={<ExamListPage />} />
+          <Route path="thi-thu/:id" element={<ExamPage />} />
           <Route path="tien-do" element={<ProgressPage />} />
           <Route path="cai-dat" element={<SettingsPage />} />
           <Route path="huong-dan-cai" element={<InstallGuidePage />} />

@@ -8,6 +8,7 @@ import { PageHeader } from '../common/PageHeader'
 import { InstallButton } from '../install/InstallButton'
 import { StorageSection } from './StorageSection'
 import { BackupSection } from './BackupSection'
+import { ReminderSection } from './ReminderSection'
 
 export function SettingsPage() {
   const s = useSettings()
@@ -53,6 +54,8 @@ export function SettingsPage() {
             <NumberInput value={s.newWordsPerDay} min={0} max={50} onChange={(v) => set({ newWordsPerDay: v })} />
           </Row>
         </Section>
+
+        <ReminderSection />
 
         <StorageSection />
         <BackupSection />
@@ -139,7 +142,7 @@ export function Row({ label, children }: { label: string; children: ReactNode })
   )
 }
 
-function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
+export function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
     <label className="flex cursor-pointer items-center justify-between gap-3">
       <span className="text-sm font-medium">{label}</span>
