@@ -209,3 +209,27 @@ export interface Lesson {
 
 /** Thông tin tóm tắt để hiện lộ trình mà không cần tải cả bài */
 export type LessonMeta = Pick<Lesson, 'id' | 'stage' | 'order' | 'title' | 'desc' | 'minutes' | 'words' | 'grammar'>
+
+/** Truyện đọc phân cấp (scripts/build-stories.ts tạo ra public/data/stories-hsk{n}.json) */
+export interface StoryQuestion {
+  zh: string
+  pinyin: string
+  vi: string
+  options: string[]
+  answer: number
+}
+
+export interface Story {
+  id: string
+  level: number
+  no: number
+  emoji: string
+  title: string
+  titleVi: string
+  titleSentence: Sentence
+  paragraphs: Sentence[][]
+  questions: StoryQuestion[]
+  charCount: number
+  afterLesson: number | null
+  aiWritten: true
+}

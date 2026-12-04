@@ -11,6 +11,10 @@ import { NotebookPage } from './features/notebook/NotebookPage'
 import { PracticeHub } from './features/practice/PracticeHub'
 import { WritingPage } from './features/practice/writing/WritingPage'
 import { SpeakingPage } from './features/practice/speaking/SpeakingPage'
+import { ListeningPage } from './features/practice/listening/ListeningPage'
+import { ReadingPage } from './features/practice/reading/ReadingPage'
+import { StoryListPage } from './features/stories/StoryListPage'
+import { StoryPage } from './features/stories/StoryPage'
 import { AppLayout } from './features/layout/AppLayout'
 import { HomePage } from './features/dashboard/HomePage'
 import { RoadmapPage } from './features/roadmap/RoadmapPage'
@@ -38,9 +42,10 @@ export default function App() {
           <Route path="luyen" element={<PracticeHub />} />
           <Route path="luyen/viet" element={<WritingPage />} />
           <Route path="luyen/noi" element={<SpeakingPage />} />
-          <Route path="luyen/nghe" element={<ComingSoon title={vi.practice.skills.listening.name} desc={vi.practice.skills.listening.desc} milestone={7} />} />
-          <Route path="luyen/doc" element={<ComingSoon title={vi.practice.skills.reading.name} desc={vi.practice.skills.reading.desc} milestone={7} />} />
-          <Route path="truyen" element={<ComingSoon title={vi.nav.stories} desc={vi.placeholder.stories} milestone={7} />} />
+          <Route path="luyen/nghe" element={<ListeningPage />} />
+          <Route path="luyen/doc" element={<ReadingPage />} />
+          <Route path="truyen" element={<StoryListPage />} />
+          <Route path="truyen/:id" element={<StoryPage />} />
           <Route path="ngu-phap" element={<GrammarListPage />} />
           <Route path="ngu-phap/:id" element={<GrammarDetailPage />} />
           <Route path="tu-vung" element={<WordListPage />} />

@@ -13,9 +13,10 @@
     "typecheck": "tsc -b",
     "icons": "pwa-assets-generator",
     "data:fetch": "node scripts/fetch-data.ts",
-    "data:build": "node scripts/build-data.ts && node scripts/build-lessons.ts && node scripts/build-font.ts",
+    "data:build": "node scripts/build-data.ts && node scripts/build-lessons.ts && node scripts/build-stories.ts && node scripts/build-font.ts",
     "lessons:build": "node scripts/build-lessons.ts",
-    "validate-content": "node scripts/validate-content.ts"
+    "validate-content": "node scripts/validate-content.ts",
+    "stories:build": "node scripts/build-stories.ts"
   },
   "dependencies": {
     "@fontsource/quicksand": "^5.3.0",

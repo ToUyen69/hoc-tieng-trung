@@ -1,0 +1,184 @@
+# Truyện đọc HSK 1 — nội dung do AI soạn, chỉ dùng từ HSK 1 (và vài tên riêng cho phép).
+# @số emoji 中文标题 | Tiêu đề tiếng Việt
+# Mỗi dòng: câu tiếng Trung | bản dịch. Dòng trống = sang đoạn mới.
+# Q câu hỏi | dịch câu hỏi | đáp án đúng | phương án sai...
+
+@01 🏠 我的家 | Gia đình mình
+我叫阿兰。 | Mình tên là Lan.
+我是越南人，我家在河内。 | Mình là người Việt Nam, nhà mình ở Hà Nội.
+我家有五口人：爸爸、妈妈、哥哥、妹妹和我。 | Nhà mình có năm người: bố, mẹ, anh trai, em gái và mình.
+
+爸爸是医生，他在医院工作。 | Bố là bác sĩ, bố làm việc ở bệnh viện.
+妈妈是老师，她在一个中学工作。 | Mẹ là giáo viên, mẹ làm việc ở một trường trung học.
+哥哥是大学生，他非常喜欢电脑。 | Anh trai là sinh viên, anh ấy rất thích máy tính.
+妹妹今年八岁，她是小学生。 | Em gái năm nay tám tuổi, em là học sinh tiểu học.
+我爱我的家人。 | Mình yêu gia đình mình.
+Q 阿兰家有几口人？ | Nhà Lan có mấy người? | 五口 | 四口 | 三口 | 六口
+Q 爸爸在哪儿工作？ | Bố làm việc ở đâu? | 医院 | 学校 | 公司 | 商店
+
+@02 ⏰ 小明的一天 | Một ngày của Minh
+小明是中学生。 | Minh là học sinh trung học.
+他早上六点半起床，七点吃早饭。 | Sáng cậu ấy dậy lúc sáu rưỡi, bảy giờ ăn sáng.
+他喜欢吃包子，也喜欢喝牛奶。 | Cậu ấy thích ăn bánh bao, cũng thích uống sữa.
+
+上午他在学校上课。 | Buổi sáng cậu ấy học ở trường.
+中午他和同学在学校吃午饭。 | Buổi trưa cậu ấy ăn trưa ở trường với các bạn.
+下午五点下课，他坐车回家。 | Năm giờ chiều tan học, cậu ấy đi xe về nhà.
+晚上他看一点儿书，十点睡觉。 | Buổi tối cậu ấy đọc sách một chút, mười giờ đi ngủ.
+Q 小明几点起床？ | Minh dậy lúc mấy giờ? | 六点半 | 七点 | 五点 | 十点
+Q 小明早上喜欢吃什么？ | Buổi sáng Minh thích ăn gì? | 包子 | 米饭 | 面条儿 | 饺子
+
+@03 🍎 买水果 | Đi mua hoa quả
+今天是星期六，妈妈和我去商店买水果。 | Hôm nay là thứ Bảy, mẹ và mình đi cửa hàng mua hoa quả.
+商店里的苹果很漂亮。 | Táo trong cửa hàng rất đẹp.
+我问：“请问，苹果多少钱？” | Mình hỏi: “Cho hỏi, táo bao nhiêu tiền ạ?”
+“一块五一个。” | “Một tệ rưỡi một quả.”
+
+妈妈说：“太贵了！那个商店的苹果便宜一点儿。” | Mẹ nói: “Đắt quá! Táo ở cửa hàng kia rẻ hơn một chút.”
+我们没有买，我们去了那个商店。 | Hai mẹ con không mua, mà đi sang cửa hàng kia.
+那个商店的苹果真便宜，我们买了十个。 | Táo ở cửa hàng đó rẻ thật, hai mẹ con mua mười quả.
+Q 她们去商店买什么？ | Hai mẹ con đi cửa hàng mua gì? | 苹果 | 衣服 | 包子 | 茶
+Q 她们买了几个苹果？ | Hai mẹ con mua mấy quả táo? | 十个 | 五个 | 一个 | 两个
+
+@04 🐱 我的小猫 | Chú mèo nhỏ của mình
+我家有一只猫。 | Nhà mình có một con mèo.
+它很小，也很漂亮，我们都叫它“小猫”。 | Nó nhỏ xíu, lại rất xinh, cả nhà đều gọi nó là “Mèo con”.
+
+小猫喜欢睡觉。 | Mèo con thích ngủ.
+白天它在椅子上睡，晚上它在我的房间里睡。 | Ban ngày nó ngủ trên ghế, buổi tối nó ngủ trong phòng mình.
+它喜欢喝牛奶。 | Nó thích uống sữa.
+我下课回家的时候，小猫很高兴。 | Lúc mình tan học về nhà, mèo con vui lắm.
+我非常爱它。 | Mình rất yêu nó.
+Q 小猫白天在哪儿睡觉？ | Ban ngày mèo con ngủ ở đâu? | 椅子上 | 桌子上 | 房间里 | 学校里
+Q 小猫喜欢喝什么？ | Mèo con thích uống gì? | 牛奶 | 茶 | 水
+
+@05 🌧️ 下雨了 | Trời mưa rồi
+昨天下午，天气很冷，下雨了。 | Chiều hôm qua trời rất lạnh, lại mưa.
+小明在学校，他不能回家。 | Minh đang ở trường, không về nhà được.
+他给妈妈打电话：“喂，妈妈，下雨了，我在学校。” | Cậu ấy gọi điện cho mẹ: “Alô, mẹ ơi, trời mưa rồi, con đang ở trường.”
+妈妈说：“没关系，我开车去学校。” | Mẹ nói: “Không sao, mẹ lái xe đến trường.”
+
+二十分钟后，妈妈到了。 | Hai mươi phút sau, mẹ đến.
+小明说：“谢谢妈妈！” | Minh nói: “Con cảm ơn mẹ!”
+妈妈说：“不客气，我们回家吧。” | Mẹ nói: “Không có gì, mình về nhà thôi.”
+Q 昨天下午天气怎么样？ | Chiều hôm qua thời tiết thế nào? | 下雨了 | 很热 | 下雪了 | 很好
+Q 妈妈怎么去学校？ | Mẹ đến trường bằng cách nào? | 开车 | 坐飞机 | 坐火车 | 坐出租车
+
+@06 🥟 在饭店 | Ở nhà hàng
+晚上，李先生和他的女朋友去饭店吃饭。 | Buổi tối, anh Lý cùng bạn gái đi ăn ở nhà hàng.
+女朋友问：“你想吃什么？” | Bạn gái hỏi: “Anh muốn ăn gì?”
+李先生说：“我想吃饺子，你呢？” | Anh Lý nói: “Anh muốn ăn sủi cảo, còn em?”
+“我想吃面条儿，也想喝茶。” | “Em muốn ăn mì, cũng muốn uống trà.”
+
+他们要了饺子、面条儿和两杯茶。 | Hai người gọi sủi cảo, mì và hai cốc trà.
+饺子非常好吃，面条儿也很好吃。 | Sủi cảo rất ngon, mì cũng ngon.
+他们今天很高兴。 | Hôm nay hai người rất vui.
+Q 李先生想吃什么？ | Anh Lý muốn ăn gì? | 饺子 | 面条儿 | 米饭 | 包子
+Q 他们要了几杯茶？ | Hai người gọi mấy cốc trà? | 两杯 | 一杯 | 三杯 | 四杯
+
+@07 ✈️ 阿兰去北京 | Lan đi Bắc Kinh
+去年七月，阿兰去了北京。 | Tháng Bảy năm ngoái, Lan đi Bắc Kinh.
+她是坐飞机去的。 | Bạn ấy đi bằng máy bay.
+北京非常大，人也很多。 | Bắc Kinh rất rộng, người cũng rất đông.
+那几天天气很热。 | Mấy hôm đó trời rất nóng.
+
+阿兰在北京认识了几个中国朋友。 | Ở Bắc Kinh, Lan quen mấy người bạn Trung Quốc.
+她和朋友们去看了电影，也去吃了北京的饺子。 | Bạn ấy cùng các bạn đi xem phim, còn đi ăn sủi cảo Bắc Kinh.
+阿兰觉得北京很好玩儿，她明年还想去。 | Lan thấy Bắc Kinh rất vui, sang năm bạn ấy còn muốn đi nữa.
+Q 阿兰是怎么去北京的？ | Lan đến Bắc Kinh bằng cách nào? | 坐飞机 | 坐火车 | 开车 | 坐出租车
+Q 那几天北京天气怎么样？ | Mấy hôm đó thời tiết Bắc Kinh thế nào? | 很热 | 很冷 | 下雪了 | 下雨了
+
+@08 👋 新同学 | Bạn học mới
+今天学校来了一个新同学。 | Hôm nay trường có một bạn học mới.
+老师说：“这是我们的新同学，她叫阿兰，她是越南人。” | Cô giáo nói: “Đây là bạn học mới của chúng ta, bạn ấy tên là Lan, là người Việt Nam.”
+阿兰说：“大家好！认识你们很高兴。” | Lan nói: “Chào cả lớp! Rất vui được làm quen với các bạn.”
+
+下课的时候，小明问她：“你会说汉语吗？” | Giờ ra chơi, Minh hỏi bạn ấy: “Cậu biết nói tiếng Trung không?”
+阿兰说：“我会说一点儿，我在河内学习了一年汉语。” | Lan nói: “Mình nói được một chút, mình đã học tiếng Trung một năm ở Hà Nội.”
+小明说：“你的汉语真好！” | Minh nói: “Tiếng Trung của cậu giỏi thật!”
+阿兰说：“谢谢！” | Lan nói: “Cảm ơn cậu!”
+Q 新同学是哪国人？ | Bạn học mới là người nước nào? | 越南人 | 中国人
+Q 阿兰在河内学习了几年汉语？ | Lan đã học tiếng Trung ở Hà Nội mấy năm? | 一年 | 两年 | 三年 | 半年
+
+@09 📺 星期天 | Ngày Chủ nhật
+星期天我不上学，我在家休息。 | Chủ nhật mình không đi học, mình ở nhà nghỉ ngơi.
+早上我九点起床。 | Buổi sáng mình chín giờ mới dậy.
+上午我和哥哥在家看电视。 | Buổi sáng mình với anh trai ở nhà xem tivi.
+中午妈妈做饭，她做了我喜欢吃的菜。 | Buổi trưa mẹ nấu cơm, mẹ nấu món mình thích ăn.
+
+下午我给朋友打电话，我们去电影院看电影。 | Buổi chiều mình gọi điện cho bạn, bọn mình đi rạp xem phim.
+电影很好看。 | Phim rất hay.
+晚上我十点睡觉，明天我还要上学。 | Buổi tối mình mười giờ đi ngủ, ngày mai mình còn phải đi học.
+Q 星期天上午“我”做什么？ | Sáng Chủ nhật “mình” làm gì? | 看电视 | 看电影 | 上课 | 睡觉
+Q 下午他们去哪儿？ | Buổi chiều họ đi đâu? | 电影院 | 学校 | 医院 | 商店
+
+@10 🤒 妹妹生病了 | Em gái bị ốm
+今天早上，妹妹说：“妈妈，我有点儿冷。” | Sáng nay, em gái nói: “Mẹ ơi, con hơi lạnh.”
+妈妈说：“你是不是生病了？” | Mẹ nói: “Có phải con ốm rồi không?”
+妈妈和妹妹去医院看病。 | Mẹ đưa em gái đi bệnh viện khám bệnh.
+
+医生问：“你怎么了？” | Bác sĩ hỏi: “Cháu bị làm sao?”
+妹妹说：“我很冷，也不想吃饭。” | Em gái nói: “Cháu rất lạnh, cũng không muốn ăn cơm.”
+医生说：“没事，你要多喝水，多休息。” | Bác sĩ nói: “Không sao đâu, cháu phải uống nhiều nước, nghỉ ngơi nhiều vào.”
+今天妹妹没去上学，她在家睡了一天。 | Hôm nay em gái không đi học, em ngủ ở nhà cả ngày.
+Q 妹妹怎么了？ | Em gái bị làm sao? | 生病了 | 很忙 | 很高兴 | 上学了
+Q 医生说妹妹要做什么？ | Bác sĩ dặn em gái phải làm gì? | 多喝水 | 多吃饭 | 去上学 | 看电视
+
+@11 🛏️ 我的房间 | Phòng của mình
+这是我的房间。 | Đây là phòng của mình.
+我的房间不大，也很漂亮。 | Phòng mình không rộng, mà rất xinh.
+房间里有桌子和椅子。 | Trong phòng có bàn và ghế.
+
+桌子上有我的电脑和几本书。 | Trên bàn có máy tính của mình và mấy quyển sách.
+椅子下边有我的小狗。 | Dưới ghế có chú chó nhỏ của mình.
+我喜欢在我的房间里看书、写字。 | Mình thích đọc sách, viết chữ trong phòng mình.
+Q 桌子上有什么？ | Trên bàn có gì? | 电脑和书 | 小狗 | 衣服 | 苹果
+Q 小狗在哪儿？ | Chú chó nhỏ ở đâu? | 椅子下边 | 桌子上 | 房间外边 | 学校里
+
+@12 📱 打电话 | Gọi điện thoại
+晚上八点，小明给阿兰打电话。 | Tám giờ tối, Minh gọi điện cho Lan.
+“喂，阿兰，你在做什么？” | “Alô, Lan à, cậu đang làm gì đấy?”
+“我在看书。你呢？” | “Mình đang đọc sách. Còn cậu?”
+“我在家。明天你有时间吗？我想请你看电影。” | “Mình ở nhà. Ngày mai cậu có rảnh không? Mình muốn mời cậu đi xem phim.”
+
+“明天上午我有课，下午可以。” | “Sáng mai mình có tiết học, buổi chiều thì được.”
+“好，那明天下午三点，我们在电影院前边见。” | “Được, vậy ba giờ chiều mai, bọn mình gặp nhau trước rạp chiếu phim nhé.”
+“好的，明天见！” | “Ừ, mai gặp nhé!”
+Q 小明想请阿兰做什么？ | Minh muốn mời Lan làm gì? | 看电影 | 吃饭 | 买衣服 | 看书
+Q 他们明天几点见？ | Ngày mai họ gặp nhau lúc mấy giờ? | 下午三点 | 上午三点 | 晚上八点 | 上午十点
+
+@13 👗 买衣服 | Mua quần áo
+下个星期姐姐要去大学上学。 | Tuần sau chị gái sẽ lên đại học.
+妈妈和姐姐去商店买新衣服。 | Mẹ và chị đi cửa hàng mua quần áo mới.
+姐姐看见一件衣服，非常漂亮。 | Chị nhìn thấy một bộ quần áo rất đẹp.
+
+她问：“这件衣服多少钱？” | Chị hỏi: “Bộ này bao nhiêu tiền ạ?”
+“三百五十块。” | “Ba trăm năm mươi tệ.”
+姐姐说：“有点儿贵。” | Chị nói: “Hơi đắt ạ.”
+妈妈说：“没关系，妈妈给你买。” | Mẹ nói: “Không sao, mẹ mua cho con.”
+姐姐非常高兴。 | Chị vui lắm.
+Q 那件衣服多少钱？ | Bộ quần áo đó bao nhiêu tiền? | 三百五十块 | 五十块 | 三十五块 | 三千五百块
+Q 谁给姐姐买衣服？ | Ai mua quần áo cho chị? | 妈妈 | 爸爸 | 哥哥 | 妹妹
+
+@14 ❄️ 北京下雪了 | Bắc Kinh có tuyết
+王老师是北京人，现在她在河内工作。 | Cô Vương là người Bắc Kinh, bây giờ cô làm việc ở Hà Nội.
+河内不太冷，没有雪。 | Hà Nội không lạnh lắm, không có tuyết.
+王老师说：“现在北京很冷，正在下雪。” | Cô Vương nói: “Bây giờ Bắc Kinh rất lạnh, đang có tuyết rơi.”
+
+我们问：“雪漂亮吗？” | Bọn mình hỏi: “Tuyết có đẹp không ạ?”
+“非常漂亮！北京的小朋友都喜欢在外边玩雪。” | “Đẹp lắm! Trẻ con ở Bắc Kinh đều thích ra ngoài chơi tuyết.”
+我们都想去北京看雪。 | Bọn mình đều muốn đi Bắc Kinh ngắm tuyết.
+Q 王老师现在在哪儿工作？ | Bây giờ cô Vương làm việc ở đâu? | 河内 | 北京
+Q 现在北京天气怎么样？ | Bây giờ thời tiết Bắc Kinh thế nào? | 正在下雪 | 很热 | 下雨了 | 不冷
+
+@15 ✍️ 我的中国朋友 | Người bạn Trung Quốc của mình
+小明是我的中国朋友，他住在北京。 | Minh là bạn Trung Quốc của mình, cậu ấy sống ở Bắc Kinh.
+他很想来越南。 | Cậu ấy rất muốn đến Việt Nam.
+我们在手机上说话。 | Bọn mình nói chuyện trên điện thoại.
+
+我写汉字，他看我写的字。 | Mình viết chữ Hán, cậu ấy xem chữ mình viết.
+有的字我不会写，小明说：“没关系，我来写，你看。” | Có chữ mình không biết viết, Minh nói: “Không sao, để mình viết, cậu xem nhé.”
+现在我会写一百多个汉字了。 | Bây giờ mình đã viết được hơn một trăm chữ Hán rồi.
+我觉得汉字很好玩儿。 | Mình thấy chữ Hán rất thú vị.
+Q 小明住在哪儿？ | Minh sống ở đâu? | 北京 | 河内
+Q “我”现在会写多少个汉字？ | Bây giờ “mình” viết được bao nhiêu chữ Hán? | 一百多个 | 十个 | 一千个 | 两百个

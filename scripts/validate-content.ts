@@ -7,6 +7,7 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { buildHsk1 } from './lessons/build.ts'
 import { printIssues } from './lessons/report.ts'
+import { buildStories } from './stories/build.ts'
 
 const res = buildHsk1()
 if (res.grammar.length !== 70) res.errors.push({ where: 'Ngữ pháp', msg: `Có ${res.grammar.length}/70 điểm ngữ pháp HSK 1` })
@@ -29,9 +30,22 @@ for (const l of res.lessons) {
   if (grammarQ < 3) res.errors.push({ where: l.id, msg: `Bước ngữ pháp có ${grammarQ} câu luyện (cần ≥ 3)` })
 }
 
+// ---- Truyện đọc: mỗi cấp có file nguồn cần ≥ 15 truyện, chỉ dùng từ trong cấp ----
+let storyCount = 0
+for (const level of [1, 2, 3]) {
+  const st = buildStories(level)
+  if (!st.stories.length && !st.errors.length) continue
+  res.errors.push(...st.errors)
+  res.warnings.push(...st.warnings)
+  storyCount += st.stories.length
+  const out = `public/data/stories-hsk${level}.json`
+  if (!existsSync(out) || readFileSync(out, 'utf8') !== JSON.stringify(st.stories) + '\n')
+    res.errors.push({ where: out, msg: 'File truyện cũ hơn nguồn — chạy: node scripts/build-stories.ts' })
+}
+
 printIssues(res, process.argv.includes('--all'))
 if (res.errors.length) {
   console.error(`\n✗ validate-content: ${res.errors.length} lỗi, ${res.warnings.length} lưu ý`)
   process.exit(1)
 }
-console.log(`✓ validate-content: không có lỗi (${res.lessons.length} bài, ${res.grammar.length} điểm ngữ pháp, ${res.warnings.length} lưu ý)`)
+console.log(`✓ validate-content: không có lỗi (${res.lessons.length} bài, ${res.grammar.length} điểm ngữ pháp, ${storyCount} truyện, ${res.warnings.length} lưu ý)`)

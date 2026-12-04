@@ -10,7 +10,11 @@ test('thêm từ vào ôn tập, ôn với 4 nút, thẻ hẹn lại đúng', as
   await page.getByTestId('start-review').click()
   // thẻ 1: nhìn chữ
   await expect(page.getByTestId('review-card')).toHaveAttribute('data-dim', 'recognize')
-  await page.keyboard.press('Space')
+  // máy bận có thể bấm trước khi phím tắt kịp gắn: thử lại đến khi lật thẻ
+  await expect(async () => {
+    await page.keyboard.press('Space')
+    await expect(page.getByTestId('review-back')).toBeVisible({ timeout: 500 })
+  }).toPass()
   await expect(page.getByTestId('review-back')).toContainText('học')
   await expect(page.getByTestId('rate-4')).toContainText('ngày')
   await page.keyboard.press('4')

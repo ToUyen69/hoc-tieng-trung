@@ -61,3 +61,12 @@ export interface BankSentence {
 
 /** Ngân hàng câu theo cấp (cấp chưa có nội dung trả về mảng rỗng) */
 export const loadSentences = (level: HskLevel) => loadJson<BankSentence[]>(`sentences-hsk${level}.json`).catch(() => [] as BankSentence[])
+
+/** Truyện đọc theo cấp (cấp chưa có truyện trả về mảng rỗng) */
+export const loadStories = (level: HskLevel) =>
+  loadJson<import('../content/types').Story[]>(`stories-hsk${level}.json`).catch(() => [] as import('../content/types').Story[])
+
+export async function loadStory(id: string) {
+  const level = Number(id.match(/^hsk(\d)/)?.[1] ?? 1) as HskLevel
+  return (await loadStories(level)).find((s) => s.id === id)
+}

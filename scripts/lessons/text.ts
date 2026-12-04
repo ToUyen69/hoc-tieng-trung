@@ -34,9 +34,10 @@ export class TextTool {
   private chars = new Map<string, Char>()
   private maxLen = 1
 
-  constructor(words: Word[], chars: Char[]) {
+  /** level: cấp đang soạn; từ ở cấp này trở xuống là "trong phạm vi" (kind 'hsk1') */
+  constructor(words: Word[], chars: Char[], level = 1) {
     for (const w of words) {
-      const m = w.level === 1 ? this.hsk1 : this.higher
+      const m = w.level <= level ? this.hsk1 : this.higher
       if (!m.has(w.hanzi)) m.set(w.hanzi, w)
       this.maxLen = Math.max(this.maxLen, [...w.hanzi].length)
     }
