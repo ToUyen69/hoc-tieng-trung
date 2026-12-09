@@ -24,8 +24,12 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
+      # package-lock.json tạo trên Windows chỉ ghi gói native cho Windows (lỗi npm/cli#4828),
+      # nên trên máy Linux của GitHub cài lại từ package.json để lấy đúng gói cho Linux
+      - name: Cài thư viện
+        run: |
+          rm package-lock.json
+          npm install --no-audit --no-fund
       # validate-content cần dữ liệu gốc trong data/raw (không đưa lên git) nên chỉ chạy trên máy
       - name: Unit test
         run: npm test
