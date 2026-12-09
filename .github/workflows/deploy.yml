@@ -20,16 +20,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Kiểm tra nội dung và unit test
-        run: |
-          npm run validate-content
-          npm test
+      # validate-content cần dữ liệu gốc trong data/raw (không đưa lên git) nên chỉ chạy trên máy
+      - name: Unit test
+        run: npm test
       - name: Build
         run: npm run build
       - uses: actions/upload-pages-artifact@v3

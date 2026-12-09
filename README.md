@@ -21,7 +21,7 @@ Web app học tiếng Trung **từ con số 0 đến HSK 3** (đề cương HSK 
 
 ## Đưa web lên mạng (GitHub Pages)
 
-Cài app từ một **địa chỉ cố định** thì tiến độ luôn gắn với địa chỉ đó. Repo đã có sẵn file `.github/workflows/deploy.yml`: mỗi lần đẩy code lên nhánh `main`, GitHub tự kiểm tra, build và đưa web lên.
+Cài app từ một **địa chỉ cố định** thì tiến độ luôn gắn với địa chỉ đó. Repo đã có sẵn file `.github/workflows/deploy.yml`: mỗi lần đẩy code lên nhánh `main`, GitHub tự chạy unit test, build và đưa web lên.
 
 1. **Tạo repo trống trên GitHub.** Vào <https://github.com/new>, đặt tên (ví dụ `hoc-tieng-trung`), chọn **Public** (GitHub Pages miễn phí cần repo công khai), **không** tích "Add a README". Bấm *Create repository*.
 2. **Đẩy code lên.** Mở PowerShell trong thư mục dự án, thay `TEN-BAN` bằng tên tài khoản GitHub của bạn:
