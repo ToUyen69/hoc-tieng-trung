@@ -45,7 +45,7 @@ export function GrammarListPage() {
       }
     }
     return out.filter((b) => b.items.length)
-  }, [shown, group])
+  }, [shown, group, level])
   const masteredCount = points.filter((g) => byId.get(g.id)?.mastered).length
 
   return (

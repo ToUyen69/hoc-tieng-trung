@@ -1,5 +1,7 @@
 # Mốc 0 — Kế hoạch xây dựng "Học Tiếng Trung HSK"
 
+> **Trạng thái (12/2026):** đã làm xong Mốc 0 → Mốc 10. Xem README.md để chạy, kiểm thử và đưa lên GitHub Pages.
+
 Ngày lập: 04/12/2026 · Trạng thái: **chờ duyệt**
 
 ---

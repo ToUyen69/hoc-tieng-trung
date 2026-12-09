@@ -38,7 +38,6 @@ export const vi = {
     listen: 'Nghe',
     minutes: (n: number) => `${n} phút`,
     days: (n: number) => `${n} ngày`,
-    comingSoon: (milestone: number) => `Phần này sẽ có ở Mốc ${milestone}.`,
     reportError: 'Báo lỗi',
     reportPrompt: 'Bạn thấy lỗi gì ở mục này? Mô tả ngắn giúp mình nhé:',
     reportThanks: 'Cảm ơn bạn nhiều nha! Báo lỗi đã được lưu lại 💌',
@@ -91,10 +90,10 @@ export const vi = {
     title: 'Lộ trình học',
     intro: 'Bốn giai đoạn mở khóa lần lượt, nhưng bạn luôn có thể xem trước.',
     stages: [
-      { name: 'Giai đoạn 0 · Nhập môn', desc: 'Pinyin, 4 thanh, biến điệu, nét cơ bản, bộ thủ, cách gõ pinyin.', milestone: 3 },
-      { name: 'Giai đoạn 1 · HSK 1', desc: '300 từ, 246 chữ nhận biết, 70 điểm ngữ pháp.', milestone: 4 },
-      { name: 'Giai đoạn 2 · HSK 2', desc: 'Tổng 500 từ, 371 chữ nhận biết, viết tay 100 chữ.', milestone: 8 },
-      { name: 'Giai đoạn 3 · HSK 3', desc: 'Tổng 1000 từ, 655 chữ nhận biết, viết tay 250 chữ, thi Nói.', milestone: 8 },
+      { name: 'Giai đoạn 0 · Nhập môn', desc: 'Pinyin, 4 thanh, biến điệu, nét cơ bản, bộ thủ, cách gõ pinyin.' },
+      { name: 'Giai đoạn 1 · HSK 1', desc: '300 từ, 246 chữ nhận biết, 70 điểm ngữ pháp.' },
+      { name: 'Giai đoạn 2 · HSK 2', desc: 'Tổng 500 từ, 371 chữ nhận biết, viết tay 100 chữ.' },
+      { name: 'Giai đoạn 3 · HSK 3', desc: 'Tổng 1000 từ, 655 chữ nhận biết, viết tay 250 chữ, thi Nói.' },
     ],
     status: { notStarted: 'Chưa học', inProgress: 'Đang học', done: 'Đã xong', mastered: 'Thành thạo' },
     open: 'Mở bài',
@@ -413,7 +412,7 @@ export const vi = {
       'Chuột phải vào biểu tượng app (trên taskbar, Start hoặc Dock) để mở thẳng "Học tiếp", "Ôn tập hôm nay" hoặc "Luyện viết".',
     noteTitle: 'Lưu ý quan trọng',
     note:
-      'Tiến độ gắn với địa chỉ web. Bản chạy ở localhost và bản đã đưa lên mạng là hai "nơi" khác nhau. Hãy cài app từ địa chỉ cố định (sẽ có ở Mốc 10) và dùng file sao lưu khi chuyển máy.',
+      'Tiến độ gắn với địa chỉ web. Bản chạy ở localhost và bản đã đưa lên mạng là hai "nơi" khác nhau. Hãy cài app từ địa chỉ cố định trên mạng (GitHub Pages) và dùng file sao lưu khi chuyển máy.',
     offlineTitle: 'Học offline',
     offline:
       'Sau lần mở đầu tiên khi có mạng, app lưu sẵn mọi thứ cần thiết. Khi mất mạng vẫn học bài, ôn từ, tập viết được; chỉ phần chấm phát âm bằng nhận diện giọng nói là cần mạng.',
@@ -800,14 +799,6 @@ export const vi = {
     notFound: 'Không tìm thấy đề này.',
   },
 
-  placeholder: {
-    review: 'Ôn tập ngắt quãng (FSRS) với 4 nút Quên / Khó / Được / Dễ.',
-    practice: 'Khu luyện riêng cho Nghe, Nói, Đọc, Viết.',
-    stories: 'Thư viện truyện đọc phân cấp, chạm vào từ để tra nghĩa.',
-    grammar: 'Thư viện 244 điểm ngữ pháp HSK 1–3, mỗi điểm có bảng cấu trúc và bài tập.',
-    notebook: 'Từ đã lưu, câu làm sai và ghi chú riêng của bạn.',
-    mockTest: 'Đề thi thử HSK 1, 2, 3 mô phỏng đúng số câu và thời gian.',
-  },
 } as const
 
 export type Vi = typeof vi

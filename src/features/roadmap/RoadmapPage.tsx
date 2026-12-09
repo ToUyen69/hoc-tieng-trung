@@ -84,7 +84,7 @@ export function RoadmapPage() {
                   })}
                 </ul>
               ) : (
-                <p className="mt-3 text-xs text-stone-400">{vi.common.comingSoon(stage.milestone)}</p>
+                <p className="mt-3 text-xs text-stone-400">{vi.common.loading}</p>
               )}
             </li>
           )
