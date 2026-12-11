@@ -84,6 +84,7 @@ export const vi = {
     backupReminder: 'Đã hơn 7 ngày bạn chưa sao lưu tiến độ.',
     backupNow: 'Sao lưu ngay',
     lastUpdated: (when: string) => `Lần cuối: ${when}`,
+    wordOfDay: 'Từ hôm nay',
   },
 
   roadmap: {
@@ -497,6 +498,7 @@ export const vi = {
   },
 
   search: {
+    open: 'Tra nhanh…',
     title: 'Tra cứu nhanh',
     placeholder: 'Gõ chữ Hán, pinyin (xue2), nghĩa hoặc âm Hán Việt…',
     words: 'Từ vựng',

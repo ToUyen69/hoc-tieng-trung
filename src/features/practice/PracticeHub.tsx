@@ -7,11 +7,11 @@ import { DAY } from '../../lib/date'
 import { vi } from '../../i18n/vi'
 import { PageHeader } from '../common/PageHeader'
 
-const SKILLS: { key: Skill; to: string; icon: LucideIcon }[] = [
-  { key: 'listening', to: '/luyen/nghe', icon: Ear },
-  { key: 'speaking', to: '/luyen/noi', icon: MessageCircle },
-  { key: 'reading', to: '/luyen/doc', icon: BookOpenText },
-  { key: 'writing', to: '/luyen/viet', icon: PenLine },
+const SKILLS: { key: Skill; to: string; icon: LucideIcon; han: string; chip: string; glow: string }[] = [
+  { key: 'listening', to: '/luyen/nghe', icon: Ear, han: '听', chip: 'bg-sky-100 text-sky-500 dark:bg-sky-700/30 dark:text-sky-200', glow: 'from-sky-100/90 text-sky-200 dark:from-sky-700/20 dark:text-white/5' },
+  { key: 'speaking', to: '/luyen/noi', icon: MessageCircle, han: '说', chip: 'bg-peach-100 text-peach-500 dark:bg-peach-700/30 dark:text-peach-200', glow: 'from-peach-100/90 text-peach-200 dark:from-peach-700/20 dark:text-white/5' },
+  { key: 'reading', to: '/luyen/doc', icon: BookOpenText, han: '读', chip: 'bg-mint-100 text-mint-500 dark:bg-mint-700/30 dark:text-mint-200', glow: 'from-mint-100/90 text-mint-200 dark:from-mint-700/20 dark:text-white/5' },
+  { key: 'writing', to: '/luyen/viet', icon: PenLine, han: '写', chip: 'bg-lilac-100 text-lilac-600 dark:bg-lilac-800/40 dark:text-lilac-200', glow: 'from-lilac-100/90 text-lilac-200 dark:from-lilac-800/30 dark:text-white/5' },
 ]
 
 /** Tỉ lệ đúng của từng kỹ năng trong 30 ngày gần nhất */
@@ -35,19 +35,25 @@ export function PracticeHub() {
   return (
     <>
       <PageHeader title={t.title}>{t.intro}</PageHeader>
-      <div className="grid gap-4 sm:grid-cols-2">
-        {SKILLS.map(({ key, to, icon: Icon }) => {
+      <div className="grid gap-5 sm:grid-cols-2">
+        {SKILLS.map(({ key, to, icon: Icon, han, chip, glow }) => {
           const a = acc?.[key]
+          const pct = a && a.total ? Math.round((a.correct / a.total) * 100) : null
           return (
-            <Link key={key} to={to} className="card transition hover:-translate-y-0.5 hover:border-brand-200" data-testid={`skill-${key}`}>
-              <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-2xl bg-brand-100 text-brand-600 dark:bg-stone-800 dark:text-brand-300">
+            <Link key={key} to={to} className={`card card-hover relative overflow-hidden bg-gradient-to-br to-transparent p-6 ${glow}`} data-testid={`skill-${key}`}>
+              <span className="font-han pointer-events-none absolute -bottom-6 -right-2 select-none text-[120px] leading-none" aria-hidden>
+                {han}
+              </span>
+              <div className="relative flex items-center gap-3">
+                <span className={`icon-chip ${chip}`}>
                   <Icon size={22} aria-hidden />
                 </span>
-                <h2 className="text-lg font-bold">{t.skills[key].name}</h2>
+                <h2 className="text-xl font-bold text-ink dark:text-white">{t.skills[key].name}</h2>
               </div>
-              <p className="mt-2 text-sm text-stone-600 dark:text-stone-300">{t.skills[key].desc}</p>
-              <p className="mt-2 text-xs text-stone-500">{a && a.total ? t.accuracy(Math.round((a.correct / a.total) * 100), a.total) : t.noData}</p>
+              <p className="relative mt-3 max-w-[85%] text-sm leading-relaxed text-stone-600 dark:text-stone-300">{t.skills[key].desc}</p>
+              <p className="relative mt-4 inline-flex rounded-full bg-white/80 px-3 py-1 text-xs font-medium text-stone-600 ring-1 ring-white dark:bg-white/5 dark:text-stone-300 dark:ring-white/5">
+                {pct != null ? t.accuracy(pct, a!.total) : t.noData}
+              </p>
             </Link>
           )
         })}

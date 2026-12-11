@@ -58,7 +58,7 @@ export function MochiSays({ children, mood = 'happy', size = 72 }: { children: R
   return (
     <div className="flex items-end gap-3">
       <Mochi size={size} mood={mood} className="animate-float shrink-0" />
-      <div className="relative mb-3 rounded-2xl rounded-bl-sm border-2 border-brand-100 bg-white px-4 py-2.5 text-sm font-medium text-stone-700 shadow-sm dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200">
+      <div className="relative mb-4 rounded-3xl rounded-bl-md bg-white px-4 py-3 text-sm font-medium leading-relaxed text-stone-700 shadow-[0_8px_24px_-12px_rgba(219,47,120,0.4)] ring-1 ring-brand-100 dark:bg-stone-800 dark:text-stone-200 dark:ring-white/10">
         {children}
       </div>
     </div>

@@ -34,11 +34,41 @@
   --color-brand-800: #9a1b53;
 
   /* Tím oải hương — màu phụ */
+  --color-lilac-50: #f8f4ff;
   --color-lilac-100: #f1e9ff;
   --color-lilac-200: #e2d4ff;
+  --color-lilac-300: #cbb7fb;
   --color-lilac-400: #b49cf5;
   --color-lilac-500: #9b7bea;
+  --color-lilac-600: #8160d8;
   --color-lilac-700: #6f4bc4;
+  --color-lilac-800: #57389d;
+  --color-lilac-900: #3b2669;
+
+  /* Pastel phụ cho điểm nhấn: đào, bạc hà, trời, bơ */
+  --color-peach-50: #fff6f0;
+  --color-peach-100: #ffe8da;
+  --color-peach-200: #ffd2b8;
+  --color-peach-400: #ffa27a;
+  --color-peach-500: #f9814f;
+  --color-peach-700: #b9502a;
+  --color-mint-50: #effcf6;
+  --color-mint-100: #d8f6e8;
+  --color-mint-200: #b2ecd3;
+  --color-mint-400: #5fd0a3;
+  --color-mint-500: #35b585;
+  --color-mint-700: #1d7a58;
+  --color-sky-50: #f0f8ff;
+  --color-sky-100: #dcefff;
+  --color-sky-200: #bfe1ff;
+  --color-sky-400: #6fb6f5;
+  --color-sky-500: #4b9be6;
+  --color-sky-700: #2a65a8;
+  --color-butter-50: #fffbeb;
+  --color-butter-100: #fff3c4;
+  --color-butter-200: #ffe69a;
+  --color-butter-400: #f7c948;
+  --color-butter-700: #9a6b00;
 
   /* Xám ngả hồng thay cho xám đá, để mọi chỗ đều mềm mại */
   --color-stone-50: #fdf8fa;
@@ -48,10 +78,10 @@
   --color-stone-400: #b597a8;
   --color-stone-500: #8d6f80;
   --color-stone-600: #6d5263;
-  --color-stone-700: #4e3a47;
-  --color-stone-800: #352731;
-  --color-stone-900: #261b23;
-  --color-stone-950: #1a1218;
+  --color-stone-700: #4b3a55;
+  --color-stone-800: #2f2439;
+  --color-stone-900: #221a2b;
+  --color-stone-950: #17111e;
 
   --color-paper: #fff6fa;
   --color-ink: #3a2333;
@@ -66,16 +96,31 @@
 
 html {
   background-color: var(--color-paper);
-  /* chấm bi nhỏ xinh */
-  background-image: radial-gradient(circle, #fbd3e5 1.2px, transparent 1.3px);
-  background-size: 26px 26px;
+  /* nền: vài vệt màu pastel loang nhẹ + chấm bi rất mờ */
+  background-image:
+    radial-gradient(60rem 40rem at 100% -10%, rgba(226, 212, 255, 0.75), transparent 60%),
+    radial-gradient(50rem 36rem at -10% 110%, rgba(255, 210, 184, 0.45), transparent 60%),
+    radial-gradient(40rem 30rem at 0% 0%, rgba(254, 199, 223, 0.55), transparent 60%),
+    radial-gradient(circle, rgba(249, 120, 173, 0.13) 1.1px, transparent 1.2px);
+  background-size: auto, auto, auto, 28px 28px;
+  background-attachment: fixed;
   color: var(--color-ink);
 }
 html.dark {
-  background-color: #1e141b;
-  background-image: radial-gradient(circle, #3a2433 1.2px, transparent 1.3px);
-  color: #fbeef4;
+  background-color: #150f1b;
+  background-image:
+    radial-gradient(60rem 40rem at 100% -10%, rgba(111, 75, 196, 0.28), transparent 60%),
+    radial-gradient(50rem 36rem at -10% 110%, rgba(188, 31, 99, 0.18), transparent 60%),
+    radial-gradient(circle, rgba(255, 255, 255, 0.04) 1.1px, transparent 1.2px);
+  background-size: auto, auto, 28px 28px;
+  background-attachment: fixed;
+  color: #f7ecf3;
   color-scheme: dark;
+}
+
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-ink);
 }
 
 h1,
@@ -83,7 +128,8 @@ h2,
 h3,
 .font-display {
   font-family: var(--font-display);
-  letter-spacing: -0.005em;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
 
 body {
@@ -107,22 +153,49 @@ ruby rt {
 }
 
 @utility card {
-  @apply rounded-3xl border-2 border-brand-100 bg-white/90 p-5 shadow-[0_6px_24px_-12px_rgba(219,47,120,0.35)] backdrop-blur-sm dark:border-stone-800 dark:bg-stone-900/90 dark:shadow-none;
+  @apply rounded-[1.75rem] border border-white/80 bg-white/80 p-5 ring-1 ring-brand-100/70 backdrop-blur-md dark:border-white/5 dark:bg-stone-900/70 dark:ring-white/5;
+  box-shadow:
+    0 1px 2px rgba(154, 27, 83, 0.04),
+    0 12px 32px -16px rgba(219, 47, 120, 0.28);
+}
+.dark .card {
+  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.6);
+}
+/* thẻ bấm được: nổi lên khi rê chuột */
+@utility card-hover {
+  @apply transition duration-200 hover:-translate-y-1 hover:ring-brand-200 dark:hover:ring-white/10;
+  &:hover {
+    box-shadow:
+      0 1px 2px rgba(154, 27, 83, 0.05),
+      0 20px 40px -18px rgba(219, 47, 120, 0.38);
+  }
 }
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-all active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100;
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-150 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100;
 }
 @utility btn-primary {
-  @apply btn bg-gradient-to-r from-brand-600 to-brand-500 text-white shadow-[0_4px_14px_-4px_rgba(219,47,120,0.6)] hover:from-brand-700 hover:to-brand-600;
+  @apply btn bg-gradient-to-br from-brand-400 via-brand-500 to-brand-600 text-white hover:brightness-105;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 6px 16px -6px rgba(219, 47, 120, 0.65);
 }
 @utility btn-secondary {
-  @apply btn border-2 border-brand-200 bg-white text-brand-800 hover:bg-brand-50 dark:border-stone-700 dark:bg-stone-800 dark:text-brand-100 dark:hover:bg-stone-700;
+  @apply btn bg-white text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50 hover:ring-brand-300 dark:bg-stone-800 dark:text-brand-100 dark:ring-white/10 dark:hover:bg-stone-700;
+  box-shadow: 0 2px 8px -4px rgba(219, 47, 120, 0.25);
 }
 @utility btn-ghost {
-  @apply btn text-stone-700 hover:bg-brand-50 dark:text-stone-200 dark:hover:bg-stone-800;
+  @apply btn text-stone-700 hover:bg-brand-50 hover:text-brand-700 dark:text-stone-200 dark:hover:bg-white/5;
 }
 @utility kbd {
-  @apply rounded-lg border border-brand-200 bg-brand-50 px-1.5 py-0.5 font-mono text-xs text-brand-800 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-200;
+  @apply rounded-md border border-brand-200 border-b-2 bg-white px-1.5 py-0.5 font-mono text-[11px] text-brand-700 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-200;
+}
+/* ô biểu tượng tô màu nhạt */
+@utility icon-chip {
+  @apply grid h-11 w-11 shrink-0 place-items-center rounded-2xl;
+}
+/* chữ tiêu đề tô gradient */
+@utility text-gradient {
+  @apply bg-gradient-to-r from-brand-600 via-brand-500 to-lilac-600 bg-clip-text text-transparent dark:from-brand-300 dark:via-brand-200 dark:to-lilac-300;
 }
 
 @keyframes float {
@@ -132,8 +205,15 @@ ruby rt {
 @utility animate-float {
   animation: float 3.2s ease-in-out infinite;
 }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@utility animate-rise {
+  animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
 @media (prefers-reduced-motion: reduce) {
-  .animate-float { animation: none; }
+  .animate-float, .animate-rise { animation: none; }
 }
 
 /* Tô màu theo thanh điệu (bật trong Cài đặt) */
